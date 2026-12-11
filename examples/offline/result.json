@@ -1,0 +1,24 @@
+{
+  "illustrative": true,
+  "status": "incomplete",
+  "source_url": null,
+  "source_type": "fictional_offline_text",
+  "variants": {
+    "A": {
+      "image": null,
+      "humor_score": null
+    },
+    "B": {
+      "image": null,
+      "humor_score": null
+    }
+  },
+  "recommended_variant": null,
+  "model_calls_performed": false,
+  "blockers": [
+    "Illustrative fixture only: no actual templates, rendered memes, vision review, or model comparison."
+  ],
+  "timings": null,
+  "publish_performed": false,
+  "reply_url": null
+}

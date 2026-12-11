@@ -1,0 +1,29 @@
+{
+  "note": "Documentation-only role map; host adapter required. Replace placeholders with account-available model IDs. Do not add secrets.",
+  "roles": {
+    "creator": {
+      "model": "<your-vision-model-id>",
+      "effort": "medium"
+    },
+    "reviewer": {
+      "model": "<your-vision-model-id>",
+      "effort": "high"
+    },
+    "comparator": {
+      "model": "<your-vision-model-id>",
+      "effort": "high"
+    },
+    "reporter": {
+      "model": "<your-model-id>",
+      "effort": "medium"
+    }
+  },
+  "inference": {
+    "tools_enabled": false,
+    "timeout_seconds": 120,
+    "timeout_retries": 1,
+    "max_concurrency": 2
+  },
+  "local_library": null,
+  "publish_performed": false
+}

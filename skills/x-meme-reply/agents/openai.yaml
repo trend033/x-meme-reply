@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Meme Reply"
+  short_description: "输入 X 单帖链接，独立制作双图、真实审图评分与中英报告，仅制作不发布"
+  default_prompt: "用 $x-meme-reply 根据这个 X 单帖链接制作两张不同模板、不同笑点的完整 meme，真实审图评分并交付中英报告，保持未发布。"
