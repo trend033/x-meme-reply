@@ -4,9 +4,13 @@
 
 An agent skill that turns one X post into **two complete memes with different templates and different jokes**, with image-based review, genuine comparative scoring, and a Chinese/English report. **Creation only. Nothing is posted.**
 
-[All 30 examples](docs/gallery.md) · [中文 README](README.md) · [Installation and usage (Chinese)](docs/getting-started.md) · [Configuration and troubleshooting (Chinese)](docs/configuration.md) · [Skill](skills/x-meme-reply/SKILL.md)
+[All 31 examples](docs/gallery.md) · [中文 README](README.md) · [Installation and usage (Chinese)](docs/getting-started.md) · [Configuration and troubleshooting (Chinese)](docs/configuration.md) · [Skill](skills/x-meme-reply/SKILL.md)
 
 ## Install
+
+**[Download the Meme Library (3,156 templates, about 851 MB)](https://github.com/trend033/x-meme-reply/releases/download/meme-library-v1/x-meme-library-3156.zip)**
+
+After extracting, open `index.html` for offline browsing and give the skill the absolute path to the extracted `manifest.json` (image paths resolve relative to its directory).
 
 Requires Git and Python 3.9+. Run from a new parent location:
 

@@ -2,6 +2,10 @@
 
 ## 安装与使用
 
+**[下载 Meme 图库（3,156 张，约851 MB）](https://github.com/trend033/x-meme-reply/releases/download/meme-library-v1/x-meme-library-3156.zip)**
+
+解压后打开 `index.html` 离线浏览，并向 skill 提供解压后 `manifest.json` 的绝对路径（图片相对于该 manifest 所在目录解析）。
+
 ```sh
 git clone https://github.com/trend033/x-meme-reply.git
 cd x-meme-reply
@@ -52,6 +56,8 @@ meme 图让大家能噗嗤一笑，会心一笑，那就够了。至于赚不赚
 ![alt text](图片/Xnip2026-12-10_10-07-33.png)
 ![alt text](图片/IMG_9389.PNG) ![alt text](图片/IMG_9397.PNG)
 
+![外汇交易员点赞回复的通知与公开账号卡片](图片/reply-like-fxtrader.png)
+
 
 为什么选择开源呢？
 
@@ -98,5 +104,5 @@ AI的情绪价值是拉满的，陪伴价值也是。让 AI 赚钱 是一个思�
 
 ---
 
-## [查看更多案例（全部30张）](docs/gallery.md)
+## [查看更多案例（全部31张）](docs/gallery.md)
 

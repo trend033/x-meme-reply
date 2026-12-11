@@ -2,7 +2,7 @@
 
 [← 返回 README](../README.md)
 
-全部 **30 张**，按文件名排序。点击图片查看原图。
+全部 **31 张**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
 
 | 案例 | 案例 |
 | :---: | :---: |
@@ -21,5 +21,6 @@
 | **25** · `Xnip2026-12-10_10-07-33.png`<br><a href="../图片/Xnip2026-12-10_10-07-33.png"><img src="../图片/Xnip2026-12-10_10-07-33.png" alt="案例 25：Xnip2026-12-10_10-07-33.png" width="440"></a> | **26** · `Xnip2026-12-10_10-07-45.png`<br><a href="../图片/Xnip2026-12-10_10-07-45.png"><img src="../图片/Xnip2026-12-10_10-07-45.png" alt="案例 26：Xnip2026-12-10_10-07-45.png" width="440"></a> |
 | **27** · `Xnip2026-12-10_10-08-29.png`<br><a href="../图片/Xnip2026-12-10_10-08-29.png"><img src="../图片/Xnip2026-12-10_10-08-29.png" alt="案例 27：Xnip2026-12-10_10-08-29.png" width="440"></a> | **28** · `Xnip2026-12-10_10-10-09.png`<br><a href="../图片/Xnip2026-12-10_10-10-09.png"><img src="../图片/Xnip2026-12-10_10-10-09.png" alt="案例 28：Xnip2026-12-10_10-10-09.png" width="440"></a> |
 | **29** · `Xnip2026-12-10_14-04-19.png`<br><a href="../图片/Xnip2026-12-10_14-04-19.png"><img src="../图片/Xnip2026-12-10_14-04-19.png" alt="案例 29：Xnip2026-12-10_14-04-19.png" width="440"></a> | **30** · `image.png`<br><a href="../图片/image.png"><img src="../图片/image.png" alt="案例 30：image.png" width="440"></a> |
+| **31** · `reply-like-fxtrader.png`<br><a href="../图片/reply-like-fxtrader.png"><img src="../图片/reply-like-fxtrader.png" alt="案例 31：外汇交易员点赞回复的通知与公开账号卡片" width="440"></a> | |
 
 [↑ 返回 README](../README.md)
