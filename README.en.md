@@ -1,6 +1,6 @@
 # X Meme Reply
 
-![X Meme Reply banner](docs/assets/banner.svg)
+![我是来搞笑的 — a serious orange cat holding a rubber chicken](docs/assets/cover-meme.png)
 
 An agent skill that turns one X post into **two complete memes with different templates and different jokes**, with image-based review, genuine comparative scoring, and a Chinese/English report. **Creation only. Nothing is posted.**
 
@@ -38,9 +38,3 @@ give genuine comparison scores and Chinese/English explanations. Do not publish.
 ![Workflow](docs/assets/workflow.svg)
 
 Read the entire post, create A/B independently with no cross-fed drafts, preserve template identity and fixed text, review both actual image sizes, then compare the visible jokes. One targeted repair is allowed; timeout retries are bounded. Outputs include PNGs, mobile previews, offline embedded `report.html`, relative-image `report.md`, and evidence-linked `result.json`. Always `publish_performed=false` and `reply_url=null`.
-
-![Illustrative delivery](docs/assets/delivery.svg)
-
-All artwork above is **illustrative**, using fictional input and original diagrams. It is not a real X capture, production meme, measured model score, or publication receipt. The [offline fixture](examples/offline/README.md) honestly records an unexecuted, unscored state. Installation and repository checks are tested offline; real X browsing and external-model end-to-end execution are not claimed.
-
-Original code, documentation, and diagrams: [MIT](LICENSE). Third-party templates, photographs, trademarks, and watermarks remain with their owners; public availability does not grant redistribution rights. No third-party template images are bundled. Keep source media and model responses private by default. Posting requires a separate workflow and explicit authorization.

@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
-"""Offline checks for local links, SVG structure, and non-destructive installation."""
+"""Offline checks for local links, image structure, and non-destructive installation."""
 
 import hashlib
 import json
 from pathlib import Path
 import re
+import struct
 import subprocess
 import sys
 import tempfile
 from urllib.parse import unquote, urlsplit
 import xml.etree.ElementTree as ET
+import zlib
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -40,8 +42,6 @@ def check_links(directory=ROOT):
 
 def check_svg():
     assets = list((ROOT / "docs/assets").glob("*.svg"))
-    if len(assets) < 3:
-        raise ValueError("Expected at least three diagrams")
     for path in assets:
         svg = ET.parse(path).getroot()
         if not svg.tag.endswith("svg") or "viewBox" not in svg.attrib:
@@ -53,6 +53,43 @@ def check_svg():
             if any(k.lower().startswith("on") or "href" in k.lower() for k in element.attrib):
                 raise ValueError("SVG must not contain event handlers or external references")
     print(f"PASS: {len(assets)} self-contained SVG diagrams (no external images or metadata)")
+
+
+def check_png():
+    assets = list((ROOT / "docs/assets").glob("*.png"))
+    for path in assets:
+        data = path.read_bytes()
+        if data[:8] != b"\x89PNG\r\n\x1a\n":
+            raise ValueError(f"Invalid PNG signature: {path.name}")
+        offset = 8
+        chunks = []
+        while offset < len(data):
+            if offset + 12 > len(data):
+                raise ValueError(f"Truncated PNG chunk: {path.name}")
+            size = struct.unpack(">I", data[offset:offset + 4])[0]
+            end = offset + 12 + size
+            if end > len(data):
+                raise ValueError(f"Truncated PNG payload: {path.name}")
+            kind = data[offset + 4:offset + 8]
+            payload = data[offset + 8:offset + 8 + size]
+            crc = struct.unpack(">I", data[end - 4:end])[0]
+            if zlib.crc32(kind + payload) & 0xffffffff != crc:
+                raise ValueError(f"PNG checksum mismatch: {path.name}")
+            if not chunks:
+                if kind != b"IHDR" or size != 13:
+                    raise ValueError(f"Missing PNG header: {path.name}")
+                width, height = struct.unpack(">II", payload[:8])
+                if not width or not height:
+                    raise ValueError(f"Invalid PNG dimensions: {path.name}")
+            chunks.append(kind)
+            offset = end
+            if kind == b"IEND":
+                if size or offset != len(data):
+                    raise ValueError(f"Unexpected data after PNG end: {path.name}")
+                break
+        if not chunks or chunks[-1] != b"IEND" or b"IDAT" not in chunks:
+            raise ValueError(f"Incomplete PNG: {path.name}")
+    print(f"PASS: {len(assets)} PNG images have valid dimensions, chunk checksums, and file endings")
 
 
 def check_install():
@@ -97,6 +134,7 @@ def main():
     try:
         check_links()
         check_svg()
+        check_png()
         check_install()
         check_fixture()
     except (OSError, ValueError, ET.ParseError) as error:
