@@ -28,7 +28,7 @@ def check_links(directory=ROOT):
     for document in directory.rglob("*.md"):
         text = document.read_text(encoding="utf-8")
         targets = re.findall(r"!?\[[^\]]*\]\(([^)]+)\)", text)
-        targets += re.findall(r'<img\s+[^>]*src="([^"]+)"', text)
+        targets += re.findall(r'<(?:img|a)\s+[^>]*(?:src|href)="([^"]+)"', text)
         for target in targets:
             url = urlsplit(target.strip("<>"))
             if url.scheme or url.netloc or not url.path:
@@ -56,7 +56,9 @@ def check_svg():
 
 
 def check_png():
-    assets = list((ROOT / "docs/assets").glob("*.png"))
+    assets = [path for directory in (ROOT / "docs/assets", ROOT / "图片")
+              if directory.exists() for path in directory.rglob("*")
+              if path.is_file() and path.suffix.lower() == ".png"]
     for path in assets:
         data = path.read_bytes()
         if data[:8] != b"\x89PNG\r\n\x1a\n":
