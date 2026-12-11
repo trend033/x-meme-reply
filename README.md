@@ -1,5 +1,15 @@
 <p align="center"><img src="docs/assets/cover-meme.png" alt="我是来搞笑的：一本正经的橘猫举着尖叫鸡" width="100%"></p>
 
+## 安装与使用
+
+```sh
+git clone https://github.com/trend033/x-meme-reply.git
+cd x-meme-reply
+python3 scripts/install.py
+```
+
+[安装与使用教程](docs/getting-started.md) · [配置与排障](docs/configuration.md) · [Skill 入口](skills/x-meme-reply/SKILL.md) · [English](README.en.md)
+
 做了一个搞笑meme评论的 skill，3 天获得千赞，现在免费开源
 
 
@@ -90,12 +100,3 @@ AI的情绪价值是拉满的，陪伴价值也是。让 AI 赚钱 是一个思�
 
 ## [查看更多案例（全部30张）](docs/gallery.md)
 
-## 安装与使用
-
-```sh
-git clone https://github.com/trend033/x-meme-reply.git
-cd x-meme-reply
-python3 scripts/install.py
-```
-
-[安装与使用教程](docs/getting-started.md) · [配置与排障](docs/configuration.md) · [Skill 入口](skills/x-meme-reply/SKILL.md) · [English](README.en.md)
