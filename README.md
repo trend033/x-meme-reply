@@ -16,13 +16,10 @@ python3 scripts/install.py
 
 [安装与使用教程](docs/getting-started.md) · [配置与排障](docs/configuration.md) · [Skill 入口](skills/x-meme-reply/SKILL.md) · [English](README.en.md)
 
-做了一个搞笑meme评论的 skill，3 天获得千赞，现在免费开源
+做了一个搞笑meme评论的 skill，3 天就 1.2K 点赞。预计10 来天能有万赞
 
+现在免费开源
 
-
-
-
-3 天就 1.2K 点赞。预计10 来天能有万赞。
 
 每天都是坏消息满天飞，只要看了，不可避免，心里都充斥着很多负面情绪，并且还不自知，没有察觉到。
 
