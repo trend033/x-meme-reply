@@ -8,6 +8,8 @@ An agent skill that turns one X post into **two complete memes with different te
 
 ## Install
 
+Currently, only image memes are supported. GIF mode will be added if more people use the skill.
+
 **[Download the Meme Library (3,156 templates, about 851 MB)](https://github.com/trend033/x-meme-reply/releases/download/meme-library-v1/x-meme-library-3156.zip)**
 
 After extracting, open `index.html` for offline browsing and give the skill the absolute path to the extracted `manifest.json` (image paths resolve relative to its directory).

@@ -2,6 +2,8 @@
 
 ## 安装与使用
 
+目前仅支持图片 meme；后续使用人数多了，会增加 GIF 模式。
+
 **[下载 Meme 图库（3,156 张，约851 MB）](https://github.com/trend033/x-meme-reply/releases/download/meme-library-v1/x-meme-library-3156.zip)**
 
 解压后打开 `index.html` 离线浏览，并向 skill 提供解压后 `manifest.json` 的绝对路径（图片相对于该 manifest 所在目录解析）。
