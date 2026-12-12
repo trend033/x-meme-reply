@@ -56,6 +56,9 @@ meme 图让大家能噗嗤一笑，会心一笑，那就够了。至于赚不赚
 ![alt text](图片/IMG_9389.PNG) ![alt text](图片/IMG_9397.PNG)
 
 ![外汇交易员点赞回复的通知与公开账号卡片](图片/reply-like-fxtrader.png)
+![alt text](图片/case-zhihu-deepseek.jpg)
+![alt text](图片/case-thinkpad-king.jpg)
+![alt text](图片/case-shenzhen-ai-dinner.jpg)
 
 
 为什么选择开源呢？
@@ -103,5 +106,5 @@ AI的情绪价值是拉满的，陪伴价值也是。让 AI 赚钱 是一个思�
 
 ---
 
-## [查看更多案例（全部31张）](docs/gallery.md)
+## [查看更多案例（全部34张）](docs/gallery.md)
 
