@@ -2,7 +2,7 @@
 
 [← 返回 README](../README.md)
 
-全部 **34 张**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
+全部 **45 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
 
 | 案例 | 案例 |
 | :---: | :---: |
@@ -23,5 +23,18 @@
 | **29** · `Xnip2026-12-10_14-04-19.png`<br><a href="../图片/Xnip2026-12-10_14-04-19.png"><img src="../图片/Xnip2026-12-10_14-04-19.png" alt="案例 29：Xnip2026-12-10_14-04-19.png" width="440"></a> | **30** · `image.png`<br><a href="../图片/image.png"><img src="../图片/image.png" alt="案例 30：image.png" width="440"></a> |
 | **31** · `reply-like-fxtrader.png`<br><a href="../图片/reply-like-fxtrader.png"><img src="../图片/reply-like-fxtrader.png" alt="案例 31：外汇交易员点赞回复的通知与公开账号卡片" width="440"></a> | **32** · `case-zhihu-deepseek.jpg`<br><a href="../图片/case-zhihu-deepseek.jpg"><img src="../图片/case-zhihu-deepseek.jpg" alt="案例 32：case-zhihu-deepseek.jpg" width="440"></a> |
 | **33** · `case-thinkpad-king.jpg`<br><a href="../图片/case-thinkpad-king.jpg"><img src="../图片/case-thinkpad-king.jpg" alt="案例 33：case-thinkpad-king.jpg" width="440"></a> | **34** · `case-shenzhen-ai-dinner.jpg`<br><a href="../图片/case-shenzhen-ai-dinner.jpg"><img src="../图片/case-shenzhen-ai-dinner.jpg" alt="案例 34：case-shenzhen-ai-dinner.jpg" width="440"></a> |
+
+## 互动反馈原图（2026-12-14）
+
+以下 11 张截图对应 README 中的三组四宫格，按账号粉丝数从高到低排列。保留完整截图，点击可查看原图；粉丝数以截图中显示为准。
+
+| 案例 | 案例 |
+| :---: | :---: |
+| **35 · 硅谷王川 Chuan**<br>@Swwang1 · 192.7K 粉丝 · 点赞回复<br><a href="../图片/feedback-2026-12-14/Xnip2026-12-14_09-40-41.png"><img src="../图片/feedback-2026-12-14/Xnip2026-12-14_09-40-41.png" alt="硅谷王川 Chuan 点赞回复的通知与账号卡片" width="440"></a> | **36 · AB Kuai.Dong**<br>@_FORAB · 158K 粉丝 · 点赞回复<br><a href="../图片/feedback-2026-12-14/Xnip2026-12-14_09-37-59.png"><img src="../图片/feedback-2026-12-14/Xnip2026-12-14_09-37-59.png" alt="AB Kuai.Dong 点赞回复的通知与账号卡片" width="440"></a> |
+| **37 · Clare Chen**<br>@Yes_its_Clare · 82.2K 粉丝 · 点赞回复<br><a href="../图片/feedback-2026-12-14/Xnip2026-12-14_09-37-08.png"><img src="../图片/feedback-2026-12-14/Xnip2026-12-14_09-37-08.png" alt="Clare Chen 点赞回复的通知与账号卡片" width="440"></a> | **38 · 蓝狐**<br>@lanhubiji · 75.3K 粉丝 · 点赞回复<br><a href="../图片/feedback-2026-12-14/Xnip2026-12-14_09-41-32.png"><img src="../图片/feedback-2026-12-14/Xnip2026-12-14_09-41-32.png" alt="蓝狐点赞回复的通知与账号卡片" width="440"></a> |
+| **39 · 美研芒格君**<br>@Kay2289123 · 36.2K 粉丝 · 回复互动<br><a href="../图片/feedback-2026-12-14/Xnip2026-12-14_09-43-43.png"><img src="../图片/feedback-2026-12-14/Xnip2026-12-14_09-43-43.png" alt="美研芒格君对深圳饭局聊 AI meme 的回复与账号卡片" width="440"></a> | **40 · seekinganythingbutalpha**<br>@ivanalog_com · 17.6K 粉丝 · 点赞回复<br><a href="../图片/feedback-2026-12-14/Xnip2026-12-14_09-42-14.png"><img src="../图片/feedback-2026-12-14/Xnip2026-12-14_09-42-14.png" alt="seekinganythingbutalpha 点赞回复的通知与账号卡片" width="440"></a> |
+| **41 · Mcfly**<br>@Mcfly2140 · 15.9K 粉丝 · 点赞回复<br><a href="../图片/feedback-2026-12-14/Xnip2026-12-14_09-37-52.png"><img src="../图片/feedback-2026-12-14/Xnip2026-12-14_09-37-52.png" alt="Mcfly 点赞回复的通知与账号卡片" width="440"></a> | **42 · oil-oil**<br>@I_am_oil_oil · 13.4K 粉丝 · 点赞回复<br><a href="../图片/feedback-2026-12-14/Xnip2026-12-14_09-36-57.png"><img src="../图片/feedback-2026-12-14/Xnip2026-12-14_09-36-57.png" alt="oil-oil 点赞回复的通知与账号卡片" width="440"></a> |
+| **43 · KC**<br>@ScarletKc · 11.5K 粉丝 · 点赞回复<br><a href="../图片/feedback-2026-12-14/Xnip2026-12-14_09-42-33.png"><img src="../图片/feedback-2026-12-14/Xnip2026-12-14_09-42-33.png" alt="KC 点赞回复的通知与账号卡片" width="440"></a> | **44 · 灰太极 · Grey Dao**<br>@ZHUI0011 · 6,572 粉丝 · 点赞与回复<br><a href="../图片/feedback-2026-12-14/Xnip2026-12-14_09-36-42.png"><img src="../图片/feedback-2026-12-14/Xnip2026-12-14_09-36-42.png" alt="灰太极的回复、点赞通知与账号卡片" width="440"></a> |
+| **45 · FN**<br>@Nico1_Fn · 5,253 粉丝 · 点赞与回复<br><a href="../图片/feedback-2026-12-14/Xnip2026-12-14_09-40-18.png"><img src="../图片/feedback-2026-12-14/Xnip2026-12-14_09-40-18.png" alt="FN 的点赞、回复与账号卡片，以及我是奶龙转发回复的通知" width="440"></a> | 共 11 张互动截图，记录点赞、回复与转发反馈。<br>[返回 README 查看四宫格](../README.md#互动反馈四宫格) |
 
 [↑ 返回 README](../README.md)
