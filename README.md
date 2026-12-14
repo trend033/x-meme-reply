@@ -43,44 +43,20 @@ meme 图让大家能噗嗤一笑，会心一笑，那就够了。至于赚不赚
 几天时间上千赞，相对于我这可怜的粉丝数，已经算是很夸张了。
 
 可惜现在已经不算回复的 impressions 了，不然很快就能有创作收益。
-![alt text](./图片/image.png)
 
 话不多说，上图最真实。
 
-## 互动反馈（四宫格）
-
-新增 11 张互动截图，按账号粉丝数从高到低整理为三组四宫格。每组按左上、右上、左下、右下的顺序阅读，最后一格为案例概览。粉丝数以截图中显示为准；截图记录于 2026 年 12 月 14 日。
-
-**第一组：硅谷王川 Chuan、AB Kuai.Dong、Clare Chen、蓝狐**
-
 [![互动反馈四宫格：硅谷王川 Chuan、AB Kuai.Dong、Clare Chen、蓝狐点赞回复](图片/feedback-grid-2026-12-14-1.png)](图片/feedback-grid-2026-12-14-1.png)
-
-**第二组：美研芒格君、seekinganythingbutalpha、Mcfly、oil-oil**
 
 [![互动反馈四宫格：美研芒格君回复，seekinganythingbutalpha、Mcfly、oil-oil 点赞回复](图片/feedback-grid-2026-12-14-2.png)](图片/feedback-grid-2026-12-14-2.png)
 
-**第三组：KC、灰太极 | Grey Dao、FN（@Nico1_Fn）**
+[![互动反馈四宫格：KC、灰太极与 FN 的互动，以及回复互动数据](图片/feedback-grid-2026-12-14-3.png)](图片/feedback-grid-2026-12-14-3.png)
 
-[![互动反馈四宫格：KC 点赞回复，灰太极与 FN 的点赞及回复，以及案例概览](图片/feedback-grid-2026-12-14-3.png)](图片/feedback-grid-2026-12-14-3.png)
+[![Meme 评论与互动案例](图片/case-grid-2026-12-14-1.png)](图片/case-grid-2026-12-14-1.png)
 
-点击拼图可查看高清版本，也可以[逐张查看这 11 张原图](docs/gallery.md#互动反馈原图2026-12-14)。
+[![Meme 案例：评论截图、知乎与 DeepSeek、ThinkPad、深圳饭局聊 AI](图片/case-grid-2026-12-14-2.png)](图片/case-grid-2026-12-14-2.png)
 
-## 更多 Meme 案例
-
-![alt text](图片/Xnip2026-12-09_15-06-43.png)
-![alt text](图片/Xnip2026-12-10_10-08-29.png)
-![alt text](图片/Xnip2026-12-09_15-10-53.png)
-![alt text](图片/Xnip2026-12-10_10-06-50.png)
-
-![alt text](图片/Xnip2026-12-10_10-07-45.png)
-![alt text](图片/Xnip2026-12-10_10-07-33.png)
-![alt text](图片/IMG_9389.PNG) ![alt text](图片/IMG_9397.PNG)
-
-![外汇交易员点赞回复的通知与公开账号卡片](图片/reply-like-fxtrader.png)
-![alt text](图片/case-zhihu-deepseek.jpg)
-![alt text](图片/case-thinkpad-king.jpg)
-![alt text](图片/case-shenzhen-ai-dinner.jpg)
-
+[![Meme 评论案例与外汇交易员点赞反馈](图片/case-grid-2026-12-14-3.png)](图片/case-grid-2026-12-14-3.png)
 
 为什么选择开源呢？
 
