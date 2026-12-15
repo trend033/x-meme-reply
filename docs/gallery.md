@@ -2,7 +2,7 @@
 
 [← 返回 README](../README.md)
 
-全部 **45 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
+全部 **50 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
 
 | 案例 | 案例 |
 | :---: | :---: |
@@ -26,7 +26,7 @@
 
 ## 互动反馈原图（2026-12-14）
 
-以下 11 张截图对应 README 中的三组四宫格，按账号粉丝数从高到低排列。保留完整截图，点击可查看原图；粉丝数以截图中显示为准。
+以下 11 张截图按账号粉丝数从高到低排列，已与后续新增案例一同整理到 README。保留完整截图，点击可查看原图；粉丝数以截图中显示为准。
 
 | 案例 | 案例 |
 | :---: | :---: |
@@ -36,5 +36,15 @@
 | **41 · Mcfly**<br>@Mcfly2140 · 15.9K 粉丝 · 点赞回复<br><a href="../图片/feedback-2026-12-14/Xnip2026-12-14_09-37-52.png"><img src="../图片/feedback-2026-12-14/Xnip2026-12-14_09-37-52.png" alt="Mcfly 点赞回复的通知与账号卡片" width="440"></a> | **42 · oil-oil**<br>@I_am_oil_oil · 13.4K 粉丝 · 点赞回复<br><a href="../图片/feedback-2026-12-14/Xnip2026-12-14_09-36-57.png"><img src="../图片/feedback-2026-12-14/Xnip2026-12-14_09-36-57.png" alt="oil-oil 点赞回复的通知与账号卡片" width="440"></a> |
 | **43 · KC**<br>@ScarletKc · 11.5K 粉丝 · 点赞回复<br><a href="../图片/feedback-2026-12-14/Xnip2026-12-14_09-42-33.png"><img src="../图片/feedback-2026-12-14/Xnip2026-12-14_09-42-33.png" alt="KC 点赞回复的通知与账号卡片" width="440"></a> | **44 · 灰太极 · Grey Dao**<br>@ZHUI0011 · 6,572 粉丝 · 点赞与回复<br><a href="../图片/feedback-2026-12-14/Xnip2026-12-14_09-36-42.png"><img src="../图片/feedback-2026-12-14/Xnip2026-12-14_09-36-42.png" alt="灰太极的回复、点赞通知与账号卡片" width="440"></a> |
 | **45 · FN**<br>@Nico1_Fn · 5,253 粉丝 · 点赞与回复<br><a href="../图片/feedback-2026-12-14/Xnip2026-12-14_09-40-18.png"><img src="../图片/feedback-2026-12-14/Xnip2026-12-14_09-40-18.png" alt="FN 的点赞、回复与账号卡片，以及我是奶龙转发回复的通知" width="440"></a> | 共 11 张互动截图，记录点赞、回复与转发反馈。<br>[返回 README 查看四宫格](../README.md) |
+
+## 新增案例原图（2026-12-15）
+
+账号反馈按截图中的粉丝数排列，meme 案例按回复本身的点赞数排列。
+
+| 案例 | 案例 |
+| :---: | :---: |
+| **46 · 拖拉机**<br>@tuolaji2024 · 59.8K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-15/reply-like-tuolaji.png"><img src="../图片/cases-2026-12-15/reply-like-tuolaji.png" alt="拖拉机点赞回复的通知与账号卡片，显示 59.8K 粉丝" width="440"></a> | **47 · 李非二**<br>@li9292 · 22.3K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-15/reply-like-li9292.png"><img src="../图片/cases-2026-12-15/reply-like-li9292.png" alt="李非二的账号卡片与点赞通知，显示 22.3K 粉丝" width="440"></a> |
+| **48 · 圣克鲁斯下小雪**<br>@2091996981snow · 16.6K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-15/reply-like-santacruzsnow.png"><img src="../图片/cases-2026-12-15/reply-like-santacruzsnow.png" alt="圣克鲁斯下小雪点赞回复的通知与账号卡片，显示 16.6K 粉丝" width="440"></a> | **49 · 皮夹克 meme**<br>239 赞 · 14.8K 浏览<br><a href="../图片/cases-2026-12-15/case-jensen-leather-jacket.png"><img src="../图片/cases-2026-12-15/case-jensen-leather-jacket.png" alt="皮夹克 meme 回复截图，显示 239 赞、14.8K 浏览" width="440"></a> |
+| **50 · AGI 延长寿命 meme**<br>56 赞 · 13.5K 浏览<br><a href="../图片/cases-2026-12-15/case-agi-longevity.png"><img src="../图片/cases-2026-12-15/case-agi-longevity.png" alt="AGI 延长寿命 meme 回复截图，显示 56 赞、13.5K 浏览" width="440"></a> | [返回 README 查看四宫格](../README.md) |
 
 [↑ 返回 README](../README.md)
