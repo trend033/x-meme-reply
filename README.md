@@ -84,7 +84,7 @@ meme 图让大家能噗嗤一笑，会心一笑，那就够了。至于赚不赚
 
 ## 真实案例 
 
-话不多说，上图最真实。
+话不多说，上图最真实。粗红色手绘框标出了作者的回评与称赞。
 
 | KC · 11.6K 粉丝 | NoaX · 10.7K 粉丝 |
 | :---: | :---: |
@@ -92,13 +92,13 @@ meme 图让大家能噗嗤一笑，会心一笑，那就够了。至于赚不赚
 
 [![账号互动反馈，按粉丝数从高到低排列](图片/feedback-grid-2026-12-15-1.png)](图片/feedback-grid-2026-12-15-1.png)
 
-[![账号互动反馈，按粉丝数从高到低排列](图片/feedback-grid-2026-12-15-2.png)](图片/feedback-grid-2026-12-15-2.png)
+[![账号互动反馈，红框标出作者回评，按粉丝数从高到低排列](图片/feedback-grid-2026-12-15-2-highlighted.png)](图片/feedback-grid-2026-12-15-2-highlighted.png)
 
 [![账号互动反馈，按粉丝数从高到低排列](图片/feedback-grid-2026-12-15-3.png)](图片/feedback-grid-2026-12-15-3.png)
 
-[![账号互动反馈，按粉丝数从高到低排列](图片/feedback-grid-2026-12-15-4.png)](图片/feedback-grid-2026-12-15-4.png)
+[![账号互动反馈，红框标出作者回评，按粉丝数从高到低排列](图片/feedback-grid-2026-12-15-4-highlighted.png)](图片/feedback-grid-2026-12-15-4-highlighted.png)
 
-[![账号互动反馈，按粉丝数从高到低排列](图片/feedback-grid-2026-12-15-5.png)](图片/feedback-grid-2026-12-15-5.png)
+[![账号互动反馈，红框标出作者回评，按粉丝数从高到低排列](图片/feedback-grid-2026-12-15-5-highlighted.png)](图片/feedback-grid-2026-12-15-5-highlighted.png)
 
 [![Meme 回复案例，按回复点赞数从高到低排列](图片/case-grid-2026-12-15-1.png)](图片/case-grid-2026-12-15-1.png)
 

@@ -1,0 +1,83 @@
+{
+  "updated": "2026-12-15",
+  "tool": "Built-in image_gen",
+  "method": "Extract only the generated red-ink artwork and composite it over the original screenshots. Preserve the original resolution and every pixel outside the red-ink overlay. Original source files are retained.",
+  "artifacts": [
+    {
+      "source": "图片/feedback-grid-2026-12-15-2.png",
+      "output": "图片/feedback-grid-2026-12-15-2-highlighted.png",
+      "width": 2860,
+      "height": 2723,
+      "source_sha256": "13ab322a7cda7e15b2ff7a34a1a2d767031e5a822e6f139585058fb9c3003223",
+      "output_sha256": "0ef6acce2358e894ce498ed36a587437808ff0318c21d536ad4732d30462b881",
+      "highlights": [
+        {
+          "author": "美研芒格君",
+          "quote": "这绝对是我那天的真实写照"
+        }
+      ],
+      "prompt": "Use case: precise-object-edit. Edit target: the provided 2860 x 2723 screenshot collage, used as factual evidence in a README. Add ONLY one thick bright red hand-drawn marker rectangular outline around the author reply body at the very bottom of the BOTTOM-RIGHT panel: the line of 哈哈哈 followed by “这绝对是我那天的真实写照”. Frame that entire visible reply text tightly with generous small padding. The reply is around 62%–88% of image width and 92%–94% of image height; do not frame the meme image or profile card. Annotation style: vivid red #ff3038, roughly 14 px thick at original resolution, slightly uneven freehand rectangular strokes, rounded ends, subtle overlapping corner strokes, no fill, no arrow, no extra label. CRITICAL: preserve the original screenshot content exactly as supplied. Keep every Chinese and English character, avatar, profile card, count, UI line, meme picture, layout, aspect ratio and crop unchanged. This is only a red-ink overlay; do not redraw, rewrite, translate, sharpen, stylize or invent any screenshot content. Keep the full input canvas and high resolution.",
+      "verification": {
+        "changed_pixels": 25482,
+        "changed_pixels_outside_red_ink": 0,
+        "extracted_red_pixels_per_frame": [
+          4452
+        ]
+      }
+    },
+    {
+      "source": "图片/feedback-grid-2026-12-15-4.png",
+      "output": "图片/feedback-grid-2026-12-15-4-highlighted.png",
+      "width": 2860,
+      "height": 2527,
+      "source_sha256": "d59343557748ea2f88f895706d3eeb40922ab3ce7b4b749d820bfda45331622d",
+      "output_sha256": "3bba83643329a7fbcd03044b30fcdc8043b5851b9e9c5be981260b24f7fa7ea6",
+      "highlights": [
+        {
+          "author": "0x橙学炒币",
+          "quote": "这动图可以啊"
+        }
+      ],
+      "prompt": "Use case: precise-object-edit. Edit target: the provided 2860 x 2527 screenshot collage, used as factual evidence in a README. Add ONLY one thick bright red hand-drawn marker rectangular outline around the author reply text “这动图可以啊” near the TOP of the TOP-RIGHT panel, directly below “Replying to @trend033” in the blue-black notification strip from 0x橙学炒币. Frame only that reply body with small generous padding. Approximate location: 58%–67% of image width, 9%–13% of image height. Do not frame the account name, profile card, likes or text in any other panel. Annotation style: vivid red #ff3038, roughly 14 px thick at original resolution, slightly uneven freehand rectangular strokes, rounded ends, subtle overlapping corner strokes, no fill, no arrow, no extra label. CRITICAL: preserve the original screenshot content exactly as supplied. Keep every Chinese and English character, avatar, profile card, count, UI line, meme picture, layout, aspect ratio and crop unchanged. This is only a red-ink overlay; do not redraw, rewrite, translate, sharpen, stylize or invent any screenshot content. Keep the full input canvas and high resolution.",
+      "verification": {
+        "changed_pixels": 12895,
+        "changed_pixels_outside_red_ink": 0,
+        "extracted_red_pixels_per_frame": [
+          2499
+        ]
+      }
+    },
+    {
+      "source": "图片/feedback-grid-2026-12-15-5.png",
+      "output": "图片/feedback-grid-2026-12-15-5-highlighted.png",
+      "width": 2860,
+      "height": 3121,
+      "source_sha256": "e241547bef1049d4f96a927e1e3754b0eeeb1c72e9ac5d084044066065a85179",
+      "output_sha256": "bc878a25fc7f46d10c2a49519ac8695501939461dd4c94212668ee021b9fc8f6",
+      "highlights": [
+        {
+          "author": "VICTOTY",
+          "quote": "非常形象👍🏻"
+        },
+        {
+          "author": "灰太极 | Grey Dao",
+          "quote": "你是真看进去了。"
+        },
+        {
+          "author": "Sloane姐",
+          "quote": "哈哈哈哈"
+        }
+      ],
+      "prompt": "Use case: precise-object-edit. Edit target: the provided 2860 x 3121 screenshot collage, used as factual evidence in a README. Add ONLY THREE thick bright red hand-drawn marker rectangular outlines around these existing positive author reply bodies: (1) TOP-LEFT panel: “非常形象👍🏻” from VICTOTY, below Replying to @trend033, around x 8%–15%, y 15%–17% of the full image. (2) TOP-RIGHT panel: “你是真看进去了。” from 灰太极 | Grey Dao, below Replying to @trend033, around x 56%–67%, y 19%–21%. (3) BOTTOM-RIGHT panel: the “哈哈哈哈” reply from Sloane姐 near the TOP of that panel, below Replying to @trend033, around x 58%–65%, y 62%–64%. Each frame should tightly enclose only its actual visible reply body with small generous padding, leaving the white text unobstructed. Leave the lower-left FN panel unchanged. Annotation style: vivid red #ff3038, roughly 14 px thick at original resolution, slightly uneven freehand rectangular strokes, rounded ends, subtle overlapping corner strokes, no fill, no arrow, no extra label. CRITICAL: preserve the original screenshot content exactly as supplied. Keep every Chinese and English character, avatar, profile card, count, UI line, meme picture, layout, aspect ratio and crop unchanged. This is only a red-ink overlay; do not redraw, rewrite, translate, sharpen, stylize or invent any screenshot content. Keep the full input canvas and high resolution.",
+      "verification": {
+        "changed_pixels": 28913,
+        "changed_pixels_outside_red_ink": 0,
+        "extracted_red_pixels_per_frame": [
+          1356,
+          1771,
+          1172
+        ]
+      }
+    }
+  ]
+}
