@@ -18,6 +18,28 @@ python3 scripts/install.py
 
 [安装与使用教程](docs/getting-started.md) · [配置与排障](docs/configuration.md) · [Skill 入口](skills/x-meme-reply/SKILL.md) · [English](README.en.md)
 
+## 用一段提示词让 Codex 安装和使用
+
+将下面这段话复制到本机 Codex：
+
+```text
+请在我的电脑上安装并配置 x-meme-reply，让我之后发一个 X 帖子链接就能制作 meme。仓库：https://github.com/trend033/x-meme-reply
+
+1. 在合适的本地目录克隆仓库；如已有仓库，先检查工作区并用 git pull --ff-only 更新，保留我的本地改动。先读 README.md、docs/getting-started.md、docs/configuration.md、skills/x-meme-reply/SKILL.md 和 data/ 下的图库版本索引，按最新文档完成实际安装。
+
+2. 检查 Python 3.10+，在项目虚拟环境中安装 Pillow==11.3.0，用该环境执行 scripts/install.py。技能目录使用本机实际配置，默认是 ${CODEX_HOME:-$HOME/.codex}/skills。已有同名技能若为最新版则复用；需要更新时，先检查差异，把旧目录完整备份到技能目录之外，再安装新版并保留个人配置。后续机械脚本都使用这个虚拟环境的 Python。
+
+3. 下载新版完整图库，包括静态包和全部 GIF 分片。以版本索引中的 URL、文件大小和 SHA256 为准，下载前告知总大小并检查下载及解压所需磁盘空间。使用支持断点续传和失败重试的方式，已下载的包先校验再复用。下载任务后台运行，以不超过 30 秒的间隔检查实际进度，并主动在对话中汇报：当前文件、已下载/总大小、总进度百分比、速度和预计剩余时间；进度必须来自实际数据，无法估计剩余时间就如实说明。下载无进展、重试、单个文件完成和全部完成时也要汇报。校验和解压耗时较长时，同样每 30 秒报告当前阶段。
+
+4. 先校验所有下载包的 SHA256，再把静态与 GIF 分别解压到两个独立的空目录。各分片是独立 ZIP，逐个解压到对应目录，不拼接、不覆盖已有素材。全部分片解压后，用 scripts/check_library.py 分别检查两套 library/manifest.json，确认素材路径、哈希和技术信息通过校验。
+
+5. 从 docs/config.example.json 创建本地配置，把 local_library.static_manifest 和 local_library.gif_manifest 填成实际 manifest 的绝对路径。默认 media_mode=static、variant_count=1、scoring=false，保留 GIF 和 mixed 模式可用。模型角色使用本机实际可用且支持图片输入的模型与推理档位；核对只读读帖、查看完整源图、排字和交付实际图片附件的能力。此配置不会自动加载，后续制作指令中要显式要求读取它。缺少能力或校验失败时，准确报告阻塞点与已完成步骤。
+
+6. 完成后告知技能、虚拟环境、两套图库和配置的绝对路径、校验结果，以及离线图库 library/index.html 的打开位置。给出三条可直接复制的使用提示词，均包含实际配置路径和 $x-meme-reply：默认静态单图、media_mode=gif、media_mode=mixed 且 gif_ratio=0.4。帖子链接留作由我替换的占位符。若需要重启 Codex 会话才能发现技能，明确说明，并提供包含实际技能路径、配置路径和制作要求的完整接续提示词。
+
+7. 如果我已提供帖子链接，在技能可用后直接制作；否则安装完成后请我发一条 X 帖子链接。制作时读取完整原帖及全部源图，默认生成一张图，图内简体中文，附中英笑点说明和实际图片文件；仅制作与交付，不发布、不自动回帖。只有实际安装、下载、校验和能力检查完成后，才报告相应步骤成功。
+```
+
 ## 做了一个搞笑meme评论的 skill，3 天就 1.2K 点赞。
 
 预计10 来天能有万赞
