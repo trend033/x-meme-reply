@@ -2,7 +2,7 @@
 
 [← 返回 README](../README.md)
 
-全部 **50 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
+全部 **52 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
 
 | 案例 | 案例 |
 | :---: | :---: |
@@ -44,7 +44,8 @@
 | 案例 | 案例 |
 | :---: | :---: |
 | **46 · 拖拉机**<br>@tuolaji2024 · 59.8K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-15/reply-like-tuolaji.png"><img src="../图片/cases-2026-12-15/reply-like-tuolaji.png" alt="拖拉机点赞回复的通知与账号卡片，显示 59.8K 粉丝" width="440"></a> | **47 · 李非二**<br>@li9292 · 22.3K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-15/reply-like-li9292.png"><img src="../图片/cases-2026-12-15/reply-like-li9292.png" alt="李非二的账号卡片与点赞通知，显示 22.3K 粉丝" width="440"></a> |
-| **48 · 圣克鲁斯下小雪**<br>@2091996981snow · 16.6K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-15/reply-like-santacruzsnow.png"><img src="../图片/cases-2026-12-15/reply-like-santacruzsnow.png" alt="圣克鲁斯下小雪点赞回复的通知与账号卡片，显示 16.6K 粉丝" width="440"></a> | **49 · 皮夹克 meme**<br>239 赞 · 14.8K 浏览<br><a href="../图片/cases-2026-12-15/case-jensen-leather-jacket.png"><img src="../图片/cases-2026-12-15/case-jensen-leather-jacket.png" alt="皮夹克 meme 回复截图，显示 239 赞、14.8K 浏览" width="440"></a> |
-| **50 · AGI 延长寿命 meme**<br>56 赞 · 13.5K 浏览<br><a href="../图片/cases-2026-12-15/case-agi-longevity.png"><img src="../图片/cases-2026-12-15/case-agi-longevity.png" alt="AGI 延长寿命 meme 回复截图，显示 56 赞、13.5K 浏览" width="440"></a> | [返回 README 查看四宫格](../README.md) |
+| **48 · 圣克鲁斯下小雪**<br>@2091996981snow · 16.6K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-15/reply-like-santacruzsnow.png"><img src="../图片/cases-2026-12-15/reply-like-santacruzsnow.png" alt="圣克鲁斯下小雪点赞回复的通知与账号卡片，显示 16.6K 粉丝" width="440"></a> | **49 · 皮夹克 meme**<br>263 赞 · 15.9K 浏览<br><a href="../图片/cases-2026-12-15/case-jensen-leather-jacket.png"><img src="../图片/cases-2026-12-15/case-jensen-leather-jacket.png" alt="皮夹克 meme 回复截图，显示 263 赞、15.9K 浏览" width="440"></a> |
+| **50 · AGI 延长寿命 meme**<br>58 赞 · 14.3K 浏览<br><a href="../图片/cases-2026-12-15/case-agi-longevity.png"><img src="../图片/cases-2026-12-15/case-agi-longevity.png" alt="AGI 延长寿命 meme 回复截图，显示 58 赞、14.3K 浏览" width="440"></a> | **51 · 1024**<br>@1024DevHub · 20K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-15/reply-like-1024.png"><img src="../图片/cases-2026-12-15/reply-like-1024.png" alt="1024 点赞回复的通知与账号卡片，显示 20K 粉丝" width="440"></a> |
+| **52 · 0x橙学炒币**<br>@sky27867843 · 13.5K 粉丝 · 点赞与回复<br><a href="../图片/cases-2026-12-15/reply-like-0x-orange.png"><img src="../图片/cases-2026-12-15/reply-like-0x-orange.png" alt="0x橙学炒币点赞及回复的通知与账号卡片，显示 13.5K 粉丝" width="440"></a> | [返回 README 查看四宫格](../README.md) |
 
 [↑ 返回 README](../README.md)
