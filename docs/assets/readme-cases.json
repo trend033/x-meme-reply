@@ -71,6 +71,12 @@
           "value": 22300
         },
         {
+          "source": "图片/cases-2026-12-15/reply-like-1024.png",
+          "label": "1024 · 20K 粉丝",
+          "metric": "followers",
+          "value": 20000
+        },
+        {
           "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-42-14.png",
           "label": "seekinganythingbutalpha · 17.6K 粉丝",
           "metric": "followers",
@@ -81,18 +87,24 @@
           "label": "圣克鲁斯下小雪 · 16.6K 粉丝",
           "metric": "followers",
           "value": 16600
-        },
-        {
-          "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-37-52.png",
-          "label": "Mcfly · 15.9K 粉丝",
-          "metric": "followers",
-          "value": 15900
         }
       ]
     },
     {
       "image": "图片/feedback-grid-2026-12-15-4.png",
       "cases": [
+        {
+          "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-37-52.png",
+          "label": "Mcfly · 15.9K 粉丝",
+          "metric": "followers",
+          "value": 15900
+        },
+        {
+          "source": "图片/cases-2026-12-15/reply-like-0x-orange.png",
+          "label": "0x橙学炒币 · 13.5K 粉丝",
+          "metric": "followers",
+          "value": 13500
+        },
         {
           "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-36-57.png",
           "label": "oil-oil · 13.4K 粉丝",
@@ -104,7 +116,12 @@
           "label": "KC · 11.5K 粉丝",
           "metric": "followers",
           "value": 11500
-        },
+        }
+      ]
+    },
+    {
+      "image": "图片/feedback-grid-2026-12-15-5.png",
+      "cases": [
         {
           "source": "图片/Xnip2026-12-10_10-07-45.png",
           "label": "VICTOTY · 8,924 粉丝",
@@ -116,12 +133,7 @@
           "label": "灰太极 · Grey Dao · 6,572 粉丝",
           "metric": "followers",
           "value": 6572
-        }
-      ]
-    },
-    {
-      "image": "图片/feedback-grid-2026-12-15-5.png",
-      "cases": [
+        },
         {
           "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-40-18.png",
           "label": "FN · 5,253 粉丝",
@@ -133,14 +145,6 @@
           "label": "Sloane姐 · 4,026 粉丝",
           "metric": "followers",
           "value": 4026
-        },
-        {
-          "source": "图片/IMG_9389.PNG",
-          "label": "点赞通知"
-        },
-        {
-          "source": "图片/IMG_9397.PNG",
-          "label": "点赞通知"
         }
       ]
     },
@@ -149,9 +153,9 @@
       "cases": [
         {
           "source": "图片/cases-2026-12-15/case-jensen-leather-jacket.png",
-          "label": "皮夹克 meme · 239 赞",
+          "label": "皮夹克 meme · 263 赞",
           "metric": "reply_likes",
-          "value": 239
+          "value": 263
         },
         {
           "source": "图片/Xnip2026-12-09_15-06-43.png",
@@ -161,9 +165,9 @@
         },
         {
           "source": "图片/cases-2026-12-15/case-agi-longevity.png",
-          "label": "AGI 延长寿命 meme · 56 赞",
+          "label": "AGI 延长寿命 meme · 58 赞",
           "metric": "reply_likes",
-          "value": 56
+          "value": 58
         },
         {
           "source": "图片/Xnip2026-12-10_10-08-29.png",
@@ -212,11 +216,28 @@
           "value": 22
         },
         {
+          "source": "图片/Xnip2026-12-09_15-08-39.png",
+          "label": "见好就收 meme · 20 赞",
+          "metric": "reply_likes",
+          "value": 20
+        },
+        {
           "source": "图片/case-shenzhen-ai-dinner.jpg",
           "label": "深圳饭局聊 AI meme · 19 赞",
           "metric": "reply_likes",
           "value": 19
         },
+        {
+          "source": "图片/Xnip2026-12-09_15-07-59.png",
+          "label": "AI 猜测与天气预报 meme · 11 赞",
+          "metric": "reply_likes",
+          "value": 11
+        }
+      ]
+    },
+    {
+      "image": "图片/case-grid-2026-12-15-4.png",
+      "cases": [
         {
           "source": "图片/Xnip2026-12-09_15-07-19.png",
           "label": "特朗普股市 meme · 10 赞",
@@ -226,6 +247,14 @@
         {
           "source": "图片/image.png",
           "label": "账号互动数据"
+        },
+        {
+          "source": "图片/IMG_9389.PNG",
+          "label": "点赞通知"
+        },
+        {
+          "source": "图片/IMG_9397.PNG",
+          "label": "点赞通知"
         }
       ]
     }
