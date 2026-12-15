@@ -4,7 +4,7 @@
 
 配置见 config.example.json 与 config.schema.json（均在本 references 目录）。默认 static / 一张 / 不评分；gif 为纯 GIF；mixed 按 0～1 比例稳定选一次。生成前保存 request_id、配置与实际选择；所有重试沿用同值，不因 GIF 失败选静态。不同请求 ID 才有新的稳定抽样。
 
-角色 creator/layout/background/reporter/comparator 都是可配置的真实模型 ID。当前来源实现实际使用 `tg/gpt-6.1-sol`、effort `low`；这是内部路由参考，不是公开可购买模型或服务承诺。公开用户填写自己账户可用的支持图片模型；不固定 Astra high，不包含 CLI rollout、凭据、代理或固定安装路径。没有 reviewer/final-review 角色。
+角色 creator/layout/background/reporter/comparator 都使用可配置的官方模型 ID。示例使用 `gpt-5.4`、effort `low`；[官方模型说明](https://developers.openai.com/api/docs/models/gpt-5.4.md)明确支持文本与图片输入、文本输出和 low 推理。可按账户权限更换支持所需图片输入和推理档位的官方模型；成图仍由宿主排字与本地素材完成。配置不包含凭据、代理或固定安装路径。没有 reviewer/final-review 角色。
 
 每个推理调用 300 秒，至多两次同输入，只有确认旧请求/进程已结束的超时可重试一次；认证错误、启动失败、不可读图、格式错误不作基础设施重试。内容修正占原两次内容预算；查找占原两次查找预算。全任务模型最多两个并发；各阶段用无工具/不可执行外部写入的独立推理上下文。记录实际模型/effort/输入图片顺序及 hash、响应状态与耗时，不保存账号日志或认证配置。不自动修改宿主路由。
 

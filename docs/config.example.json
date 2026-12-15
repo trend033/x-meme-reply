@@ -5,23 +5,23 @@
   "scoring": false,
   "roles": {
     "creator": {
-      "model": "<your-account-available-model-id>",
+      "model": "gpt-5.4",
       "effort": "low"
     },
     "layout": {
-      "model": "<your-account-available-model-id>",
+      "model": "gpt-5.4",
       "effort": "low"
     },
     "background": {
-      "model": "<your-account-available-model-id>",
+      "model": "gpt-5.4",
       "effort": "low"
     },
     "reporter": {
-      "model": "<your-account-available-model-id>",
+      "model": "gpt-5.4",
       "effort": "low"
     },
     "comparator": {
-      "model": "<your-account-available-model-id>",
+      "model": "gpt-5.4",
       "effort": "low"
     }
   },

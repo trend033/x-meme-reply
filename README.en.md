@@ -26,7 +26,7 @@ Default destination: `${CODEX_HOME:-$HOME/.codex}/skills/x-meme-reply`. Existing
 
 ## Requirements
 
-Bring a read-only connector/browser that reads complete posts and all source media, image-aware inference, accurate caption rendering, and attachment delivery. Configure creator/layout/background/reporter and optional comparator with account-available model IDs. The source used internal `tg/gpt-6.1-sol low`; this is not a public service promise. Calls have a 300-second deadline, at most one identical-input confirmed-ended timeout retry, and at most two concurrent model calls. Each lane has two content and two lookup attempts. There is no reviewer/final-review role.
+Bring a read-only connector/browser that reads complete posts and all source media, image-aware inference, accurate caption rendering, and attachment delivery. Configure creator/layout/background/reporter and optional comparator with official model IDs. The example uses `gpt-5.4` with `low` reasoning effort; each role remains configurable. See the [official model and configuration notes](docs/configuration.md). Calls have a 300-second deadline, at most one identical-input confirmed-ended timeout retry, and at most two concurrent model calls. Each lane has two content and two lookup attempts. There is no reviewer/final-review role.
 
 Use the [configuration example](docs/config.example.json) and [skill contract](skills/x-meme-reply/SKILL.md). No credentials or production runtime are bundled. Incomplete inputs or unavailable capabilities produce explicit incomplete results, never invented scores.
 
