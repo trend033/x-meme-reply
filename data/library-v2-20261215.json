@@ -1,0 +1,54 @@
+{
+  "version": "meme-library-v2-20261215",
+  "release": "https://github.com/trend033/x-meme-reply/releases/tag/meme-library-v1",
+  "assets": [
+    {
+      "name": "x-meme-static-v2-20261215-part01.zip",
+      "bytes": 875678978,
+      "sha256": "6901b6d7fd81fec2b406e505fd53ea2c3acaafd6353b4385f588ac74f89194fd",
+      "url": "https://github.com/trend033/x-meme-reply/releases/download/meme-library-v1/x-meme-static-v2-20261215-part01.zip"
+    },
+    {
+      "name": "x-meme-gif-v2-20261215-part01.zip",
+      "bytes": 1496481230,
+      "sha256": "00d3fe7d5cbc0c0474742952ad53d92a5dde88b0f91ecac8e923fde715b8d44d",
+      "url": "https://github.com/trend033/x-meme-reply/releases/download/meme-library-v1/x-meme-gif-v2-20261215-part01.zip"
+    },
+    {
+      "name": "x-meme-gif-v2-20261215-part02.zip",
+      "bytes": 1496646458,
+      "sha256": "45395e11ec23f9ea342ca976cd093ff7691bf138e04634031e6b4f5908e48366",
+      "url": "https://github.com/trend033/x-meme-reply/releases/download/meme-library-v1/x-meme-gif-v2-20261215-part02.zip"
+    },
+    {
+      "name": "x-meme-gif-v2-20261215-part03.zip",
+      "bytes": 1496714810,
+      "sha256": "5dc2b4197dfe0f70948e3617abc6147a9be9581dd6b214b56a4944bdf26dbbf6",
+      "url": "https://github.com/trend033/x-meme-reply/releases/download/meme-library-v1/x-meme-gif-v2-20261215-part03.zip"
+    },
+    {
+      "name": "x-meme-gif-v2-20261215-part04.zip",
+      "bytes": 1285183849,
+      "sha256": "c369e38c10f1e1d216dc355d7c5982d06acb29ef8997fc0bd49011310b671dfb",
+      "url": "https://github.com/trend033/x-meme-reply/releases/download/meme-library-v1/x-meme-gif-v2-20261215-part04.zip"
+    }
+  ],
+  "stats": {
+    "static": {
+      "inventory": 3156,
+      "bytes": 864852606,
+      "eligible": 2802,
+      "eligible_zh-CN": 867,
+      "eligible_any": 1010,
+      "eligible_en": 925
+    },
+    "gif": {
+      "inventory": 2000,
+      "bytes": 3397152467,
+      "eligible": 1972,
+      "eligible_en": 995,
+      "original_bytes": 2368658473,
+      "eligible_zh-CN": 977
+    }
+  }
+}

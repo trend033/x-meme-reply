@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "version",
+    "media_kind",
+    "count",
+    "templates"
+  ],
+  "properties": {
+    "version": {
+      "const": "meme-library-v2-20261215"
+    },
+    "media_kind": {
+      "enum": [
+        "static",
+        "gif"
+      ]
+    },
+    "count": {
+      "type": "integer"
+    },
+    "templates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "path",
+          "sha256",
+          "technical_eligible",
+          "publication_authorized"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "pattern": "^(media/)[^/]+$"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "technical_eligible": {
+            "type": "boolean"
+          },
+          "publication_authorized": {
+            "const": false
+          },
+          "source_original": {
+            "type": "object",
+            "required": [
+              "path",
+              "sha256"
+            ],
+            "properties": {
+              "path": {
+                "type": "string",
+                "pattern": "^originals/[^/]+$"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

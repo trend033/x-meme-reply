@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "status",
+    "actual_media_mode",
+    "variant_count",
+    "scoring_enabled",
+    "variants",
+    "comparison",
+    "recommended_variant",
+    "publish_performed",
+    "reply_url",
+    "post_generation_visual_review_performed",
+    "post_generation_layout_review_performed"
+  ],
+  "properties": {
+    "status": {
+      "enum": [
+        "incomplete",
+        "ready_for_delivery"
+      ]
+    },
+    "actual_media_mode": {
+      "enum": [
+        "static",
+        "gif"
+      ]
+    },
+    "variant_count": {
+      "enum": [
+        1,
+        2
+      ]
+    },
+    "scoring_enabled": {
+      "type": "boolean"
+    },
+    "variants": {
+      "type": "array",
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "image",
+          "humor_score"
+        ],
+        "properties": {
+          "image": {
+            "type": "string"
+          },
+          "humor_score": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 10
+          }
+        }
+      }
+    },
+    "comparison": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "recommended_variant": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "enum": [
+        null,
+        0,
+        1
+      ]
+    },
+    "publish_performed": {
+      "const": false
+    },
+    "reply_url": {
+      "const": null
+    },
+    "post_generation_visual_review_performed": {
+      "const": false
+    },
+    "post_generation_layout_review_performed": {
+      "const": false
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "scoring_enabled": {
+            "const": false
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "comparison": {
+            "const": null
+          },
+          "recommended_variant": {
+            "const": null
+          },
+          "variants": {
+            "items": {
+              "properties": {
+                "humor_score": {
+                  "const": null
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "ready_for_delivery"
+          },
+          "variant_count": {
+            "const": 2
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "variants": {
+            "minItems": 2
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "ready_for_delivery"
+          },
+          "variant_count": {
+            "const": 1
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "variants": {
+            "minItems": 1,
+            "maxItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

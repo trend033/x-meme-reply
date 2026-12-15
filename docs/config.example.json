@@ -1,29 +1,40 @@
 {
-  "note": "Documentation-only role map; host adapter required. Replace placeholders with account-available model IDs. Do not add secrets.",
+  "media_mode": "static",
+  "gif_ratio": 0.5,
+  "variant_count": 1,
+  "scoring": false,
   "roles": {
     "creator": {
-      "model": "<your-vision-model-id>",
-      "effort": "medium"
+      "model": "<your-account-available-model-id>",
+      "effort": "low"
     },
-    "reviewer": {
-      "model": "<your-vision-model-id>",
-      "effort": "high"
+    "layout": {
+      "model": "<your-account-available-model-id>",
+      "effort": "low"
     },
-    "comparator": {
-      "model": "<your-vision-model-id>",
-      "effort": "high"
+    "background": {
+      "model": "<your-account-available-model-id>",
+      "effort": "low"
     },
     "reporter": {
-      "model": "<your-model-id>",
-      "effort": "medium"
+      "model": "<your-account-available-model-id>",
+      "effort": "low"
+    },
+    "comparator": {
+      "model": "<your-account-available-model-id>",
+      "effort": "low"
     }
   },
   "inference": {
     "tools_enabled": false,
-    "timeout_seconds": 120,
-    "timeout_retries": 1,
+    "timeout_seconds": 300,
+    "max_attempts": 2,
+    "retry_only": "confirmed-ended-timeout",
     "max_concurrency": 2
   },
-  "local_library": null,
+  "local_library": {
+    "static_manifest": null,
+    "gif_manifest": null
+  },
   "publish_performed": false
 }

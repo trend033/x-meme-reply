@@ -2,19 +2,19 @@
 
 ![我是来搞笑的 — a serious orange cat holding a rubber chicken](docs/assets/cover-meme.png)
 
-An agent skill that turns one X post into **two complete memes with different templates and different jokes**, with image-based review, genuine comparative scoring, and a Chinese/English report. **Creation only. Nothing is posted.**
+An agent skill that turns one X post into **one complete static or animated GIF meme by default**, with optional two distinct original templates and separately enabled comparative scoring, plus a Chinese/English report. No independent post-generation review is performed; two variants may share a joke. **Creation only. Nothing is posted.**
 
 [All 50 examples](docs/gallery.md) · [中文 README](README.md) · [Installation and usage (Chinese)](docs/getting-started.md) · [Configuration and troubleshooting (Chinese)](docs/configuration.md) · [Skill](skills/x-meme-reply/SKILL.md)
 
 ## Install
 
-Currently, only image memes are supported. GIF mode will be added if more people use the skill.
+Modes: `static` (default), `gif`, and stable per-request `mixed` with configurable GIF ratio 0–1. Default: one variant, scoring off. GIF failure never falls back to static. See the [v2 release download guide](docs/getting-started.md).
 
 **[Download the Meme Library (3,156 templates, about 851 MB)](https://github.com/trend033/x-meme-reply/releases/download/meme-library-v1/x-meme-library-3156.zip)**
 
 After extracting, open `index.html` for offline browsing and give the skill the absolute path to the extracted `manifest.json` (image paths resolve relative to its directory).
 
-Requires Git and Python 3.9+. Run from a new parent location:
+Requires Git and Python 3.10+ (Pillow 11.3.0 for mechanical helpers). Run from a new parent location:
 
 ```sh
 git clone https://github.com/trend033/x-meme-reply.git
@@ -26,9 +26,9 @@ Default destination: `${CODEX_HOME:-$HOME/.codex}/skills/x-meme-reply`. Existing
 
 ## Requirements
 
-This is an instruction package, not a standalone bot. Bring a read-only connector/browser that can read the entire post and relevant media, an image tool that preserves original templates and adds accurate text, and vision-capable inference with isolated contexts and cancellable 120-second calls. Map creator/reviewer/comparator/reporter roles to models actually available to your account. Planning needs medium reasoning, review/comparison high or a documented equivalent. Internal aliases from the original environment are not public services. A local template library is optional and read-only.
+Bring a read-only connector/browser that reads complete posts and all source media, image-aware inference, accurate caption rendering, and attachment delivery. Configure creator/layout/background/reporter and optional comparator with account-available model IDs. The source used internal `tg/gpt-6.1-sol low`; this is not a public service promise. Calls have a 300-second deadline, at most one identical-input confirmed-ended timeout retry, and at most two concurrent model calls. Each lane has two content and two lookup attempts. There is no reviewer/final-review role.
 
-Use the role-map [example](docs/config.example.json) as documentation for your host adapter; it is not automatically loaded and contains no authentication. If required models, complete source media, image inputs, or isolation are unavailable, stop and report incomplete. Never invent a score or silently lower the review standard.
+Use the [configuration example](docs/config.example.json) and [skill contract](skills/x-meme-reply/SKILL.md). No credentials or production runtime are bundled. Incomplete inputs or unavailable capabilities produce explicit incomplete results, never invented scores.
 
 ## Invoke
 
@@ -36,11 +36,11 @@ Replace this placeholder with a real single-post URL:
 
 ```text
 Use $x-meme-reply for https://x.com/<author>/status/<numeric-id>.
-Create two complete memes using different templates and different jokes.
-Use English inside the images. Review full-size and 360px versions,
-give genuine comparison scores and Chinese/English explanations. Do not publish.
+Create one complete static meme, scoring off, with English image text
+and Chinese/English explanations. Optionally request gif/mixed, two variants,
+and separately enable comparison scoring. Deliver files only; do not publish.
 ```
 
 ![Workflow](docs/assets/workflow.svg)
 
-Read the entire post, create A/B independently with no cross-fed drafts, preserve template identity and fixed text, review both actual image sizes, then compare the visible jokes. One targeted repair is allowed; timeout retries are bounded. Outputs include PNGs, mobile previews, offline embedded `report.html`, relative-image `report.md`, and evidence-linked `result.json`. Always `publish_performed=false` and `reply_url=null`.
+Read the entire post and all media, preserve original templates and fixed text, then mechanically render one static/GIF by default. Two independent lanes and actual comparison are separate options. No final content, visual, or layout review is added. Outputs include actual images, previews, offline embedded report.html, report.md and result.json; scores remain null unless comparison ran. Always publish_performed=false and reply_url=null.

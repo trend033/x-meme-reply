@@ -4,11 +4,11 @@
 
 ## 安装与使用
 
-目前仅支持图片 meme；后续使用人数多了，会增加 GIF 模式。
+支持 `static`、真多帧 `gif`、按比例稳定选择的 `mixed` 三模式。默认静态单图、不评分、无成图后独立审核；可选双图，双图评分另行开启。双图允许同笑点，但原模板不同。
 
-**[下载 Meme 图库（3,156 张，约851 MB）](https://github.com/trend033/x-meme-reply/releases/download/meme-library-v1/x-meme-library-3156.zip)**
+**[下载旧版静态图库（3,156 张，保留兼容）](https://github.com/trend033/x-meme-reply/releases/download/meme-library-v1/x-meme-library-3156.zip)**
 
-解压后打开 `index.html` 离线浏览，并向 skill 提供解压后 `manifest.json` 的绝对路径（图片相对于该 manifest 所在目录解析）。
+新版含 3,156 静态图与 2,000 GIF 库存（技术可用 1,972），保留原素材与来源身份，通过[既有 Release](https://github.com/trend033/x-meme-reply/releases/tag/meme-library-v1) 分发。[新版下载、校验、分片解压和三模式配置](docs/getting-started.md)；打开解压目录 `library/index.html` 离线分页浏览。图库技术可用不等于版权授权。
 
 ```sh
 git clone https://github.com/trend033/x-meme-reply.git

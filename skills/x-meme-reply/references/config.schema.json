@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "media_mode": {
+      "enum": [
+        "static",
+        "gif",
+        "mixed"
+      ]
+    },
+    "gif_ratio": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "variant_count": {
+      "enum": [
+        1,
+        2
+      ]
+    },
+    "scoring": {
+      "type": "boolean"
+    },
+    "roles": {
+      "type": "object"
+    },
+    "local_library": {
+      "type": "object"
+    },
+    "inference": {
+      "type": "object",
+      "properties": {
+        "timeout_seconds": {
+          "const": 300
+        },
+        "max_attempts": {
+          "const": 2
+        },
+        "max_concurrency": {
+          "const": 2
+        },
+        "tools_enabled": {
+          "const": false
+        }
+      }
+    },
+    "publish_performed": {
+      "const": false
+    }
+  },
+  "required": [
+    "media_mode",
+    "gif_ratio",
+    "variant_count",
+    "scoring"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "scoring": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "variant_count": {
+            "const": 2
+          }
+        }
+      }
+    }
+  ]
+}
