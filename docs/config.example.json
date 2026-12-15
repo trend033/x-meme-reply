@@ -5,23 +5,23 @@
   "scoring": false,
   "roles": {
     "creator": {
-      "model": "gpt-5.4",
+      "model": "gpt-6.1-sol",
       "effort": "low"
     },
     "layout": {
-      "model": "gpt-5.4",
+      "model": "gpt-6.1-sol",
       "effort": "low"
     },
     "background": {
-      "model": "gpt-5.4",
+      "model": "gpt-6.1-sol",
       "effort": "low"
     },
     "reporter": {
-      "model": "gpt-5.4",
+      "model": "gpt-6.1-sol",
       "effort": "low"
     },
     "comparator": {
-      "model": "gpt-5.4",
+      "model": "gpt-6.1-sol",
       "effort": "low"
     }
   },
