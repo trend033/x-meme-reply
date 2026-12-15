@@ -74,9 +74,21 @@ meme 图让大家能噗嗤一笑，会心一笑，那就够了。至于赚不赚
 
 可惜现在已经不算回复的 impressions 了，不然很快就能有创作收益。
 
+## 作者回赞或回复比例非常高
+
+说实话，我都惊呆了。
+
+细思一下，meme 图其实是以幽默的态度，在回应作者用心编辑的帖文。
+
+用 agent skill 制作一张 meme 图要耗时 5 分钟左右，要检索当下语境和行业知识，也要理解作者背景。作者能回赞，也在情理之中。
+
 ## 真实案例 
 
 话不多说，上图最真实。
+
+| KC · 11.6K 粉丝 | NoaX · 10.7K 粉丝 |
+| :---: | :---: |
+| @ScarletKc · 点赞回复<br><a href="图片/cases-2026-12-15/reply-like-kc.png"><img src="图片/cases-2026-12-15/reply-like-kc.png" alt="KC 点赞 meme 回复的通知与账号卡片，显示 11.6K 粉丝" width="440"></a> | @noahatwhere · 点赞回复<br><a href="图片/cases-2026-12-15/reply-like-noax.png"><img src="图片/cases-2026-12-15/reply-like-noax.png" alt="NoaX 点赞 meme 回复的通知与账号卡片，显示 10.7K 粉丝" width="440"></a> |
 
 [![账号互动反馈，按粉丝数从高到低排列](图片/feedback-grid-2026-12-15-1.png)](图片/feedback-grid-2026-12-15-1.png)
 
@@ -167,5 +179,5 @@ Kaggle Expert，2 银 1 铜，长桥证券 2025 年度最佳作者，8K+桥友�
 
 ---
 
-## [查看更多案例（全部52张原图）](docs/gallery.md)
+## [查看更多案例（全部54张原图）](docs/gallery.md)
 
