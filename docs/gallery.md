@@ -2,7 +2,7 @@
 
 [← 返回 README](../README.md)
 
-全部 **54 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
+全部 **56 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
 
 | 案例 | 案例 |
 | :---: | :---: |
@@ -48,5 +48,13 @@
 | **50 · AGI 延长寿命 meme**<br>58 赞 · 14.3K 浏览<br><a href="../图片/cases-2026-12-15/case-agi-longevity.png"><img src="../图片/cases-2026-12-15/case-agi-longevity.png" alt="AGI 延长寿命 meme 回复截图，显示 58 赞、14.3K 浏览" width="440"></a> | **51 · 1024**<br>@1024DevHub · 20K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-15/reply-like-1024.png"><img src="../图片/cases-2026-12-15/reply-like-1024.png" alt="1024 点赞回复的通知与账号卡片，显示 20K 粉丝" width="440"></a> |
 | **52 · 0x橙学炒币**<br>@sky27867843 · 13.5K 粉丝 · 点赞与回复<br><a href="../图片/cases-2026-12-15/reply-like-0x-orange.png"><img src="../图片/cases-2026-12-15/reply-like-0x-orange.png" alt="0x橙学炒币点赞及回复的通知与账号卡片，显示 13.5K 粉丝" width="440"></a> | [返回 README 查看四宫格](../README.md) |
 | **53 · KC**<br>@ScarletKc · 11.6K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-15/reply-like-kc.png"><img src="../图片/cases-2026-12-15/reply-like-kc.png" alt="KC 点赞 meme 回复的通知与账号卡片，显示 11.6K 粉丝" width="440"></a> | **54 · NoaX**<br>@noahatwhere · 10.7K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-15/reply-like-noax.png"><img src="../图片/cases-2026-12-15/reply-like-noax.png" alt="NoaX 点赞 meme 回复的通知与账号卡片，显示 10.7K 粉丝" width="440"></a> |
+
+## 新增点赞反馈原图（2026-12-16）
+
+粉丝数以截图中显示为准，保留完整截图，点击可查看原图。
+
+| 案例 | 案例 |
+| :---: | :---: |
+| **55 · 香港万佬**<br>@yinhongyanma · 15.2K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-16/reply-like-yinhongyanma.png"><img src="../图片/cases-2026-12-16/reply-like-yinhongyanma.png" alt="香港万佬点赞 meme 回复的通知与账号卡片，显示 15.2K 粉丝" width="440"></a> | **56 · NoaX**<br>@noahatwhere · 10.8K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-16/reply-like-noax.png"><img src="../图片/cases-2026-12-16/reply-like-noax.png" alt="NoaX 点赞 meme 回复的通知与账号卡片，显示 10.8K 粉丝" width="440"></a> |
 
 [↑ 返回 README](../README.md)

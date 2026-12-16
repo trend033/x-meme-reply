@@ -84,11 +84,11 @@ meme 图让大家能噗嗤一笑，会心一笑，那就够了。至于赚不赚
 
 ## 真实案例 
 
-话不多说，上图最真实。粗红色手绘框标出了作者的回评与称赞。
+话不多说，上图最真实。先看点赞通知与账号卡片，粉丝数以截图为准，点击可查看原图。后面的拼图中，粗红色手绘框标出了作者的回评与称赞。
 
-| KC · 11.6K 粉丝 | NoaX · 10.7K 粉丝 |
-| :---: | :---: |
-| @ScarletKc · 点赞回复<br><a href="图片/cases-2026-12-15/reply-like-kc.png"><img src="图片/cases-2026-12-15/reply-like-kc.png" alt="KC 点赞 meme 回复的通知与账号卡片，显示 11.6K 粉丝" width="440"></a> | @noahatwhere · 点赞回复<br><a href="图片/cases-2026-12-15/reply-like-noax.png"><img src="图片/cases-2026-12-15/reply-like-noax.png" alt="NoaX 点赞 meme 回复的通知与账号卡片，显示 10.7K 粉丝" width="440"></a> |
+| 香港万佬 · 15.2K 粉丝 | KC · 11.6K 粉丝 | NoaX · 10.8K 粉丝 |
+| :---: | :---: | :---: |
+| @yinhongyanma · 点赞回复<br><a href="图片/cases-2026-12-16/reply-like-yinhongyanma.png"><img src="图片/cases-2026-12-16/reply-like-yinhongyanma.png" alt="香港万佬点赞 meme 回复的通知与账号卡片，显示 15.2K 粉丝" width="300"></a> | @ScarletKc · 点赞回复<br><a href="图片/cases-2026-12-15/reply-like-kc.png"><img src="图片/cases-2026-12-15/reply-like-kc.png" alt="KC 点赞 meme 回复的通知与账号卡片，显示 11.6K 粉丝" width="300"></a> | @noahatwhere · 点赞回复<br><a href="图片/cases-2026-12-16/reply-like-noax.png"><img src="图片/cases-2026-12-16/reply-like-noax.png" alt="NoaX 点赞 meme 回复的通知与账号卡片，显示 10.8K 粉丝" width="300"></a> |
 
 [![账号互动反馈，按粉丝数从高到低排列](图片/feedback-grid-2026-12-15-1.png)](图片/feedback-grid-2026-12-15-1.png)
 
@@ -179,5 +179,5 @@ Kaggle Expert，2 银 1 铜，长桥证券 2025 年度最佳作者，8K+桥友�
 
 ---
 
-## [查看更多案例（全部54张原图）](docs/gallery.md)
+## [查看更多案例（全部56张原图）](docs/gallery.md)
 
