@@ -24,6 +24,12 @@
       "value": 158000
     },
     {
+      "source": "图片/cases-2026-12-16/reply-like-leto-bao.png",
+      "label": "Leto Bao · 95.1K 粉丝",
+      "metric": "followers",
+      "value": 95100
+    },
+    {
       "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-37-08.png",
       "label": "Clare Chen · 82.2K 粉丝",
       "metric": "followers",
@@ -51,7 +57,8 @@
       "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-43-43.png",
       "label": "美研芒格君 · 36.2K 粉丝",
       "metric": "followers",
-      "value": 36200
+      "value": 36200,
+      "display_image": "图片/feedback-2026-12-14/Xnip2026-12-14_09-43-43-highlighted.png"
     },
     {
       "source": "图片/cases-2026-12-16/reply-like-interestxy.png",
@@ -99,7 +106,8 @@
       "source": "图片/cases-2026-12-15/reply-like-0x-orange.png",
       "label": "0x橙学炒币 · 13.5K 粉丝",
       "metric": "followers",
-      "value": 13500
+      "value": 13500,
+      "display_image": "图片/cases-2026-12-15/reply-like-0x-orange-highlighted.png"
     },
     {
       "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-36-57.png",
@@ -129,13 +137,15 @@
       "source": "图片/Xnip2026-12-10_10-07-45.png",
       "label": "VICTOTY · 8,924 粉丝",
       "metric": "followers",
-      "value": 8924
+      "value": 8924,
+      "display_image": "图片/Xnip2026-12-10_10-07-45-highlighted.png"
     },
     {
       "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-36-42.png",
       "label": "灰太极 · Grey Dao · 6,572 粉丝",
       "metric": "followers",
-      "value": 6572
+      "value": 6572,
+      "display_image": "图片/feedback-2026-12-14/Xnip2026-12-14_09-36-42-highlighted.png"
     },
     {
       "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-40-18.png",
@@ -147,7 +157,8 @@
       "source": "图片/Xnip2026-12-10_10-07-33.png",
       "label": "Sloane姐 · 4,026 粉丝",
       "metric": "followers",
-      "value": 4026
+      "value": 4026,
+      "display_image": "图片/Xnip2026-12-10_10-07-33-highlighted.png"
     }
   ],
   "feedback_highlights": [
@@ -266,5 +277,6 @@
         }
       ]
     }
-  ]
+  ],
+  "feedback_image_selection": "Display display_image when present, otherwise source. source always refers to the unedited original screenshot; preserve this distinction when rebuilding the table."
 }

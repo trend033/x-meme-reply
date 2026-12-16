@@ -79,5 +79,144 @@
         ]
       }
     }
+  ],
+  "individual_updated": "2026-12-16",
+  "individual_method": "Reuse the existing ImageGen red-ink artwork from archived collages on individual screenshots. Extract only changed ink pixels, fit each frame around its original reply text, and preserve every screenshot pixel outside the overlay. Keep the unedited originals.",
+  "individual_artifacts": [
+    {
+      "author": "美研芒格君",
+      "quote": "这绝对是我那天的真实写照",
+      "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-43-43.png",
+      "output": "图片/feedback-2026-12-14/Xnip2026-12-14_09-43-43-highlighted.png",
+      "width": 1056,
+      "height": 1160,
+      "source_sha256": "7959b1e318b27367d5647546d03890a4e4dce6a50c96817583f658cd1b029687",
+      "output_sha256": "8b5ce996b7083006e9f432307304c03ee2898479f516d7f16ca4418fdda54a7f",
+      "ink_source": "图片/feedback-grid-2026-12-15-2-highlighted.png",
+      "ink_source_bounds": [
+        1756,
+        2485,
+        2522,
+        2585
+      ],
+      "frame_bounds": [
+        236,
+        1018,
+        824,
+        1084
+      ],
+      "verification": {
+        "changed_pixels": 14449,
+        "changed_pixels_outside_red_ink": 0
+      }
+    },
+    {
+      "author": "0x橙学炒币",
+      "quote": "这动图可以啊",
+      "source": "图片/cases-2026-12-15/reply-like-0x-orange.png",
+      "output": "图片/cases-2026-12-15/reply-like-0x-orange-highlighted.png",
+      "width": 950,
+      "height": 888,
+      "source_sha256": "63ec3e163851bdb65277bc401b54de2b7049e10c65880e8e77a8b02304c4dda4",
+      "output_sha256": "04302a564b0178e16ee051993008acf2200070a5c3a063c94b5e242ca625b1eb",
+      "ink_source": "图片/feedback-grid-2026-12-15-4-highlighted.png",
+      "ink_source_bounds": [
+        1623,
+        221,
+        1927,
+        330
+      ],
+      "frame_bounds": [
+        137,
+        139,
+        323,
+        199
+      ],
+      "verification": {
+        "changed_pixels": 3393,
+        "changed_pixels_outside_red_ink": 0
+      }
+    },
+    {
+      "author": "VICTOTY",
+      "quote": "非常形象👍🏻",
+      "source": "图片/Xnip2026-12-10_10-07-45.png",
+      "output": "图片/Xnip2026-12-10_10-07-45-highlighted.png",
+      "width": 966,
+      "height": 864,
+      "source_sha256": "50b209aac1ac56a42f91115c104de2e60a38ecb3812a53d680e208cadbb5701a",
+      "output_sha256": "ff95efb793ad22952d79bec1e9b46f103f28bd479702aaa75b6adf43805650f1",
+      "ink_source": "图片/feedback-grid-2026-12-15-5-highlighted.png",
+      "ink_source_bounds": [
+        219,
+        457,
+        464,
+        543
+      ],
+      "frame_bounds": [
+        127,
+        151,
+        289,
+        214
+      ],
+      "verification": {
+        "changed_pixels": 4719,
+        "changed_pixels_outside_red_ink": 0
+      }
+    },
+    {
+      "author": "灰太极 | Grey Dao",
+      "quote": "你是真看进去了。",
+      "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-36-42.png",
+      "output": "图片/feedback-2026-12-14/Xnip2026-12-14_09-36-42-highlighted.png",
+      "width": 916,
+      "height": 1082,
+      "source_sha256": "e2cd18447a19caf9ee7ad540e8765d172b47b50620757c9f1f37055bd08f51dc",
+      "output_sha256": "643157b0085396e8af483d1ef3e5d86ee6825819fc7af83d26ebecdd9ce2e5c2",
+      "ink_source": "图片/feedback-grid-2026-12-15-5-highlighted.png",
+      "ink_source_bounds": [
+        1600,
+        591,
+        1938,
+        679
+      ],
+      "frame_bounds": [
+        100,
+        368,
+        307,
+        419
+      ],
+      "verification": {
+        "changed_pixels": 4714,
+        "changed_pixels_outside_red_ink": 0
+      }
+    },
+    {
+      "author": "Sloane姐",
+      "quote": "哈哈哈哈",
+      "source": "图片/Xnip2026-12-10_10-07-33.png",
+      "output": "图片/Xnip2026-12-10_10-07-33-highlighted.png",
+      "width": 990,
+      "height": 852,
+      "source_sha256": "08b80c6c4a0356a3e1d36748127fc43da549271b1921fdee3df23827c1f17d8d",
+      "output_sha256": "0ddba612246ad4d2fe3adf216fba8d52cf0da34fdc29886b19e72c1efcb003ca",
+      "ink_source": "图片/feedback-grid-2026-12-15-5-highlighted.png",
+      "ink_source_bounds": [
+        1650,
+        1930,
+        1867,
+        2013
+      ],
+      "frame_bounds": [
+        150,
+        93,
+        282,
+        140
+      ],
+      "verification": {
+        "changed_pixels": 3005,
+        "changed_pixels_outside_red_ink": 0
+      }
+    }
   ]
 }
