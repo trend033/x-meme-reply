@@ -85,6 +85,13 @@
       "value": 17600
     },
     {
+      "source": "图片/cases-2026-12-16/reply-feedback-ufo-dr-u.png",
+      "label": "UFO Dr.U · 17.3K 粉丝",
+      "metric": "followers",
+      "value": 17300,
+      "display_image": "图片/cases-2026-12-16/reply-feedback-ufo-dr-u-highlighted.png"
+    },
+    {
       "source": "图片/cases-2026-12-15/reply-like-santacruzsnow.png",
       "label": "圣克鲁斯下小雪 · 16.6K 粉丝",
       "metric": "followers",
@@ -95,6 +102,12 @@
       "label": "Mcfly · 15.9K 粉丝",
       "metric": "followers",
       "value": 15900
+    },
+    {
+      "source": "图片/cases-2026-12-16/reply-like-xiongchun007.png",
+      "label": "程序员大熊 · 15.7K 粉丝",
+      "metric": "followers",
+      "value": 15700
     },
     {
       "source": "图片/cases-2026-12-16/reply-like-yinhongyanma.png",

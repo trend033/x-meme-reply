@@ -217,6 +217,44 @@
         "changed_pixels": 3005,
         "changed_pixels_outside_red_ink": 0
       }
+    },
+    {
+      "author": "UFO Dr.U",
+      "quote": "😂😂 你这个meme 太牛了！",
+      "source": "图片/cases-2026-12-16/reply-feedback-ufo-dr-u.png",
+      "output": "图片/cases-2026-12-16/reply-feedback-ufo-dr-u-highlighted.png",
+      "width": 990,
+      "height": 1224,
+      "source_sha256": "cc29d976fb36abac8cc93bfa9e5877b5e16f7c308a7070be467b4ad48c9b4d7d",
+      "output_sha256": "25be7e33a99287e6e816193ee0b45e1d407358c1a7072cf4f6f6b62184c28f96",
+      "generation": {
+        "tool": "Built-in image_gen",
+        "prompt": "Use case: precise-object-edit. Edit target: the provided original X notification screenshot, 986 x 1224 pixels. Add ONLY ONE thick vivid-red (#ff3038) hand-drawn rectangular outline around the complete positive author reply “😂😂 你这个meme 太牛了！” from UFO Dr.U (@ufobtc27). The actual reply body is near x=135..405, y=371..395. Frame it with comfortable padding; the outline should sit approximately in x=121..420, y=355..410, leaving all letters and emojis unobstructed. Use 7–9 px red marker strokes with slightly wobbly freehand lines, rounded ends and subtle overlapping corners. No fill, no arrow, no added text, no extra outlines. Keep the entire original screenshot canvas, crop, layout, names, avatars, Chinese/English characters, follower counts, thumbnails and all other content unchanged. Do not redraw, translate, enhance or stylize screenshot content: add only the red ink. This screenshot is factual evidence in a GitHub README, so preservation of its content is essential."
+      },
+      "generated_ink_bounds": [
+        132,
+        405,
+        473,
+        460
+      ],
+      "frame_bounds": [
+        120,
+        357,
+        421,
+        411
+      ],
+      "verification": {
+        "changed_pixels": 7366,
+        "changed_pixels_outside_red_ink": 0,
+        "reply_text_bounds": [
+          134,
+          369,
+          407,
+          396
+        ],
+        "protected_reply_pixels": 7371,
+        "obscured_reply_pixels": 0
+      }
     }
   ]
 }

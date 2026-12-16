@@ -2,7 +2,7 @@
 
 [← 返回 README](../README.md)
 
-全部 **59 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
+全部 **61 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
 
 | 案例 | 案例 |
 | :---: | :---: |
@@ -49,14 +49,15 @@
 | **52 · 0x橙学炒币**<br>@sky27867843 · 13.5K 粉丝 · 点赞与回复<br><a href="../图片/cases-2026-12-15/reply-like-0x-orange.png"><img src="../图片/cases-2026-12-15/reply-like-0x-orange.png" alt="0x橙学炒币点赞及回复的通知与账号卡片，显示 13.5K 粉丝" width="440"></a> | [返回 README 查看互动反馈](../README.md) |
 | **53 · KC**<br>@ScarletKc · 11.6K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-15/reply-like-kc.png"><img src="../图片/cases-2026-12-15/reply-like-kc.png" alt="KC 点赞 meme 回复的通知与账号卡片，显示 11.6K 粉丝" width="440"></a> | **54 · NoaX**<br>@noahatwhere · 10.7K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-15/reply-like-noax.png"><img src="../图片/cases-2026-12-15/reply-like-noax.png" alt="NoaX 点赞 meme 回复的通知与账号卡片，显示 10.7K 粉丝" width="440"></a> |
 
-## 新增点赞反馈原图（2026-12-16）
+## 新增互动反馈原图（2026-12-16）
 
-以下 5 张截图记录新增的点赞反馈，README 中按账号粉丝数从高到低展示。粉丝数以截图中显示为准，点击可查看完整原图。
+以下 7 张截图记录新增的点赞、回评与关注反馈，README 中按账号粉丝数从高到低展示。粉丝数以截图中显示为准，点击可查看完整原图。
 
 | 案例 | 案例 |
 | :---: | :---: |
 | **55 · 段闲云**<br>@interestxy · 28.5K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-16/reply-like-interestxy.png"><img src="../图片/cases-2026-12-16/reply-like-interestxy.png" alt="段闲云点赞 meme 回复的通知与账号卡片，显示 28.5K 粉丝" width="440"></a> | **56 · 香港万佬**<br>@yinhongyanma · 15.2K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-16/reply-like-yinhongyanma.png"><img src="../图片/cases-2026-12-16/reply-like-yinhongyanma.png" alt="香港万佬点赞 meme 回复的通知与账号卡片，显示 15.2K 粉丝" width="440"></a> |
 | **57 · 孙洛安**<br>@Luoan_Sun · 13.4K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-16/reply-like-luoan-sun.png"><img src="../图片/cases-2026-12-16/reply-like-luoan-sun.png" alt="孙洛安点赞 meme 回复的通知与账号卡片，显示 13.4K 粉丝" width="440"></a> | **58 · NoaX**<br>@noahatwhere · 10.8K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-16/reply-like-noax.png"><img src="../图片/cases-2026-12-16/reply-like-noax.png" alt="NoaX点赞 meme 回复的通知与账号卡片，显示 10.8K 粉丝" width="440"></a> |
 | **59 · Leto Bao**<br>@leto_bao · 95.1K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-16/reply-like-leto-bao.png"><img src="../图片/cases-2026-12-16/reply-like-leto-bao.png" alt="Leto Bao 点赞 meme 回复的通知与账号卡片，显示 95.1K 粉丝" width="440"></a> | [返回 README 查看互动反馈](../README.md) |
+| **60 · UFO Dr.U**<br>@ufobtc27 · 17.3K 粉丝 · 点赞、回评与关注<br><a href="../图片/cases-2026-12-16/reply-feedback-ufo-dr-u.png"><img src="../图片/cases-2026-12-16/reply-feedback-ufo-dr-u.png" alt="UFO Dr.U 点赞、称赞 meme 并关注的通知与账号卡片，显示 17.3K 粉丝" width="440"></a> | **61 · 程序员大熊**<br>@xiongchun007 · 15.7K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-16/reply-like-xiongchun007.png"><img src="../图片/cases-2026-12-16/reply-like-xiongchun007.png" alt="程序员大熊点赞 meme 回复的通知与账号卡片，显示 15.7K 粉丝" width="440"></a> |
 
 [↑ 返回 README](../README.md)
