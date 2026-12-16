@@ -1,153 +1,161 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "order": "left-to-right, top-to-bottom",
   "metric_source": "Counts visible in each supplied screenshot; reply_likes excludes parent-post likes.",
+  "feedback_order": "followers-descending",
+  "feedback_layout": "two-column-table",
+  "feedback_cases": [
+    {
+      "source": "图片/reply-like-fxtrader.png",
+      "label": "外汇交易员 · 409K 粉丝",
+      "metric": "followers",
+      "value": 409000
+    },
+    {
+      "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-40-41.png",
+      "label": "硅谷王川 Chuan · 192.7K 粉丝",
+      "metric": "followers",
+      "value": 192700
+    },
+    {
+      "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-37-59.png",
+      "label": "AB Kuai.Dong · 158K 粉丝",
+      "metric": "followers",
+      "value": 158000
+    },
+    {
+      "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-37-08.png",
+      "label": "Clare Chen · 82.2K 粉丝",
+      "metric": "followers",
+      "value": 82200
+    },
+    {
+      "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-41-32.png",
+      "label": "蓝狐 · 75.3K 粉丝",
+      "metric": "followers",
+      "value": 75300
+    },
+    {
+      "source": "图片/cases-2026-12-15/reply-like-tuolaji.png",
+      "label": "拖拉机 · 59.8K 粉丝",
+      "metric": "followers",
+      "value": 59800
+    },
+    {
+      "source": "图片/Xnip2026-12-10_10-06-50.png",
+      "label": "Kyle Anthony Miller · 41K 粉丝",
+      "metric": "followers",
+      "value": 41000
+    },
+    {
+      "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-43-43.png",
+      "label": "美研芒格君 · 36.2K 粉丝",
+      "metric": "followers",
+      "value": 36200
+    },
+    {
+      "source": "图片/cases-2026-12-16/reply-like-interestxy.png",
+      "label": "段闲云 · 28.5K 粉丝",
+      "metric": "followers",
+      "value": 28500
+    },
+    {
+      "source": "图片/cases-2026-12-15/reply-like-li9292.png",
+      "label": "李非二 · 22.3K 粉丝",
+      "metric": "followers",
+      "value": 22300
+    },
+    {
+      "source": "图片/cases-2026-12-15/reply-like-1024.png",
+      "label": "1024 · 20K 粉丝",
+      "metric": "followers",
+      "value": 20000
+    },
+    {
+      "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-42-14.png",
+      "label": "seekinganythingbutalpha · 17.6K 粉丝",
+      "metric": "followers",
+      "value": 17600
+    },
+    {
+      "source": "图片/cases-2026-12-15/reply-like-santacruzsnow.png",
+      "label": "圣克鲁斯下小雪 · 16.6K 粉丝",
+      "metric": "followers",
+      "value": 16600
+    },
+    {
+      "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-37-52.png",
+      "label": "Mcfly · 15.9K 粉丝",
+      "metric": "followers",
+      "value": 15900
+    },
+    {
+      "source": "图片/cases-2026-12-16/reply-like-yinhongyanma.png",
+      "label": "香港万佬 · 15.2K 粉丝",
+      "metric": "followers",
+      "value": 15200
+    },
+    {
+      "source": "图片/cases-2026-12-15/reply-like-0x-orange.png",
+      "label": "0x橙学炒币 · 13.5K 粉丝",
+      "metric": "followers",
+      "value": 13500
+    },
+    {
+      "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-36-57.png",
+      "label": "oil-oil · 13.4K 粉丝",
+      "metric": "followers",
+      "value": 13400
+    },
+    {
+      "source": "图片/cases-2026-12-16/reply-like-luoan-sun.png",
+      "label": "孙洛安 · 13.4K 粉丝",
+      "metric": "followers",
+      "value": 13400
+    },
+    {
+      "source": "图片/cases-2026-12-15/reply-like-kc.png",
+      "label": "KC · 11.6K 粉丝",
+      "metric": "followers",
+      "value": 11600
+    },
+    {
+      "source": "图片/cases-2026-12-16/reply-like-noax.png",
+      "label": "NoaX · 10.8K 粉丝",
+      "metric": "followers",
+      "value": 10800
+    },
+    {
+      "source": "图片/Xnip2026-12-10_10-07-45.png",
+      "label": "VICTOTY · 8,924 粉丝",
+      "metric": "followers",
+      "value": 8924
+    },
+    {
+      "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-36-42.png",
+      "label": "灰太极 · Grey Dao · 6,572 粉丝",
+      "metric": "followers",
+      "value": 6572
+    },
+    {
+      "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-40-18.png",
+      "label": "FN · 5,253 粉丝",
+      "metric": "followers",
+      "value": 5253
+    },
+    {
+      "source": "图片/Xnip2026-12-10_10-07-33.png",
+      "label": "Sloane姐 · 4,026 粉丝",
+      "metric": "followers",
+      "value": 4026
+    }
+  ],
+  "feedback_highlights": [
+    "图片/feedback-grid-2026-12-15-2-highlighted.png",
+    "图片/feedback-grid-2026-12-15-4-highlighted.png",
+    "图片/feedback-grid-2026-12-15-5-highlighted.png"
+  ],
   "groups": [
-    {
-      "image": "图片/feedback-grid-2026-12-15-1.png",
-      "cases": [
-        {
-          "source": "图片/reply-like-fxtrader.png",
-          "label": "外汇交易员 · 409K 粉丝",
-          "metric": "followers",
-          "value": 409000
-        },
-        {
-          "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-40-41.png",
-          "label": "硅谷王川 Chuan · 192.7K 粉丝",
-          "metric": "followers",
-          "value": 192700
-        },
-        {
-          "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-37-59.png",
-          "label": "AB Kuai.Dong · 158K 粉丝",
-          "metric": "followers",
-          "value": 158000
-        },
-        {
-          "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-37-08.png",
-          "label": "Clare Chen · 82.2K 粉丝",
-          "metric": "followers",
-          "value": 82200
-        }
-      ]
-    },
-    {
-      "image": "图片/feedback-grid-2026-12-15-2-highlighted.png",
-      "cases": [
-        {
-          "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-41-32.png",
-          "label": "蓝狐 · 75.3K 粉丝",
-          "metric": "followers",
-          "value": 75300
-        },
-        {
-          "source": "图片/cases-2026-12-15/reply-like-tuolaji.png",
-          "label": "拖拉机 · 59.8K 粉丝",
-          "metric": "followers",
-          "value": 59800
-        },
-        {
-          "source": "图片/Xnip2026-12-10_10-06-50.png",
-          "label": "Kyle Anthony Miller · 41K 粉丝",
-          "metric": "followers",
-          "value": 41000
-        },
-        {
-          "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-43-43.png",
-          "label": "美研芒格君 · 36.2K 粉丝",
-          "metric": "followers",
-          "value": 36200
-        }
-      ]
-    },
-    {
-      "image": "图片/feedback-grid-2026-12-15-3.png",
-      "cases": [
-        {
-          "source": "图片/cases-2026-12-15/reply-like-li9292.png",
-          "label": "李非二 · 22.3K 粉丝",
-          "metric": "followers",
-          "value": 22300
-        },
-        {
-          "source": "图片/cases-2026-12-15/reply-like-1024.png",
-          "label": "1024 · 20K 粉丝",
-          "metric": "followers",
-          "value": 20000
-        },
-        {
-          "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-42-14.png",
-          "label": "seekinganythingbutalpha · 17.6K 粉丝",
-          "metric": "followers",
-          "value": 17600
-        },
-        {
-          "source": "图片/cases-2026-12-15/reply-like-santacruzsnow.png",
-          "label": "圣克鲁斯下小雪 · 16.6K 粉丝",
-          "metric": "followers",
-          "value": 16600
-        }
-      ]
-    },
-    {
-      "image": "图片/feedback-grid-2026-12-15-4-highlighted.png",
-      "cases": [
-        {
-          "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-37-52.png",
-          "label": "Mcfly · 15.9K 粉丝",
-          "metric": "followers",
-          "value": 15900
-        },
-        {
-          "source": "图片/cases-2026-12-15/reply-like-0x-orange.png",
-          "label": "0x橙学炒币 · 13.5K 粉丝",
-          "metric": "followers",
-          "value": 13500
-        },
-        {
-          "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-36-57.png",
-          "label": "oil-oil · 13.4K 粉丝",
-          "metric": "followers",
-          "value": 13400
-        },
-        {
-          "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-42-33.png",
-          "label": "KC · 11.5K 粉丝",
-          "metric": "followers",
-          "value": 11500
-        }
-      ]
-    },
-    {
-      "image": "图片/feedback-grid-2026-12-15-5-highlighted.png",
-      "cases": [
-        {
-          "source": "图片/Xnip2026-12-10_10-07-45.png",
-          "label": "VICTOTY · 8,924 粉丝",
-          "metric": "followers",
-          "value": 8924
-        },
-        {
-          "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-36-42.png",
-          "label": "灰太极 · Grey Dao · 6,572 粉丝",
-          "metric": "followers",
-          "value": 6572
-        },
-        {
-          "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-40-18.png",
-          "label": "FN · 5,253 粉丝",
-          "metric": "followers",
-          "value": 5253
-        },
-        {
-          "source": "图片/Xnip2026-12-10_10-07-33.png",
-          "label": "Sloane姐 · 4,026 粉丝",
-          "metric": "followers",
-          "value": 4026
-        }
-      ]
-    },
     {
       "image": "图片/case-grid-2026-12-15-1.png",
       "cases": [

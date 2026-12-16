@@ -84,21 +84,35 @@ meme 图让大家能噗嗤一笑，会心一笑，那就够了。至于赚不赚
 
 ## 真实案例 
 
-话不多说，上图最真实。先看点赞通知与账号卡片，粉丝数以截图为准，点击可查看原图。后面的拼图中，粗红色手绘框标出了作者的回评与称赞。
+话不多说，上图最真实。账号互动反馈按截图中的粉丝数从高到低排列，从左到右、从上到下阅读。同一账号展示较新的截图，点击可查看完整原图。
 
-| 香港万佬 · 15.2K 粉丝 | KC · 11.6K 粉丝 | NoaX · 10.8K 粉丝 |
-| :---: | :---: | :---: |
-| @yinhongyanma · 点赞回复<br><a href="图片/cases-2026-12-16/reply-like-yinhongyanma.png"><img src="图片/cases-2026-12-16/reply-like-yinhongyanma.png" alt="香港万佬点赞 meme 回复的通知与账号卡片，显示 15.2K 粉丝" width="300"></a> | @ScarletKc · 点赞回复<br><a href="图片/cases-2026-12-15/reply-like-kc.png"><img src="图片/cases-2026-12-15/reply-like-kc.png" alt="KC 点赞 meme 回复的通知与账号卡片，显示 11.6K 粉丝" width="300"></a> | @noahatwhere · 点赞回复<br><a href="图片/cases-2026-12-16/reply-like-noax.png"><img src="图片/cases-2026-12-16/reply-like-noax.png" alt="NoaX 点赞 meme 回复的通知与账号卡片，显示 10.8K 粉丝" width="300"></a> |
+| 账号互动反馈 | 账号互动反馈 |
+| :---: | :---: |
+| **外汇交易员 · 409K 粉丝**<br><a href="图片/reply-like-fxtrader.png"><img src="图片/reply-like-fxtrader.png" alt="外汇交易员 · 409K 粉丝的互动反馈截图" width="440"></a> | **硅谷王川 Chuan · 192.7K 粉丝**<br><a href="图片/feedback-2026-12-14/Xnip2026-12-14_09-40-41.png"><img src="图片/feedback-2026-12-14/Xnip2026-12-14_09-40-41.png" alt="硅谷王川 Chuan · 192.7K 粉丝的互动反馈截图" width="440"></a> |
+| **AB Kuai.Dong · 158K 粉丝**<br><a href="图片/feedback-2026-12-14/Xnip2026-12-14_09-37-59.png"><img src="图片/feedback-2026-12-14/Xnip2026-12-14_09-37-59.png" alt="AB Kuai.Dong · 158K 粉丝的互动反馈截图" width="440"></a> | **Clare Chen · 82.2K 粉丝**<br><a href="图片/feedback-2026-12-14/Xnip2026-12-14_09-37-08.png"><img src="图片/feedback-2026-12-14/Xnip2026-12-14_09-37-08.png" alt="Clare Chen · 82.2K 粉丝的互动反馈截图" width="440"></a> |
+| **蓝狐 · 75.3K 粉丝**<br><a href="图片/feedback-2026-12-14/Xnip2026-12-14_09-41-32.png"><img src="图片/feedback-2026-12-14/Xnip2026-12-14_09-41-32.png" alt="蓝狐 · 75.3K 粉丝的互动反馈截图" width="440"></a> | **拖拉机 · 59.8K 粉丝**<br><a href="图片/cases-2026-12-15/reply-like-tuolaji.png"><img src="图片/cases-2026-12-15/reply-like-tuolaji.png" alt="拖拉机 · 59.8K 粉丝的互动反馈截图" width="440"></a> |
+| **Kyle Anthony Miller · 41K 粉丝**<br><a href="图片/Xnip2026-12-10_10-06-50.png"><img src="图片/Xnip2026-12-10_10-06-50.png" alt="Kyle Anthony Miller · 41K 粉丝的互动反馈截图" width="440"></a> | **美研芒格君 · 36.2K 粉丝**<br><a href="图片/feedback-2026-12-14/Xnip2026-12-14_09-43-43.png"><img src="图片/feedback-2026-12-14/Xnip2026-12-14_09-43-43.png" alt="美研芒格君 · 36.2K 粉丝的互动反馈截图" width="440"></a> |
+| **段闲云 · 28.5K 粉丝**<br><a href="图片/cases-2026-12-16/reply-like-interestxy.png"><img src="图片/cases-2026-12-16/reply-like-interestxy.png" alt="段闲云 · 28.5K 粉丝的互动反馈截图" width="440"></a> | **李非二 · 22.3K 粉丝**<br><a href="图片/cases-2026-12-15/reply-like-li9292.png"><img src="图片/cases-2026-12-15/reply-like-li9292.png" alt="李非二 · 22.3K 粉丝的互动反馈截图" width="440"></a> |
+| **1024 · 20K 粉丝**<br><a href="图片/cases-2026-12-15/reply-like-1024.png"><img src="图片/cases-2026-12-15/reply-like-1024.png" alt="1024 · 20K 粉丝的互动反馈截图" width="440"></a> | **seekinganythingbutalpha · 17.6K 粉丝**<br><a href="图片/feedback-2026-12-14/Xnip2026-12-14_09-42-14.png"><img src="图片/feedback-2026-12-14/Xnip2026-12-14_09-42-14.png" alt="seekinganythingbutalpha · 17.6K 粉丝的互动反馈截图" width="440"></a> |
+| **圣克鲁斯下小雪 · 16.6K 粉丝**<br><a href="图片/cases-2026-12-15/reply-like-santacruzsnow.png"><img src="图片/cases-2026-12-15/reply-like-santacruzsnow.png" alt="圣克鲁斯下小雪 · 16.6K 粉丝的互动反馈截图" width="440"></a> | **Mcfly · 15.9K 粉丝**<br><a href="图片/feedback-2026-12-14/Xnip2026-12-14_09-37-52.png"><img src="图片/feedback-2026-12-14/Xnip2026-12-14_09-37-52.png" alt="Mcfly · 15.9K 粉丝的互动反馈截图" width="440"></a> |
+| **香港万佬 · 15.2K 粉丝**<br><a href="图片/cases-2026-12-16/reply-like-yinhongyanma.png"><img src="图片/cases-2026-12-16/reply-like-yinhongyanma.png" alt="香港万佬 · 15.2K 粉丝的互动反馈截图" width="440"></a> | **0x橙学炒币 · 13.5K 粉丝**<br><a href="图片/cases-2026-12-15/reply-like-0x-orange.png"><img src="图片/cases-2026-12-15/reply-like-0x-orange.png" alt="0x橙学炒币 · 13.5K 粉丝的互动反馈截图" width="440"></a> |
+| **oil-oil · 13.4K 粉丝**<br><a href="图片/feedback-2026-12-14/Xnip2026-12-14_09-36-57.png"><img src="图片/feedback-2026-12-14/Xnip2026-12-14_09-36-57.png" alt="oil-oil · 13.4K 粉丝的互动反馈截图" width="440"></a> | **孙洛安 · 13.4K 粉丝**<br><a href="图片/cases-2026-12-16/reply-like-luoan-sun.png"><img src="图片/cases-2026-12-16/reply-like-luoan-sun.png" alt="孙洛安 · 13.4K 粉丝的互动反馈截图" width="440"></a> |
+| **KC · 11.6K 粉丝**<br><a href="图片/cases-2026-12-15/reply-like-kc.png"><img src="图片/cases-2026-12-15/reply-like-kc.png" alt="KC · 11.6K 粉丝的互动反馈截图" width="440"></a> | **NoaX · 10.8K 粉丝**<br><a href="图片/cases-2026-12-16/reply-like-noax.png"><img src="图片/cases-2026-12-16/reply-like-noax.png" alt="NoaX · 10.8K 粉丝的互动反馈截图" width="440"></a> |
+| **VICTOTY · 8,924 粉丝**<br><a href="图片/Xnip2026-12-10_10-07-45.png"><img src="图片/Xnip2026-12-10_10-07-45.png" alt="VICTOTY · 8,924 粉丝的互动反馈截图" width="440"></a> | **灰太极 · Grey Dao · 6,572 粉丝**<br><a href="图片/feedback-2026-12-14/Xnip2026-12-14_09-36-42.png"><img src="图片/feedback-2026-12-14/Xnip2026-12-14_09-36-42.png" alt="灰太极 · Grey Dao · 6,572 粉丝的互动反馈截图" width="440"></a> |
+| **FN · 5,253 粉丝**<br><a href="图片/feedback-2026-12-14/Xnip2026-12-14_09-40-18.png"><img src="图片/feedback-2026-12-14/Xnip2026-12-14_09-40-18.png" alt="FN · 5,253 粉丝的互动反馈截图" width="440"></a> | **Sloane姐 · 4,026 粉丝**<br><a href="图片/Xnip2026-12-10_10-07-33.png"><img src="图片/Xnip2026-12-10_10-07-33.png" alt="Sloane姐 · 4,026 粉丝的互动反馈截图" width="440"></a> |
 
-[![账号互动反馈，按粉丝数从高到低排列](图片/feedback-grid-2026-12-15-1.png)](图片/feedback-grid-2026-12-15-1.png)
+<details>
+<summary>查看作者回评与称赞（红框标注拼图）</summary>
 
-[![账号互动反馈，红框标出作者回评，按粉丝数从高到低排列](图片/feedback-grid-2026-12-15-2-highlighted.png)](图片/feedback-grid-2026-12-15-2-highlighted.png)
+粗红色手绘框标出了作者的回评与称赞。
 
-[![账号互动反馈，按粉丝数从高到低排列](图片/feedback-grid-2026-12-15-3.png)](图片/feedback-grid-2026-12-15-3.png)
+[![作者回评与称赞，粗红框标出回复内容](图片/feedback-grid-2026-12-15-2-highlighted.png)](图片/feedback-grid-2026-12-15-2-highlighted.png)
 
-[![账号互动反馈，红框标出作者回评，按粉丝数从高到低排列](图片/feedback-grid-2026-12-15-4-highlighted.png)](图片/feedback-grid-2026-12-15-4-highlighted.png)
+[![作者回评与称赞，粗红框标出回复内容](图片/feedback-grid-2026-12-15-4-highlighted.png)](图片/feedback-grid-2026-12-15-4-highlighted.png)
 
-[![账号互动反馈，红框标出作者回评，按粉丝数从高到低排列](图片/feedback-grid-2026-12-15-5-highlighted.png)](图片/feedback-grid-2026-12-15-5-highlighted.png)
+[![作者回评与称赞，粗红框标出回复内容](图片/feedback-grid-2026-12-15-5-highlighted.png)](图片/feedback-grid-2026-12-15-5-highlighted.png)
+
+</details>
 
 [![Meme 回复案例，按回复点赞数从高到低排列](图片/case-grid-2026-12-15-1.png)](图片/case-grid-2026-12-15-1.png)
 
@@ -179,5 +193,5 @@ Kaggle Expert，2 银 1 铜，长桥证券 2025 年度最佳作者，8K+桥友�
 
 ---
 
-## [查看更多案例（全部56张原图）](docs/gallery.md)
+## [查看更多案例（全部58张原图）](docs/gallery.md)
 
