@@ -2,7 +2,7 @@
 
 [← 返回 README](../README.md)
 
-全部 **64 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
+全部 **65 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
 
 | 案例 | 案例 |
 | :---: | :---: |
@@ -68,5 +68,13 @@
 | 案例 | 案例 |
 | :---: | :---: |
 | **63 · @newbullnew**<br>“笑死我了 哈哈哈” · 回评与点赞<br><a href="../图片/cases-2026-12-17/reply-feedback-newbullnew.png"><img src="../图片/cases-2026-12-17/reply-feedback-newbullnew.png" alt="@newbullnew 回评“笑死我了 哈哈哈”并点赞回复的原始截图" width="440"></a> | **64 · @forsuitsl**<br>“笑死我了哈哈哈哈” · 回评<br><a href="../图片/cases-2026-12-17/reply-feedback-forsuitsl.png"><img src="../图片/cases-2026-12-17/reply-feedback-forsuitsl.png" alt="@forsuitsl 回评“笑死我了哈哈哈哈”的原始截图" width="440"></a> |
+
+## 新增点赞反馈原图（2026-12-17）
+
+孙洛安的新点赞反馈。README 展示这张较新的截图，粉丝数按截图更新为 13.5K；此前截图继续保留在案例 57。
+
+| 案例 | 案例 |
+| :---: | :---: |
+| **65 · 孙洛安**<br>@Luoan_Sun · 13.5K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-17/reply-like-luoan-sun.png"><img src="../图片/cases-2026-12-17/reply-like-luoan-sun.png" alt="孙洛安最新点赞 meme 回复的通知与账号卡片，显示 13.5K 粉丝" width="440"></a> | [返回 README 查看互动反馈](../README.md) |
 
 [↑ 返回 README](../README.md)
