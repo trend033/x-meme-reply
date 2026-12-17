@@ -30,6 +30,13 @@
       "value": 95100
     },
     {
+      "source": "图片/cases-2026-12-17/reply-feedback-ooeli-eth.png",
+      "label": "OoEli.eth · 87.4K 粉丝",
+      "metric": "followers",
+      "value": 87400,
+      "display_image": "图片/cases-2026-12-17/reply-feedback-ooeli-eth-highlighted.png"
+    },
+    {
       "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-37-08.png",
       "label": "Clare Chen · 82.2K 粉丝",
       "metric": "followers",
@@ -52,6 +59,12 @@
       "label": "拖拉机 · 59.8K 粉丝",
       "metric": "followers",
       "value": 59800
+    },
+    {
+      "source": "图片/cases-2026-12-17/reply-like-wangchangfu.png",
+      "label": "王长富 · 58.3K 粉丝",
+      "metric": "followers",
+      "value": 58300
     },
     {
       "source": "图片/Xnip2026-12-10_10-06-50.png",

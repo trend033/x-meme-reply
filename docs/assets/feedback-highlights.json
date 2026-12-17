@@ -331,6 +331,44 @@
         "protected_reply_pixels": 4675,
         "obscured_reply_pixels": 0
       }
+    },
+    {
+      "author": "@ooeli_eth",
+      "quote": "不错啊👍",
+      "source": "图片/cases-2026-12-17/reply-feedback-ooeli-eth.png",
+      "output": "图片/cases-2026-12-17/reply-feedback-ooeli-eth-highlighted.png",
+      "width": 1018,
+      "height": 1192,
+      "source_sha256": "72535df7f8ec3aea82d501ba6ea17624a7f0f91137bfd177a6d4ea8e69332c9d",
+      "output_sha256": "4fb43598c817859dbd02a0aa08882dbf6e5ea5ba69e4a0746d302037fee186a5",
+      "generation": {
+        "tool": "Built-in image_gen",
+        "prompt": "Use case: precise-object-edit. Edit target: the supplied X post screenshot, used as factual evidence in a GitHub README. Add ONLY one thick bright-red (#ff3038) slightly wobbly hand-drawn rectangular marker outline around the author reply “不错啊👍” at the very bottom of the screenshot, below “Show translation” from @ooeli_eth. The reply is near x=107..212, y=1141..1166 on the original 982 x 1192 canvas. Place the frame around x=94..230, y=1128..1180 with comfortable padding, 6–8 px irregular rounded marker strokes, no fill, no arrow, no added text. Keep every Chinese/English character and the emoji fully legible. Preserve all original screenshot content, profile card, avatar, names, follower counts, images, layout and crop exactly. Do not redraw, translate or improve screenshot text. Add only the red ink."
+      },
+      "generated_ink_bounds": [
+        105,
+        1277,
+        259,
+        1339
+      ],
+      "frame_bounds": [
+        94,
+        1127,
+        230,
+        1181
+      ],
+      "verification": {
+        "changed_pixels": 2982,
+        "changed_pixels_outside_red_ink": 0,
+        "reply_text_bounds": [
+          106,
+          1140,
+          216,
+          1170
+        ],
+        "protected_reply_pixels": 3300,
+        "obscured_reply_pixels": 0
+      }
     }
   ]
 }

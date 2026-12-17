@@ -2,7 +2,7 @@
 
 [← 返回 README](../README.md)
 
-全部 **67 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
+全部 **69 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
 
 | 案例 | 案例 |
 | :---: | :---: |
@@ -69,13 +69,14 @@
 | :---: | :---: |
 | **63 · @newbullnew**<br>“笑死我了 哈哈哈” · 回评与点赞<br><a href="../图片/cases-2026-12-17/reply-feedback-newbullnew.png"><img src="../图片/cases-2026-12-17/reply-feedback-newbullnew.png" alt="@newbullnew 回评“笑死我了 哈哈哈”并点赞回复的原始截图" width="440"></a> | **64 · @forsuitsl**<br>“笑死我了哈哈哈哈” · 回评<br><a href="../图片/cases-2026-12-17/reply-feedback-forsuitsl.png"><img src="../图片/cases-2026-12-17/reply-feedback-forsuitsl.png" alt="@forsuitsl 回评“笑死我了哈哈哈哈”的原始截图" width="440"></a> |
 
-## 新增点赞反馈原图（2026-12-17）
+## 新增互动反馈原图（2026-12-17）
 
-以下 3 张截图记录新增的点赞反馈，README 中按截图中的粉丝数展示。孙洛安的粉丝数更新为 13.5K，此前截图继续保留在案例 57。
+以下 5 张截图记录新增的点赞与回评反馈，README 中按截图中的粉丝数展示。孙洛安的粉丝数更新为 13.5K，此前截图继续保留在案例 57。
 
 | 案例 | 案例 |
 | :---: | :---: |
 | **65 · 孙洛安**<br>@Luoan_Sun · 13.5K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-17/reply-like-luoan-sun.png"><img src="../图片/cases-2026-12-17/reply-like-luoan-sun.png" alt="孙洛安最新点赞 meme 回复的通知与账号卡片，显示 13.5K 粉丝" width="440"></a> | **66 · Gelen**<br>@gelen5_young · 4,324 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-17/reply-like-gelen5-young.png"><img src="../图片/cases-2026-12-17/reply-like-gelen5-young.png" alt="Gelen（AI变现实战中）点赞 meme 回复的通知与账号卡片，显示 4,324 粉丝" width="440"></a> |
 | **67 · Annie 所长**<br>@web3annie · 72.5K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-17/reply-like-web3annie.png"><img src="../图片/cases-2026-12-17/reply-like-web3annie.png" alt="Annie 所长点赞 meme 回复的通知与账号卡片，显示 72.5K 粉丝" width="440"></a> | [返回 README 查看互动反馈](../README.md) |
+| **68 · OoEli.eth**<br>@ooeli_eth · 87.4K 粉丝 · 回评称赞<br><a href="../图片/cases-2026-12-17/reply-feedback-ooeli-eth.png"><img src="../图片/cases-2026-12-17/reply-feedback-ooeli-eth.png" alt="OoEli.eth 回评“不错啊👍”与账号卡片，显示 87.4K 粉丝" width="440"></a> | **69 · 王长富**<br>@wangchangfu88 · 58.3K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-17/reply-like-wangchangfu.png"><img src="../图片/cases-2026-12-17/reply-like-wangchangfu.png" alt="王长富点赞 meme 回复的通知与账号卡片，显示 58.3K 粉丝" width="440"></a> |
 
 [↑ 返回 README](../README.md)
