@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "order": "left-to-right, top-to-bottom",
   "metric_source": "Counts visible in each supplied screenshot; reply_likes excludes parent-post likes.",
   "feedback_order": "followers-descending",
@@ -297,5 +297,21 @@
       ]
     }
   ],
-  "feedback_image_selection": "Display display_image when present, otherwise source. source always refers to the unedited original screenshot; preserve this distinction when rebuilding the table."
+  "feedback_image_selection": "Display display_image when present, otherwise source. source always refers to the unedited original screenshot; preserve this distinction when rebuilding the table.",
+  "feedback_reply_cases": [
+    {
+      "source": "图片/cases-2026-12-17/reply-feedback-newbullnew.png",
+      "display_image": "图片/cases-2026-12-17/reply-feedback-newbullnew-highlighted.png",
+      "label": "@newbullnew · 回评与点赞",
+      "handle": "newbullnew",
+      "quote": "笑死我了 哈哈哈"
+    },
+    {
+      "source": "图片/cases-2026-12-17/reply-feedback-forsuitsl.png",
+      "display_image": "图片/cases-2026-12-17/reply-feedback-forsuitsl-highlighted.png",
+      "label": "@forsuitsl · 回评",
+      "handle": "forsuitsl",
+      "quote": "笑死我了哈哈哈哈"
+    }
+  ]
 }

@@ -80,7 +80,7 @@
       }
     }
   ],
-  "individual_updated": "2026-12-16",
+  "individual_updated": "2026-12-17",
   "individual_method": "Reuse the existing ImageGen red-ink artwork from archived collages on individual screenshots. Extract only changed ink pixels, fit each frame around its original reply text, and preserve every screenshot pixel outside the overlay. Keep the unedited originals.",
   "individual_artifacts": [
     {
@@ -253,6 +253,82 @@
           396
         ],
         "protected_reply_pixels": 7371,
+        "obscured_reply_pixels": 0
+      }
+    },
+    {
+      "author": "@newbullnew",
+      "quote": "笑死我了 哈哈哈",
+      "source": "图片/cases-2026-12-17/reply-feedback-newbullnew.png",
+      "output": "图片/cases-2026-12-17/reply-feedback-newbullnew-highlighted.png",
+      "width": 882,
+      "height": 324,
+      "source_sha256": "0bc79cd5413dbdd0c82fcf42c3c28d8ce124d6b4365f69ad2dcdb91db51751b8",
+      "output_sha256": "8c2119a03a059f8933dd306965563acf55976e67906da7b2304b21edfd8cb87d",
+      "generation": {
+        "tool": "Built-in image_gen",
+        "prompt": "Use case: precise-object-edit. Edit target: the provided original X screenshot showing @newbullnew saying “笑死我了 哈哈哈”. Add ONLY ONE thick bright red (#ff3038) hand-drawn marker rectangular outline around that exact positive reply body near x=90..254, y=98..120. Use comfortable padding, approximately frame x=75..271, y=87..138. Match the existing README annotation style: slightly wobbly freehand rectangular strokes, rounded ends, subtle overlapping corner strokes, 6–8 px red ink, no fill. Keep all characters and whitespace fully legible. Do not frame the name, handle, notification or like count. Keep the complete original canvas, screenshot crop, layout, names, avatars, text, timestamps and numbers unchanged. Do not redraw, translate, sharpen or stylize screenshot contents. Add only the red marker outline; no labels, arrows or extra annotations. This screenshot is factual evidence for a GitHub README."
+      },
+      "generated_ink_bounds": [
+        175,
+        207,
+        629,
+        321
+      ],
+      "frame_bounds": [
+        74,
+        87,
+        275,
+        138
+      ],
+      "verification": {
+        "changed_pixels": 4060,
+        "changed_pixels_outside_red_ink": 0,
+        "reply_text_bounds": [
+          89,
+          97,
+          256,
+          122
+        ],
+        "protected_reply_pixels": 4175,
+        "obscured_reply_pixels": 0
+      }
+    },
+    {
+      "author": "@forsuitsl",
+      "quote": "笑死我了哈哈哈哈",
+      "source": "图片/cases-2026-12-17/reply-feedback-forsuitsl.png",
+      "output": "图片/cases-2026-12-17/reply-feedback-forsuitsl-highlighted.png",
+      "width": 940,
+      "height": 198,
+      "source_sha256": "47c2cfc6af395b2f3ebfc29f95e1a1b2132fade58b901c8ca64e0ce928a3e01b",
+      "output_sha256": "a705a020254b2111b3290f240d8970ac320e9508f7ea2d4dcdb4156d84f384f6",
+      "generation": {
+        "tool": "Built-in image_gen",
+        "prompt": "Use case: precise-object-edit. Edit target: the provided original X screenshot showing @forsuitsl saying “笑死我了哈哈哈哈”. Add ONLY ONE thick bright red (#ff3038) hand-drawn marker rectangular outline around that exact positive reply body near x=102..284, y=98..120. Use comfortable padding, approximately frame x=87..305, y=87..138. Match the existing README annotation style: slightly wobbly freehand rectangular strokes, rounded ends, subtle overlapping corner strokes, 6–8 px red ink, no fill. Keep all characters fully legible. Do not frame the author name, handle, Replying to, or like count. Keep the complete original canvas, screenshot crop, layout, avatars, Chinese and English text, timestamps and numbers unchanged. Do not redraw, translate, sharpen or stylize screenshot contents. Add only the red marker outline; no labels, arrows or extra annotations. This screenshot is factual evidence for a GitHub README."
+      },
+      "generated_ink_bounds": [
+        204,
+        345,
+        710,
+        457
+      ],
+      "frame_bounds": [
+        87,
+        87,
+        307,
+        139
+      ],
+      "verification": {
+        "changed_pixels": 4184,
+        "changed_pixels_outside_red_ink": 0,
+        "reply_text_bounds": [
+          101,
+          97,
+          288,
+          122
+        ],
+        "protected_reply_pixels": 4675,
         "obscured_reply_pixels": 0
       }
     }

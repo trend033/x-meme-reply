@@ -103,6 +103,12 @@ meme 图让大家能噗嗤一笑，会心一笑，那就够了。至于赚不赚
 | **VICTOTY · 8,924 粉丝**<br><a href="图片/Xnip2026-12-10_10-07-45-highlighted.png"><img src="图片/Xnip2026-12-10_10-07-45-highlighted.png" alt="VICTOTY · 8,924 粉丝的互动反馈截图" width="440"></a> | **灰太极 · Grey Dao · 6,572 粉丝**<br><a href="图片/feedback-2026-12-14/Xnip2026-12-14_09-36-42-highlighted.png"><img src="图片/feedback-2026-12-14/Xnip2026-12-14_09-36-42-highlighted.png" alt="灰太极 · Grey Dao · 6,572 粉丝的互动反馈截图" width="440"></a> |
 | **FN · 5,253 粉丝**<br><a href="图片/feedback-2026-12-14/Xnip2026-12-14_09-40-18.png"><img src="图片/feedback-2026-12-14/Xnip2026-12-14_09-40-18.png" alt="FN · 5,253 粉丝的互动反馈截图" width="440"></a> | **Sloane姐 · 4,026 粉丝**<br><a href="图片/Xnip2026-12-10_10-07-33-highlighted.png"><img src="图片/Xnip2026-12-10_10-07-33-highlighted.png" alt="Sloane姐 · 4,026 粉丝的互动反馈截图" width="440"></a> |
 
+作者的直接回评：
+
+| 作者回评 | 作者回评 |
+| :---: | :---: |
+| **@newbullnew**<br><a href="图片/cases-2026-12-17/reply-feedback-newbullnew-highlighted.png"><img src="图片/cases-2026-12-17/reply-feedback-newbullnew-highlighted.png" alt="@newbullnew 回评“笑死我了 哈哈哈”的截图，粗红框标出称赞文字" width="440"></a> | **@forsuitsl**<br><a href="图片/cases-2026-12-17/reply-feedback-forsuitsl-highlighted.png"><img src="图片/cases-2026-12-17/reply-feedback-forsuitsl-highlighted.png" alt="@forsuitsl 回评“笑死我了哈哈哈哈”的截图，粗红框标出称赞文字" width="440"></a> |
+
 <details>
 <summary>查看作者回评与称赞（红框标注拼图）</summary>
 
@@ -195,5 +201,5 @@ Kaggle Expert，2 银 1 铜，长桥证券 2025 年度最佳作者，8K+桥友�
 
 ---
 
-## [查看更多案例（全部62张原图）](docs/gallery.md)
+## [查看更多案例（全部64张原图）](docs/gallery.md)
 

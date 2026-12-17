@@ -2,7 +2,7 @@
 
 [← 返回 README](../README.md)
 
-全部 **62 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
+全部 **64 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
 
 | 案例 | 案例 |
 | :---: | :---: |
@@ -60,5 +60,13 @@
 | **59 · Leto Bao**<br>@leto_bao · 95.1K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-16/reply-like-leto-bao.png"><img src="../图片/cases-2026-12-16/reply-like-leto-bao.png" alt="Leto Bao 点赞 meme 回复的通知与账号卡片，显示 95.1K 粉丝" width="440"></a> | [返回 README 查看互动反馈](../README.md) |
 | **60 · UFO Dr.U**<br>@ufobtc27 · 17.3K 粉丝 · 点赞、回评与关注<br><a href="../图片/cases-2026-12-16/reply-feedback-ufo-dr-u.png"><img src="../图片/cases-2026-12-16/reply-feedback-ufo-dr-u.png" alt="UFO Dr.U 点赞、称赞 meme 并关注的通知与账号卡片，显示 17.3K 粉丝" width="440"></a> | **61 · 程序员大熊**<br>@xiongchun007 · 15.7K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-16/reply-like-xiongchun007.png"><img src="../图片/cases-2026-12-16/reply-like-xiongchun007.png" alt="程序员大熊点赞 meme 回复的通知与账号卡片，显示 15.7K 粉丝" width="440"></a> |
 | **62 · 实践哥 Li**<br>@MiniLiBuilds · 30.4K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-16/reply-like-minlibuilds.png"><img src="../图片/cases-2026-12-16/reply-like-minlibuilds.png" alt="实践哥 Li 点赞 meme 回复的通知与账号卡片，显示 30.4K 粉丝" width="440"></a> | [返回 README 查看互动反馈](../README.md) |
+
+## 新增作者回评原图（2026-12-17）
+
+以下 2 张截图记录作者的直接回评。README 展示粗红色手绘框标注版，这里保留原始截图，点击可查看原图。
+
+| 案例 | 案例 |
+| :---: | :---: |
+| **63 · @newbullnew**<br>“笑死我了 哈哈哈” · 回评与点赞<br><a href="../图片/cases-2026-12-17/reply-feedback-newbullnew.png"><img src="../图片/cases-2026-12-17/reply-feedback-newbullnew.png" alt="@newbullnew 回评“笑死我了 哈哈哈”并点赞回复的原始截图" width="440"></a> | **64 · @forsuitsl**<br>“笑死我了哈哈哈哈” · 回评<br><a href="../图片/cases-2026-12-17/reply-feedback-forsuitsl.png"><img src="../图片/cases-2026-12-17/reply-feedback-forsuitsl.png" alt="@forsuitsl 回评“笑死我了哈哈哈哈”的原始截图" width="440"></a> |
 
 [↑ 返回 README](../README.md)
