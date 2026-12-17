@@ -101,7 +101,8 @@ meme 图让大家能噗嗤一笑，会心一笑，那就够了。至于赚不赚
 | **孙洛安 · 13.5K 粉丝**<br><a href="图片/cases-2026-12-17/reply-like-luoan-sun.png"><img src="图片/cases-2026-12-17/reply-like-luoan-sun.png" alt="孙洛安 · 13.5K 粉丝的互动反馈截图" width="440"></a> | **oil-oil · 13.4K 粉丝**<br><a href="图片/feedback-2026-12-14/Xnip2026-12-14_09-36-57.png"><img src="图片/feedback-2026-12-14/Xnip2026-12-14_09-36-57.png" alt="oil-oil · 13.4K 粉丝的互动反馈截图" width="440"></a> |
 | **KC · 11.6K 粉丝**<br><a href="图片/cases-2026-12-15/reply-like-kc.png"><img src="图片/cases-2026-12-15/reply-like-kc.png" alt="KC · 11.6K 粉丝的互动反馈截图" width="440"></a> | **NoaX · 10.8K 粉丝**<br><a href="图片/cases-2026-12-16/reply-like-noax.png"><img src="图片/cases-2026-12-16/reply-like-noax.png" alt="NoaX · 10.8K 粉丝的互动反馈截图" width="440"></a> |
 | **VICTOTY · 8,924 粉丝**<br><a href="图片/Xnip2026-12-10_10-07-45-highlighted.png"><img src="图片/Xnip2026-12-10_10-07-45-highlighted.png" alt="VICTOTY · 8,924 粉丝的互动反馈截图" width="440"></a> | **灰太极 · Grey Dao · 6,572 粉丝**<br><a href="图片/feedback-2026-12-14/Xnip2026-12-14_09-36-42-highlighted.png"><img src="图片/feedback-2026-12-14/Xnip2026-12-14_09-36-42-highlighted.png" alt="灰太极 · Grey Dao · 6,572 粉丝的互动反馈截图" width="440"></a> |
-| **FN · 5,253 粉丝**<br><a href="图片/feedback-2026-12-14/Xnip2026-12-14_09-40-18.png"><img src="图片/feedback-2026-12-14/Xnip2026-12-14_09-40-18.png" alt="FN · 5,253 粉丝的互动反馈截图" width="440"></a> | **Sloane姐 · 4,026 粉丝**<br><a href="图片/Xnip2026-12-10_10-07-33-highlighted.png"><img src="图片/Xnip2026-12-10_10-07-33-highlighted.png" alt="Sloane姐 · 4,026 粉丝的互动反馈截图" width="440"></a> |
+| **FN · 5,253 粉丝**<br><a href="图片/feedback-2026-12-14/Xnip2026-12-14_09-40-18.png"><img src="图片/feedback-2026-12-14/Xnip2026-12-14_09-40-18.png" alt="FN · 5,253 粉丝的互动反馈截图" width="440"></a> | **Gelen · 4,324 粉丝**<br><a href="图片/cases-2026-12-17/reply-like-gelen5-young.png"><img src="图片/cases-2026-12-17/reply-like-gelen5-young.png" alt="Gelen · 4,324 粉丝的互动反馈截图" width="440"></a> |
+| **Sloane姐 · 4,026 粉丝**<br><a href="图片/Xnip2026-12-10_10-07-33-highlighted.png"><img src="图片/Xnip2026-12-10_10-07-33-highlighted.png" alt="Sloane姐 · 4,026 粉丝的互动反馈截图" width="440"></a> |  |
 
 作者的直接回评：
 
@@ -201,5 +202,5 @@ Kaggle Expert，2 银 1 铜，长桥证券 2025 年度最佳作者，8K+桥友�
 
 ---
 
-## [查看更多案例（全部65张原图）](docs/gallery.md)
+## [查看更多案例（全部66张原图）](docs/gallery.md)
 

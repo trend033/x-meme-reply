@@ -2,7 +2,7 @@
 
 [← 返回 README](../README.md)
 
-全部 **65 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
+全部 **66 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
 
 | 案例 | 案例 |
 | :---: | :---: |
@@ -71,10 +71,10 @@
 
 ## 新增点赞反馈原图（2026-12-17）
 
-孙洛安的新点赞反馈。README 展示这张较新的截图，粉丝数按截图更新为 13.5K；此前截图继续保留在案例 57。
+以下 2 张截图记录新增的点赞反馈，README 中按截图中的粉丝数展示。孙洛安的粉丝数更新为 13.5K，此前截图继续保留在案例 57。
 
 | 案例 | 案例 |
 | :---: | :---: |
-| **65 · 孙洛安**<br>@Luoan_Sun · 13.5K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-17/reply-like-luoan-sun.png"><img src="../图片/cases-2026-12-17/reply-like-luoan-sun.png" alt="孙洛安最新点赞 meme 回复的通知与账号卡片，显示 13.5K 粉丝" width="440"></a> | [返回 README 查看互动反馈](../README.md) |
+| **65 · 孙洛安**<br>@Luoan_Sun · 13.5K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-17/reply-like-luoan-sun.png"><img src="../图片/cases-2026-12-17/reply-like-luoan-sun.png" alt="孙洛安最新点赞 meme 回复的通知与账号卡片，显示 13.5K 粉丝" width="440"></a> | **66 · Gelen**<br>@gelen5_young · 4,324 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-17/reply-like-gelen5-young.png"><img src="../图片/cases-2026-12-17/reply-like-gelen5-young.png" alt="Gelen（AI变现实战中）点赞 meme 回复的通知与账号卡片，显示 4,324 粉丝" width="440"></a> |
 
 [↑ 返回 README](../README.md)
