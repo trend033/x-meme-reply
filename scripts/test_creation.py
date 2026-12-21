@@ -6,6 +6,7 @@ import random
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps, PngImagePlugin
 
@@ -63,8 +64,30 @@ class Creation(unittest.TestCase):
                 joke_zh='钱包拒绝了。', joke_en='The wallet refuses.')
         return pool
 
-    def run_action(self, action='render', verdict=None, out=None):
-        return create.execute(action, self.request, self.manifest, self.history, out or self.out, self.font_path, verdict)
+    def run_action(self, action='render', verdict=None, out=None, source=''):
+        return create.execute(action, self.request, self.manifest, self.history, out or self.out,
+                              self.font_path, verdict, source)
+
+    def comparison(self, preview, distinct):
+        detail = dict(points=dict(runtime.RUBRIC), reason='示例', reason_en='Fixture')
+        return dict(status='completed', model='fixture', reason='示例', reason_en='Fixture',
+                    different_templates=distinct, template_reason='不同底图' if distinct else '同底图镜像',
+                    pair=preview['pair'], A=detail, B=dict(detail, points=dict(runtime.RUBRIC, voice=12)))
+
+    def scored_plan(self, kind='static'):
+        self.library(kind)
+        self.request.update(variant_count=2, scoring=True, media_mode=kind)
+        self.plan()
+
+    def replace(self, failure):
+        label = failure['repair']['lane']
+        pools = self.run_action('candidates')['candidates']
+        self.assertEqual(list(pools), [label])
+        compared = [row['sha256'] for row in pools[label][:3]]
+        plan = self.request['variants'][label]
+        self.assertNotIn(plan['selected'], compared)
+        plan.update(compared=compared, selected=compared[0])
+        return self.run_action('preview', out=self.root / 'repaired')
 
     def test_single_export_and_history(self):
         self.library()
@@ -130,9 +153,7 @@ class Creation(unittest.TestCase):
         preview = self.run_action('preview', out=self.root / 'previews')
         self.assertEqual(len(preview['order']), 4)
         self.assertTrue(preview['order'][0].endswith('mobile.png'))
-        detail = dict(points=dict(runtime.RUBRIC), reason='示例', reason_en='Fixture')
-        verdict = dict(status='completed', model='fixture', reason='示例', reason_en='Fixture',
-                       pair=preview['pair'], A=detail, B=dict(detail, points=dict(runtime.RUBRIC, voice=12)))
+        verdict = self.comparison(preview, True)
         self.assertEqual(self.run_action()['status'], 'incomplete')
         self.assertEqual(self.run_action(verdict=dict(verdict, pair='wrong'))['status'], 'incomplete')
         plan = self.request['variants']['B']['labels'][0]
@@ -149,6 +170,197 @@ class Creation(unittest.TestCase):
         snapshot = templates.history(self.history)
         self.assertTrue(snapshot.excludes(pools['A'][0]))
         self.assertTrue(snapshot.lost & templates.identities(pools['B'][0]))
+
+    def test_short_labels_are_not_a_language_bypass(self):
+        def check(labels, source=''):
+            runtime.validate_text('', labels, language='zh-CN', source=source)
+        check(['我', '老板', 'CPU', '24'], '这颗CPU卖24元')
+        check(['我', '你'])
+        check(['预算', 'GPT4'], 'GPT4')
+        for label, source in [('CPU', 'cpu'), ('AI', 'AIM'), ('CPU', 'https://example.invalid/CPU'),
+                              ('AI', '@AI'), ('CPU', '#CPU'), ('THE', 'THE'), ('42', '142'), ('42', '42.5'),
+                              ('42', '-42'), ('42', '42@demo.invalid'), ('GPT4', 'GPT40'), ('123456789', '123456789'),
+                              ('ABCDEFG', 'ABCDEFG'), ('A', 'A'), ('我。', ''), ('你好かな', ''), ('我\u200b', '')]:
+            with self.subTest(label=label, source=source), self.assertRaises(runtime.CreationError):
+                check(['钱包', label], source)
+        for labels in [['我'], ['我', '42'], ['AI', '42'], ['你好', '我的！', '你的！']]:
+            with self.assertRaises(runtime.CreationError):
+                check(labels, 'AI 42')
+        with self.assertRaises(runtime.CreationError):
+            runtime.validate_text('９'*39, ['我', '你'], language='zh-CN')
+
+    def test_private_label_failure_persists_without_source_or_lookup(self):
+        rows = self.library()
+        for row in rows:
+            row['language_preference'] = 'any'
+        self.manifest.write_text(json.dumps(dict(media_kind='static', count=len(rows), templates=rows)))
+        self.request.update(language='zh-CN', variant_count=2, scoring=True)
+        self.plan()
+        labels = self.request['variants']['A']['labels']
+        labels[0].update(text='钱包')
+        labels.append(dict(role='untrusted-private-role', text='PRIVATE', box=[.02,.5,.98,.98]))
+        source = 'unrelated private prose'
+        result = self.run_action('preview', source=source)
+        reason = result['failure']
+        self.assertEqual((reason['lane'], reason['field'], reason['index'], reason['role']), ('A', 'labels', 1, 'label'))
+        self.assertEqual(reason['correction'], 'rewrite_label_only')
+        self.assertEqual(reason['code'], 'chinese_label')
+        self.assertNotIn('private', json.dumps(result).lower())
+        self.assertEqual(self.run_action('preview', source='PRIVATE')['failure']['code'], 'source_changed')
+        with patch.object(create, 'shortlist', side_effect=AssertionError('No extra lookup')):
+            labels[0]['text'] = '他人'
+            self.assertEqual(self.run_action('preview', source=source)['failure']['code'], 'rewrite_label_only')
+            labels[0]['text'] = '钱包'
+            labels[1]['text'] = 'OTHER'
+            retry = self.run_action('preview', source=source)
+            self.assertEqual(retry['first_cause'], reason)
+            labels[1]['text'] = '我'
+            exhausted = self.run_action('preview', source=source)
+            self.assertEqual(exhausted['failure']['code'], 'content_budget')
+            self.assertEqual(exhausted['first_cause'], reason)
+        self.assertFalse(self.out.exists() or self.history.exists())
+        for database in self.root.rglob('state.sqlite'):
+            data = database.read_bytes()
+            for value in [source, 'PRIVATE', self.request['request_id'], 'untrusted-private-role']:
+                self.assertNotIn(value.encode(), data)
+
+    def test_only_complete_matching_duplicate_verdict_can_replace(self):
+        self.scored_plan()
+        initial = self.run_action('preview', out=self.root / 'initial')
+        verdict = self.comparison(initial, False)
+        missing = dict(verdict)
+        missing.pop('different_templates')
+        for invalid in [missing, dict(verdict, different_templates=0), dict(verdict, different_templates='false'),
+                        dict(verdict, pair='stale'), dict(verdict, model=''), dict(verdict, status='pending'),
+                        dict(verdict, A={}), dict(verdict, B=verdict['A']), dict(verdict, reason_en=''),
+                        dict(verdict, template_reason='')]:
+            result = self.run_action(verdict=invalid)
+            self.assertEqual(result['status'], 'incomplete')
+            self.assertNotIn('repair', result)
+        self.assertFalse(self.out.exists() or self.history.exists())
+        self.assertEqual(self.run_action(verdict=self.comparison(initial, True))['status'], 'ready_for_delivery')
+        self.assertNotIn('repair', self.run_action(verdict=verdict, out=self.root / 'rescore'))
+        self.assertEqual(self.run_action('ack', verdict=verdict)['status'], 'incomplete')
+        self.assertFalse(self.history.exists())
+
+    def test_only_one_lane_changes_and_old_verdict_expires(self):
+        self.scored_plan()
+        initial = self.run_action('preview', out=self.root / 'initial')
+        rejected = self.run_action(verdict=self.comparison(initial, False))
+        self.assertEqual(rejected['failure']['code'], 'duplicate_original')
+        self.assertFalse(self.out.exists() or self.history.exists())
+        old = self.comparison(initial, True)
+        self.assertEqual(self.run_action(verdict=old)['failure']['code'], 'preview_required')
+        lane = rejected['repair']['lane']
+        retained = 'A' if lane == 'B' else 'B'
+        partner = self.request['variants'][retained]
+        partner['fixed'] = 'TAMPER'
+        guard = self.run_action('preview')
+        self.assertEqual(guard['failure']['code'], 'retained_plan_changed')
+        self.assertEqual(guard['first_cause'], rejected['failure'])
+        partner['fixed'] = ''
+        with patch.object(runtime, 'render', wraps=runtime.render) as render:
+            fresh = self.replace(rejected)
+            self.assertEqual(render.call_count, 1)
+            self.assertNotEqual(fresh['pair'], initial['pair'])
+            for name in initial['order']:
+                before = (self.root / 'initial' / name).read_bytes()
+                after = (self.root / 'repaired' / name).read_bytes()
+                self.assertEqual(before == after, name.startswith(retained))
+            self.assertEqual(self.run_action(verdict=old)['failure']['code'], 'comparison_binding')
+            self.assertNotIn('repair', self.run_action(verdict=self.comparison(initial, False)))
+            verdict = self.comparison(fresh, True)
+            self.assertEqual(self.run_action(verdict=verdict)['files'], ['A.png', 'B.png', 'report.md'])
+            self.assertEqual(render.call_count, 1)
+        self.assertEqual(self.run_action('ack', old)['status'], 'incomplete')
+        self.assertEqual(self.run_action('ack', verdict)['status'], 'recorded')
+        self.assertEqual(self.run_action('ack', verdict)['status'], 'recorded')
+
+    def test_second_duplicate_fails_closed_for_gif(self):
+        self.scored_plan('gif')
+        initial = self.run_action('preview', out=self.root / 'initial')
+        rejected = self.run_action(verdict=self.comparison(initial, False))
+        fresh = self.replace(rejected)
+        result = self.run_action(verdict=self.comparison(fresh, False))
+        self.assertNotIn('repair', result)
+        self.assertEqual(result['first_cause'], rejected['failure'])
+        self.assertEqual(self.run_action(verdict=self.comparison(fresh, True))['status'], 'incomplete')
+        self.assertFalse(self.out.exists() or self.history.exists())
+
+    def test_replacement_must_use_unspent_content_budget(self):
+        self.scored_plan()
+        for label in 'AB':
+            caption = self.request['variants'][label]['labels'][0]
+            caption['text'] += '.'
+            error = self.run_action('preview')['failure']
+            self.assertEqual((error['lane'], error['code']), (label, 'sentence_period'))
+            caption['text'] = caption['text'][:-1]
+        initial = self.run_action('preview', out=self.root / 'initial')
+        failed = self.run_action(verdict=self.comparison(initial, False))
+        self.assertEqual(failed['failure']['code'], 'no_replacement_budget')
+        self.assertEqual(failed['first_cause']['code'], 'duplicate_original')
+        self.assertNotIn('repair', failed)
+        self.assertFalse(self.out.exists() or self.history.exists())
+
+    def test_only_available_lane_can_replace_even_if_it_won(self):
+        self.scored_plan()
+        caption = self.request['variants']['B']['labels'][0]
+        caption['text'] += '.'
+        self.assertEqual(self.run_action('preview')['failure']['lane'], 'B')
+        caption['text'] = caption['text'][:-1]
+        initial = self.run_action('preview', out=self.root / 'initial')
+        result = self.run_action(verdict=self.comparison(initial, False))
+        self.assertEqual(result['repair']['lane'], 'A')
+        self.assertIn('pair', self.replace(result))
+
+    def test_limited_lookup_and_binding(self):
+        self.library()
+        for query in ('xyz', 'zzz'):
+            self.request['query'] = query
+            self.assertEqual(self.run_action('candidates')['failure']['code'], 'insufficient_originals')
+        self.request['query'] = 'money'
+        self.assertEqual(self.run_action('candidates')['failure']['code'], 'lookup_budget')
+        self.request['language'] = 'zh-CN'
+        self.assertEqual(self.run_action('candidates')['failure']['code'], 'request_changed')
+
+    def test_canonical_bridges_and_legacy_history(self):
+        rows = self.library()
+        rows[0]['canonical_template_id'] = 'shared'
+        rows[1].update(canonical_template_id='shared', variant_of=rows[2]['id'], technical_eligible=False)
+        rows[2]['variant_of'] = rows[3]['id']
+        rows[3]['variant_of'] = rows[2]['id']
+        rows[4]['series_id'] = rows[3]['series_id'] = 'group'
+        legacy = [dict(sha256=rows[index]['sha256']) for index in (0, 3)]
+        rows = templates.bind_originals(rows)
+        self.assertEqual(len({row['_original'] for row in rows}), 27)
+        self.assertEqual(rows[0]['_original'], rows[3]['_original'])
+        lanes = [templates.shortlist(self.manifest, 'static', 'money', 'en', 'seed', label,
+                                     library=rows[:4]) for label in 'AB']
+        self.assertEqual(sum(map(len, lanes)), 1)
+        now = templates.DAY * 100
+        events = [dict(at=now-2*templates.DAY, ids=templates.identities(row), lost=False,
+                       visual=[], series=[]) for row in legacy]
+        events.append(dict(at=now-1, ids=templates.identities(legacy[1]), lost=True))
+        recent = templates.History(events, now, rows)
+        self.assertTrue(recent.excludes(rows[2]))
+        self.assertFalse(recent.excludes(rows[4]))
+        self.assertEqual(recent.uses[templates.digest('source:' + rows[0]['sha256'])], 2)
+        self.assertTrue(recent.lost & templates.identities(legacy[0]))
+        self.assertFalse(templates.History(events, now+2*templates.DAY, rows).lost)
+        templates.history(self.history, 'old', legacy[:1])
+        self.assertTrue(templates.history(self.history, library=rows).excludes(rows[3]))
+        with self.assertRaises(ValueError):
+            templates.history(self.history, 'new', [rows[3]], library=rows)
+        with self.assertRaises(ValueError):
+            templates.history(self.root / 'other.sqlite', 'both', [rows[0]], [rows[3]], library=rows)
+
+    def test_intervening_delivery_invalidates_preview(self):
+        self.scored_plan()
+        preview = self.run_action('preview', out=self.root / 'initial')
+        signature = self.request['variants']['A']['selected']
+        templates.history(self.history, 'other-request', [dict(sha256=signature)])
+        self.assertEqual(self.run_action(verdict=self.comparison(preview, True))['status'], 'incomplete')
+        self.assertFalse(self.out.exists())
 
     def test_private_output_rejected(self):
         self.library()

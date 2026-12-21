@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 import threading
 import time
+import unicodedata
 
 if __package__:
     from .templates import identities
@@ -16,6 +17,9 @@ LIMITS = dict(bytes=15*1024*1024, width=1280, height=1280,
               frames=350, pixels=300_000_000, duration_ms=140000)
 MODEL_SLOTS = threading.BoundedSemaphore(2)
 RUBRIC = dict(clarity=20, twist=25, visual=20, voice=15, share=10, specific=10)
+FUNCTION_WORDS = set(('am an and are as at be been but by can did do does for from had has have he her him '
+                      'his if in is it its me my no not of on or our she so that the their them they this '
+                      'to us was we were what when who will with would you your').split())
 
 
 def config(value=None):
@@ -47,21 +51,65 @@ def available(row, history):
 
 
 def units(text):
-    return len(re.findall(r'[A-Za-z0-9]+(?:[\x27’_-][A-Za-z0-9]+)*|[^\W\d_]', text, re.UNICODE))
+    return len(re.findall(r'[A-Za-z0-9]+(?:[\x27’_-][A-Za-z0-9]+)*|[^\W_]', text, re.UNICODE))
 
 
-def validate_text(fixed, labels):
-    if not labels or any(not text.strip() or text != text.strip() or '\n' in text or '\r' in text for text in labels):
-        raise ValueError('Use plain, non-empty, unsplit labels')
-    if sum(text.count('!') + text.count('！') for text in labels) > 1:
-        raise ValueError('Use at most one exclamation mark')
-    if units(fixed + ' ' + ' '.join(labels)) > 40:
-        raise ValueError('Fixed plus added visible text exceeds 40 units')
-    for text in labels:
-        if re.search(r'[@#＃＠]|://|www\.|[\U0001f000-\U0001faff]', text, re.I):
-            raise ValueError('Unusable caption')
+class CreationError(ValueError):
+    """Only controlled codes and locators may cross the private workspace boundary."""
+    def __init__(self, code, **details):
+        super().__init__(code)
+        self.details = dict(code=code, **details)
+
+
+def failure(error, stage, lane=None):
+    result = dict(type=type(error).__name__, stage=stage)
+    if lane:
+        result['lane'] = lane
+    if isinstance(error, CreationError):
+        result.update(error.details)
+    return result
+
+
+def chinese(text, *, short=False, source=''):
+    han = 0
+    for char in text:
+        name = unicodedata.name(char, '')
+        if name.startswith(('CJK UNIFIED IDEOGRAPH', 'CJK COMPATIBILITY IDEOGRAPH')):
+            han += 1
+        elif not char.isascii() and unicodedata.category(char)[0] in 'LMNC' and not '０' <= char <= '９':
+            return False
+    if short and len(text) == han == 1:
+        return True
+    if short and re.fullmatch(r'(?:[0-9]{1,8}|[A-Z]{2,6}[0-9]{0,2})', text):
+        if text.lower() in FUNCTION_WORDS:
+            return False
+        prose = re.sub(r'(?i)(?:https?://|www\.)\S+|[a-z0-9.+_-]+@[a-z0-9.-]+|[@＠#＃][a-z0-9_]+', ' ', source)
+        return bool(re.search(r'(?<![A-Za-z0-9_@#$.,+\-])' + re.escape(text)
+                              + r'(?![A-Za-z0-9_]|[.,][0-9])', prose))
+    words = re.findall('[A-Za-z]+', text.lower())
+    return han >= 2 and han >= len(words) and sum(word in FUNCTION_WORDS for word in words) < 2
+
+
+def validate_text(fixed, labels, *, language=None, source=''):
+    if not labels:
+        raise CreationError('missing_labels', field='labels')
+    for index, text in enumerate(labels):
+        locator = dict(field='labels', index=index, correction='rewrite_label_only')
+        if not isinstance(text, str) or not text.strip() or text != text.strip() or any(
+                unicodedata.category(char) in ('Cc', 'Cf', 'Zl', 'Zp') for char in text):
+            raise CreationError('invalid_label', **locator)
+        if re.search(r'[@#＃＠]|://|www\.|[\u2600-\u27bf\U0001f000-\U0001faff]', text, re.I):
+            raise CreationError('unusable_caption', **locator)
         if re.search(r'[。.][\s\x27\x22”’）)]*$', text):
-            raise ValueError('Added sentence must not end in a period')
+            raise CreationError('sentence_period', **locator)
+        if language == 'zh-CN' and not chinese(text, short=True, source=source):
+            raise CreationError('chinese_label', **locator)
+    if language == 'zh-CN' and not chinese(' '.join(labels)):
+        raise CreationError('chinese_caption', field='caption', correction='rewrite_caption_only')
+    if sum(text.count('!') + text.count('！') for text in labels) > 1:
+        raise CreationError('exclamation_limit', field='caption')
+    if units(fixed + ' ' + ' '.join(labels)) > 40:
+        raise CreationError('visible_text_limit', field='caption', correction='shorten_added_text')
 
 
 def inspect_media(path, enforce_limits=True):
@@ -193,28 +241,35 @@ def comparison_inputs(request_id, variants):
 
 
 def scored(verdict, pair):
-    if (verdict.get('status') != 'completed' or verdict.get('pair') != pair or
+    if (not isinstance(verdict, dict) or verdict.get('status') != 'completed' or verdict.get('pair') != pair or
             not isinstance(verdict.get('model'), str) or not verdict['model'].strip()):
-        raise ValueError('Missing or mismatched comparison')
+        raise CreationError('comparison_binding')
+    if type(verdict.get('different_templates')) is not bool:
+        raise CreationError('missing_template_verdict')
     scores, details = [], {}
     for label in 'AB':
-        points = verdict[label]['points']
-        if set(points) != set(RUBRIC) or any(type(points[name]) is not int or not 0 <= points[name] <= cap
-                                             for name, cap in RUBRIC.items()):
-            raise ValueError('Invalid six-dimensional score')
+        row = verdict.get(label)
+        points = row.get('points') if isinstance(row, dict) else None
+        if not isinstance(points, dict) or set(points) != set(RUBRIC) or any(
+                type(points[name]) is not int or not 0 <= points[name] <= cap for name, cap in RUBRIC.items()):
+            raise CreationError('invalid_score', lane=label)
         scores.append(sum(points.values()) / 10)
-        details[label] = dict(points=points, reason=verdict[label]['reason'], reason_en=verdict[label]['reason_en'])
+        details[label] = dict(points=points, reason=row.get('reason'), reason_en=row.get('reason_en'))
     for row in [verdict, *details.values()]:
         if any(not isinstance(row.get(key), str) or not row[key].strip() for key in ('reason', 'reason_en')):
-            raise ValueError('Bilingual comparison evidence required')
+            raise CreationError('missing_comparison_reason')
     if scores[0] == scores[1]:
         if verdict.get('tie_break') not in ('A', 'B'):
-            raise ValueError('Explicit tie break required')
+            raise CreationError('missing_tie_break')
         winner = 'AB'.index(verdict['tie_break'])
     else:
         winner = scores.index(max(scores))
+    if not verdict['different_templates']:
+        if not isinstance(verdict.get('template_reason'), str) or not verdict['template_reason'].strip():
+            raise CreationError('missing_template_reason')
+        raise CreationError('duplicate_original')
     return dict(details, scores=scores, winner=winner, reason=verdict['reason'], reason_en=verdict['reason_en'],
-                model=verdict['model'], pair=pair)
+                model=verdict['model'], pair=pair, different_templates=True)
 
 
 def complete(request_id, settings, context, make_variant, compare=None):
@@ -230,22 +285,25 @@ def complete(request_id, settings, context, make_variant, compare=None):
     production_end = None
     comparison_start = None
     comparison_end = None
+    lane = None
     try:
         for index in range(cfg['variant_count']):
+            lane = 'AB'[index]
             # Each lane receives the complete original input, never another lane's joke.
             variant = make_variant(index, context, mode, Budget(), [v['template'] for v in result['variants']])
             actual = inspect_media(variant['image'])
             if (actual['format'] == 'GIF') != (mode == 'gif'):
                 raise ValueError('Chosen media failed; static fallback is forbidden')
             if any(identities(variant['template']) & identities(v['template']) for v in result['variants']):
-                raise ValueError('Variants require different original templates')
+                raise CreationError('duplicate_identity')
             variant.update(humor_score=None, media=actual)
             result['variants'].append(variant)
         if cfg['scoring']:
+            lane = None
             production_end = time.monotonic()
             comparison_start = production_end
             if compare is None:
-                raise ValueError('Actual comparison adapter is required')
+                raise CreationError('missing_comparison')
             inputs = comparison_inputs(request_id, result['variants'])
             verdict = scored(compare(context, inputs), inputs['pair'])
             for variant, score in zip(result['variants'], verdict['scores']):
@@ -254,7 +312,7 @@ def complete(request_id, settings, context, make_variant, compare=None):
             comparison_end = time.monotonic()
         result['status'] = 'ready_for_delivery'
     except Exception as error:
-        result['failure'] = dict(type=type(error).__name__, stage='comparison' if comparison_start else 'production')
+        result['failure'] = failure(error, 'comparison' if comparison_start else 'production', lane)
     end = time.monotonic()
     result['stages'].append(dict(name='production', minutes=((production_end or end)-start)/60))
     result['stages'].append(dict(name='optional_comparison',

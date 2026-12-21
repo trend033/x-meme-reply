@@ -41,4 +41,4 @@ and separately enable comparison scoring. Deliver files only; do not publish.
 
 ![Workflow](docs/assets/workflow.svg)
 
-Rotate relevant originals using local delivery history only. Preserve facts, visible template text, word boundaries and GIF timing. Optional comparison starts with the 360px preview and scores six dimensions once. Deliver only the actual PNG/GIF files and a bilingual `report.md`. No feed selection, scheduling or publishing. See the [CLI contract](skills/x-meme-reply/references/execution.md).
+Rotate original template families using local delivery history only. Preserve facts, visible template text, word boundaries and GIF timing. Optional comparison starts with the 360px preview and scores six dimensions once per pair. Only an explicit, image-bound `different_templates: false` verdict can permit one replacement within the original budget. Keep the other image unchanged and compare the new pair. Deliver only the actual PNG/GIF files and a bilingual `report.md`. No feed selection, scheduling or publishing. See the [CLI contract](skills/x-meme-reply/references/execution.md).

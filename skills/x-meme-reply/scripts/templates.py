@@ -73,7 +73,7 @@ def series(row):
     return {digest('series:' + value) for value in found}
 
 
-def identities(row):
+def direct_ids(row):
     keys = ('id', 'canonical_template_id', 'variant_of', 'duplicate_of_id', 'sha256',
             'decoded_pixel_sha256', 'normalized_pixel_sha256', 'source_media_sha256',
             'normalized_sequence_sha256')
@@ -83,6 +83,43 @@ def identities(row):
         if url.hostname and url.path.strip('/'):
             values.add(url.hostname.lower() + url.path.rstrip('/'))
     return {digest('source:' + value) for value in values}
+
+
+def identities(row):
+    return direct_ids(row) | set(row.get('_original_ids', ()))
+
+
+def bind_originals(rows):
+    """Resolve transitive aliases before filtering, including ineligible bridge rows."""
+    parents = {}
+
+    def root(key):
+        parents.setdefault(key, key)
+        while parents[key] != key:
+            parents[key] = parents[parents[key]]
+            key = parents[key]
+        return key
+
+    for row in rows:
+        signature = row['sha256']
+        if not isinstance(signature, str) or not re.fullmatch('[0-9a-f]{64}', signature):
+            raise ValueError('Invalid template digest')
+        anchor = root(digest('source:' + signature))
+        for key in direct_ids(row):
+            parents[root(key)] = anchor
+    members, preferred = {}, {}
+    for key in parents:
+        members.setdefault(root(key), set()).add(key)
+    for row in rows:
+        group = root(digest('source:' + row['sha256']))
+        identifier = row.get('canonical_template_id') or row.get('variant_of') or row.get('duplicate_of_id')
+        choice = (0, str(identifier)) if identifier else (1, row['sha256'])
+        preferred[group] = min(choice, preferred.get(group, choice))
+    for row in rows:
+        group = root(digest('source:' + row['sha256']))
+        row['_original'] = preferred[group][1]
+        row['_original_ids'] = sorted(members[group])
+    return rows
 
 
 def visual_hashes(image):
@@ -122,7 +159,7 @@ def load_library(manifest, kind):
     data = json.loads(Path(manifest).read_bytes())
     if data['media_kind'] != kind or len(data['templates']) != data['count']:
         raise ValueError('Unexpected library kind or size')
-    return data['templates']
+    return bind_originals(data['templates'])
 
 
 def features(row):
@@ -146,21 +183,25 @@ def relevance(row, query_tokens, wanted, language, scene_sets):
 
 
 class History:
-    def __init__(self, events=(), now=None):
+    def __init__(self, events=(), now=None, library=()):
         self.uses = Counter()
         self.blocked, self.families, self.lost, self.visual = set(), set(), set(), set()
         now = time.time() if now is None else now
+        groups = {key: row['_original_ids'] for row in library for key in row['_original_ids']}
         distance = 0
         for event in sorted(events, key=lambda entry: entry['at'], reverse=True):
+            keys = set(event['ids'])
+            for key in event['ids']:
+                keys.update(groups.get(key, ()))
             age = now - event['at']
             if event['lost']:
                 if age < 2 * DAY:
-                    self.lost.update(event['ids'])
+                    self.lost.update(keys)
                 continue
             distance += 1
-            self.uses.update(event['ids'])
+            self.uses.update(keys)
             if distance <= 300 or age < 7 * DAY:
-                self.blocked.update(event['ids'])
+                self.blocked.update(keys)
                 self.visual.update(int(value, 16) for value in event['visual'])
             if age < DAY:
                 self.families.update(event['series'])
@@ -170,7 +211,7 @@ class History:
                     or near_duplicate(signatures, self.visual))
 
 
-def history(path, request_id=None, delivered=(), lost=()):
+def history(path, request_id=None, delivered=(), lost=(), *, library=()):
     """Snapshot or atomically acknowledge a delivery. Only timestamps and hashes persist."""
     path = Path(path)
     if not delivered and not path.exists():
@@ -185,14 +226,19 @@ def history(path, request_id=None, delivered=(), lost=()):
             if delivered:
                 database.execute('BEGIN IMMEDIATE')
             rows = database.execute('SELECT request, at, data FROM deliveries ORDER BY at DESC').fetchall()
-            snapshot = History(dict(event, at=stamp) for _, stamp, data in rows for event in json.loads(data))
+            events = (dict(event, at=stamp) for _, stamp, data in rows for event in json.loads(data))
+            snapshot = History(events, library=library)
             if delivered:
                 if not request_id or len(delivered) > 2:
                     raise ValueError('Invalid delivery')
                 key = digest(request_id)
-                records = [dict(ids=sorted(identities(row)), series=sorted(series(row)),
+                if len(delivered) + len(lost) == 2:
+                    first, second = [*delivered, *lost]
+                    if identities(first) & identities(second):
+                        raise ValueError('Duplicate original in delivery')
+                records = [dict(ids=sorted(direct_ids(row)), series=sorted(series(row)),
                                 visual=row.get('_visual', []), lost=False) for row in delivered]
-                records.extend(dict(ids=sorted(identities(row)), lost=True) for row in lost)
+                records.extend(dict(ids=sorted(direct_ids(row)), lost=True) for row in lost)
                 encoded = json.dumps(records, sort_keys=True)
                 for previous, _, data in rows:
                     if previous == key:
@@ -236,7 +282,7 @@ def draw(pool, seed):
     return [picked[index] for index in range(len(order))] + sorted(pool, key=lambda entry: (entry['lost'], entry['cost']))
 
 
-def shortlist(manifest, kind, query, language, request_id, lane=None, recent=None, excluded=()):
+def shortlist(manifest, kind, query, language, request_id, lane=None, recent=None, excluded=(), *, library=None):
     """Return up to nine usable originals, never sample an unrelated template."""
     if not request_id or lane not in (None, 'A', 'B') or language not in ('zh-CN', 'en'):
         raise ValueError('Invalid selection inputs')
@@ -248,10 +294,10 @@ def shortlist(manifest, kind, query, language, request_id, lane=None, recent=Non
     index_path = Path(__file__).resolve().parents[1] / 'assets' / 'features.json'
     index = json.loads(index_path.read_bytes()) if index_path.exists() else {}
     ranked = []
-    for row in load_library(manifest, kind):
+    for row in library if library is not None else load_library(manifest, kind):
         if row['technical_eligible'] is not True or row['language_preference'] not in ('any', language):
             continue
-        if lane and int(digest(request_id + ':' + row['sha256'])[:2], 16) % 2 != 'AB'.index(lane):
+        if lane and int(digest(request_id + ':' + row['_original'])[:2], 16) % 2 != 'AB'.index(lane):
             continue
         cached = index.get(row['sha256'])
         scene_sets = [set(values) for values in cached['scenes']] if cached else features(row)

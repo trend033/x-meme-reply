@@ -6,6 +6,8 @@
 
 支持 `static`、真多帧 `gif`、按比例稳定选择的 `mixed` 三模式。默认静态单图、不评分、无成图后独立审核；可选双图，双图评分另行开启。双图允许同笑点，但原模板不同。
 
+中文可用单字标签，独立数字或缩写须有原文依据。双图按母版分池和去重。开启评分时，宿主须提供 `different_templates` 布尔判定；仅明确同母版时，才可在原预算内[换一路并重新比较](skills/x-meme-reply/references/review.md)。
+
 输入一条指定帖子或直接提供材料。新版按语义和场景轮换模板，优先用动作、表情讲反转，按实际字宽保护词组和数字单位。双图可选手机预览优先的六维比较。**只交付成图和一份中英 `report.md`**，不找帖子、不操作账号。见[制作命令](skills/x-meme-reply/references/execution.md)。
 
 随技能安装 5,156 条模板的[场景索引](skills/x-meme-reply/assets/features.json)。[公开图库](https://github.com/trend033/x-meme-reply/releases/tag/meme-library-v1)含 3,156 静态图和 2,000 GIF，技术可用分别为 2,802 和 1,972。按[下载和导入说明](docs/getting-started.md)校验并导入所需分包，不把原图、个人配置或历史提交到 Git。技术可用不等于版权授权。

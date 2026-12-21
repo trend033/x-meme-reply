@@ -13,7 +13,7 @@ SKILL.md agents/openai.yaml assets/features.json
 references/config.example.json references/config.schema.json references/creation.md
 references/execution.md references/provenance.md references/report.md
 references/result.schema.json references/review.md
-scripts/create.py scripts/layout.py scripts/meme_runtime.py scripts/templates.py
+scripts/attempts.py scripts/create.py scripts/layout.py scripts/meme_runtime.py scripts/templates.py
 '''.split())
 
 

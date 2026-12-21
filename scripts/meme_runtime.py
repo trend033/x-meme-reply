@@ -9,7 +9,7 @@ try:
 finally:
     sys.path.pop(0)
 
-__all__ = ('LIMITS', 'MODEL_SLOTS', 'RUBRIC', 'Budget', 'available', 'choose_media', 'complete',
+__all__ = ('LIMITS', 'MODEL_SLOTS', 'RUBRIC', 'Budget', 'CreationError', 'failure', 'available', 'choose_media', 'complete',
            'comparison_inputs', 'config', 'first_frame', 'identities', 'infer', 'inspect_media',
            'render', 'scored', 'timing', 'units', 'validate_text')
 globals().update({name: getattr(runtime, name) for name in __all__})

@@ -49,7 +49,8 @@ class Behavior(unittest.TestCase):
 
     def test_two_on_and_failure(self):
         row=dict(points=dict(clarity=10,twist=15,visual=10,voice=5,share=5,specific=5),reason='测试',reason_en='fixture')
-        verdict=dict(status='completed',model='test-double-not-real-model',A=row,B=row,tie_break='B',reason='测试',reason_en='fixture')
+        verdict=dict(status='completed',model='test-double-not-real-model',different_templates=True,
+                     A=row,B=row,tie_break='B',reason='测试',reason_en='fixture')
         def compare(context, inputs):
             self.assertIs(context,self.context)
             self.assertEqual(len(inputs['images']),4)
