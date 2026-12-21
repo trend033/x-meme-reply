@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-21",
   "order": "left-to-right, top-to-bottom",
   "metric_source": "Counts visible in each supplied screenshot; reply_likes excludes parent-post likes.",
   "feedback_order": "followers-descending",
@@ -78,6 +78,12 @@
       "metric": "followers",
       "value": 36200,
       "display_image": "图片/feedback-2026-12-14/Xnip2026-12-14_09-43-43-highlighted.png"
+    },
+    {
+      "source": "图片/cases-2026-12-21/reply-like-wquguru.png",
+      "label": "WquGuru · 31.7K 粉丝",
+      "metric": "followers",
+      "value": 31700
     },
     {
       "source": "图片/cases-2026-12-16/reply-like-minlibuilds.png",
@@ -170,6 +176,12 @@
       "label": "NoaX · 10.8K 粉丝",
       "metric": "followers",
       "value": 10800
+    },
+    {
+      "source": "图片/cases-2026-12-21/reply-like-linguanus.png",
+      "label": "Linguan · 10.6K 粉丝",
+      "metric": "followers",
+      "value": 10600
     },
     {
       "source": "图片/Xnip2026-12-10_10-07-45.png",
