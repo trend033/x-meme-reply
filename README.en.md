@@ -10,9 +10,7 @@ An agent skill that turns one X post into **one complete static or animated GIF 
 
 Modes: `static` (default), `gif`, and stable per-request `mixed` with configurable GIF ratio 0–1. Default: one variant, scoring off. GIF failure never falls back to static. See the [v2 release download guide](docs/getting-started.md).
 
-**[Download the Meme Library (3,156 templates, about 851 MB)](https://github.com/trend033/x-meme-reply/releases/download/meme-library-v1/x-meme-library-3156.zip)**
-
-After extracting, open `index.html` for offline browsing and give the skill the absolute path to the extracted `manifest.json` (image paths resolve relative to its directory).
+The [scene index](skills/x-meme-reply/assets/features.json) covers 3,156 static and 2,000 GIF originals. Download the matching [v2 archives](data/library-v2-20261215.json) and use `python3 scripts/import_library.py static downloads static-library` or `python3 scripts/import_library.py gif downloads gif-library`. Give the skill the resulting `manifest.json`. The importer checks all archive and template digests, then decodes eligible media (2,802 static and 1,972 GIF). Media are not covered by the code license.
 
 Requires Git and Python 3.10+ (Pillow 11.3.0 for mechanical helpers). Run from a new parent location:
 
@@ -26,7 +24,7 @@ Default destination: `${CODEX_HOME:-$HOME/.codex}/skills/x-meme-reply`. Existing
 
 ## Requirements
 
-Bring a read-only connector/browser that reads complete posts and all source media, image-aware inference, accurate caption rendering, and attachment delivery. Configure creator/layout/background/reporter and optional comparator with configurable model IDs. The example uses `gpt-6.1-sol` with `low` reasoning effort; each role remains configurable. See the [configuration notes](docs/configuration.md). Calls have a 300-second deadline, at most one identical-input confirmed-ended timeout retry, and at most two concurrent model calls. Each lane has two content and two lookup attempts. There is no reviewer/final-review role.
+Supply a complete post or your own text and media, image-aware inference, a compatible bold font and attachment delivery. See the [configuration notes](docs/configuration.md). Calls have a 900-second deadline with at most one identical-input retry after a confirmed-ended timeout. Each lane has two content and two lookup attempts. There is no reviewer/final-review role.
 
 Use the [configuration example](docs/config.example.json) and [skill contract](skills/x-meme-reply/SKILL.md). No credentials or production runtime are bundled. Incomplete inputs or unavailable capabilities produce explicit incomplete results, never invented scores.
 
@@ -43,4 +41,4 @@ and separately enable comparison scoring. Deliver files only; do not publish.
 
 ![Workflow](docs/assets/workflow.svg)
 
-Read the entire post and all media, preserve original templates and fixed text, then mechanically render one static/GIF by default. Two independent lanes and actual comparison are separate options. No final content, visual, or layout review is added. Outputs include actual images, previews, offline embedded report.html, report.md and result.json; scores remain null unless comparison ran. Always publish_performed=false and reply_url=null.
+Rotate relevant originals using local delivery history only. Preserve facts, visible template text, word boundaries and GIF timing. Optional comparison starts with the 360px preview and scores six dimensions once. Deliver only the actual PNG/GIF files and a bilingual `report.md`. No feed selection, scheduling or publishing. See the [CLI contract](skills/x-meme-reply/references/execution.md).

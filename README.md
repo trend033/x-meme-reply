@@ -6,9 +6,9 @@
 
 支持 `static`、真多帧 `gif`、按比例稳定选择的 `mixed` 三模式。默认静态单图、不评分、无成图后独立审核；可选双图，双图评分另行开启。双图允许同笑点，但原模板不同。
 
-**[下载旧版静态图库（3,156 张，保留兼容）](https://github.com/trend033/x-meme-reply/releases/download/meme-library-v1/x-meme-library-3156.zip)**
+输入一条指定帖子或直接提供材料。新版按语义和场景轮换模板，优先用动作、表情讲反转，按实际字宽保护词组和数字单位。双图可选手机预览优先的六维比较。**只交付成图和一份中英 `report.md`**，不找帖子、不操作账号。见[制作命令](skills/x-meme-reply/references/execution.md)。
 
-新版含 3,156 静态图与 2,000 GIF 库存（技术可用 1,972），保留原素材与来源身份，通过[既有 Release](https://github.com/trend033/x-meme-reply/releases/tag/meme-library-v1) 分发。[新版下载、校验、分片解压和三模式配置](docs/getting-started.md)；打开解压目录 `library/index.html` 离线分页浏览。图库技术可用不等于版权授权。
+随技能安装 5,156 条模板的[场景索引](skills/x-meme-reply/assets/features.json)。[公开图库](https://github.com/trend033/x-meme-reply/releases/tag/meme-library-v1)含 3,156 静态图和 2,000 GIF，技术可用分别为 2,802 和 1,972。按[下载和导入说明](docs/getting-started.md)校验并导入所需分包，不把原图、个人配置或历史提交到 Git。技术可用不等于版权授权。
 
 ```sh
 git clone https://github.com/trend033/x-meme-reply.git
@@ -31,11 +31,11 @@ python3 scripts/install.py
 
 3. 下载新版完整图库，包括静态包和全部 GIF 分片。以版本索引中的 URL、文件大小和 SHA256 为准，下载前告知总大小并检查下载及解压所需磁盘空间。使用支持断点续传和失败重试的方式，已下载的包先校验再复用。下载任务后台运行，以不超过 30 秒的间隔检查实际进度，并主动在对话中汇报：当前文件、已下载/总大小、总进度百分比、速度和预计剩余时间；进度必须来自实际数据，无法估计剩余时间就如实说明。下载无进展、重试、单个文件完成和全部完成时也要汇报。校验和解压耗时较长时，同样每 30 秒报告当前阶段。
 
-4. 先校验所有下载包的 SHA256，再把静态与 GIF 分别解压到两个独立的空目录。各分片是独立 ZIP，逐个解压到对应目录，不拼接、不覆盖已有素材。全部分片解压后，用 scripts/check_library.py 分别检查两套 library/manifest.json，确认素材路径、哈希和技术信息通过校验。
+4. 用 scripts/import_library.py 分别导入 static 和 gif 到两个不存在的新目录，核对返回的分包数、库存和技术可用数。各分片是独立 ZIP，不拼接、不覆盖已有素材。不要导入旧版 ZIP。
 
 5. 从 docs/config.example.json 创建本地配置，把 local_library.static_manifest 和 local_library.gif_manifest 填成实际 manifest 的绝对路径。默认 media_mode=static、variant_count=1、scoring=false，保留 GIF 和 mixed 模式可用。模型角色使用本机实际可用且支持图片输入的模型与推理档位；核对只读读帖、查看完整源图、排字和交付实际图片附件的能力。此配置不会自动加载，后续制作指令中要显式要求读取它。缺少能力或校验失败时，准确报告阻塞点与已完成步骤。
 
-6. 完成后告知技能、虚拟环境、两套图库和配置的绝对路径、校验结果，以及离线图库 library/index.html 的打开位置。给出三条可直接复制的使用提示词，均包含实际配置路径和 $x-meme-reply：默认静态单图、media_mode=gif、media_mode=mixed 且 gif_ratio=0.4。帖子链接留作由我替换的占位符。若需要重启 Codex 会话才能发现技能，明确说明，并提供包含实际技能路径、配置路径和制作要求的完整接续提示词。
+6. 完成后告知校验结果，给出三条可直接复制的使用提示词：默认静态单图、media_mode=gif、media_mode=mixed 且 gif_ratio=0.4。帖子链接和本机路径留作占位符。若需要重启会话才能发现技能，明确说明。
 
 7. 如果我已提供帖子链接，在技能可用后直接制作；否则安装完成后请我发一条 X 帖子链接。制作时读取完整原帖及全部源图，默认生成一张图，图内简体中文，附中英笑点说明和实际图片文件；仅制作与交付，不发布、不自动回帖。只有实际安装、下载、校验和能力检查完成后，才报告相应步骤成功。
 ```

@@ -48,15 +48,18 @@ class Behavior(unittest.TestCase):
         self.assertTrue(all(v['humor_score'] is None for v in result['variants']))
 
     def test_two_on_and_failure(self):
-        verdict=dict(status='completed',model='test-double-not-real-model',scores=[5,5],winner=1,reason='fixture',tie_break_reason='fixture tie',variant_reasons=['fixture A','fixture B'])
-        def compare(context, variants):
+        row=dict(points=dict(clarity=10,twist=15,visual=10,voice=5,share=5,specific=5),reason='测试',reason_en='fixture')
+        verdict=dict(status='completed',model='test-double-not-real-model',A=row,B=row,tie_break='B',reason='测试',reason_en='fixture')
+        def compare(context, inputs):
             self.assertIs(context,self.context)
-            self.assertEqual(len(variants),2)
-            return verdict
+            self.assertEqual(len(inputs['images']),4)
+            self.assertTrue(inputs['images'][0][0].endswith('-mobile.png'))
+            self.assertTrue(inputs['images'][1][0].endswith('-full.png'))
+            return dict(verdict,pair=inputs['pair'])
         result=runtime.complete('on',dict(variant_count=2,scoring=True),self.context,self.make,compare)
         self.assertEqual(result['recommended_variant'],1)
         self.assertEqual([v['humor_score'] for v in result['variants']],[5,5])
-        verdict['tie_break_reason']=''
+        verdict['tie_break']=''
         result=runtime.complete('failed',dict(variant_count=2,scoring=True),self.context,self.make,compare)
         self.assertEqual(result['status'],'incomplete')
         self.assertTrue(all(v['humor_score'] is None for v in result['variants']))
@@ -102,9 +105,11 @@ class Behavior(unittest.TestCase):
         images[0].save(zero,save_all=True,append_images=images[1:],duration=[0,30,40])
         with self.assertRaises(ValueError):runtime.inspect_media(zero)
 
-    def test_recent50_identity(self):
-        history=[dict(id=str(i),sha256='hash'+str(i)) for i in range(51)]
+    def test_recent300_identity(self):
+        history=[dict(id=str(i),sha256='hash'+str(i)) for i in range(301)]
         self.assertTrue(runtime.available(dict(id='0'),history))
+        history[0]['at']=time.time()
+        self.assertFalse(runtime.available(dict(id='0'),history))
         self.assertFalse(runtime.available(dict(id='alias',source_media_sha256='hash1'),history))
         self.assertFalse(runtime.available(dict(id='transcode',canonical_template_id='1'),history))
         self.assertFalse(runtime.available(dict(id='new',aliases=['2']),history))
@@ -116,7 +121,7 @@ class Behavior(unittest.TestCase):
             with self.assertRaises(ValueError):budget.take(kind)
         payload={};seen=[]
         def adapter(value,**kwargs):
-            self.assertEqual(kwargs['timeout_seconds'],300)
+            self.assertEqual(kwargs['timeout_seconds'],900)
             seen.append(value)
             if len(seen)==1:
                 error=TimeoutError();error.confirmed_ended=True;raise error

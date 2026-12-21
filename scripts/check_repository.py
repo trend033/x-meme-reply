@@ -12,6 +12,7 @@ import tempfile
 from urllib.parse import unquote, urlsplit
 import xml.etree.ElementTree as ET
 import zlib
+from install import SKILL_FILES
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -103,7 +104,8 @@ def check_install():
         if first.returncode:
             raise ValueError("Initial isolated installation failed")
         installed = skills_dir / "x-meme-reply"
-        if file_hashes(source) != file_hashes(installed):
+        allowed = {key: value for key, value in file_hashes(source).items() if key in SKILL_FILES}
+        if set(allowed) != SKILL_FILES or allowed != file_hashes(installed):
             raise ValueError("Installed skill differs from source")
         check_links(installed)
         marker = installed / "user-owned.txt"

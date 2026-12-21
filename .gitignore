@@ -5,3 +5,9 @@ __pycache__/
 .env
 .env.*
 !.env.example
+*.sqlite*
+*.zip
+**/library/media/
+**/library/originals/
+**/library/manifest.json
+config.local.json

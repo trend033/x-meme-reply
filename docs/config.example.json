@@ -27,7 +27,7 @@
   },
   "inference": {
     "tools_enabled": false,
-    "timeout_seconds": 300,
+    "timeout_seconds": 900,
     "max_attempts": 2,
     "retry_only": "confirmed-ended-timeout",
     "max_concurrency": 2

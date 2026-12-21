@@ -33,7 +33,7 @@
       "type": "object",
       "properties": {
         "timeout_seconds": {
-          "const": 300
+          "const": 900
         },
         "max_attempts": {
           "const": 2

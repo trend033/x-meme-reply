@@ -3,6 +3,7 @@
 ```sh
 git clone https://github.com/trend033/x-meme-reply.git
 cd x-meme-reply
+python3 -m pip install Pillow==11.3.0
 python3 scripts/install.py
 ```
 
@@ -17,6 +18,15 @@ python3 scripts/install.py
 | static | x-meme-static-v2-20261215-part01.zip |
 | gif | x-meme-gif-v2-20261215-part01.zip 至 part04.zip（四个都需下载） |
 | mixed | 两套均下载、分别解压并配置 |
+
+推荐只导入制图需要的素材：把对应分包放入 `downloads`，执行所需命令。脚本不联网；校验分包、清单和全部模板的 SHA-256，解码所有技术可用图，跳过网页和额外源文件。结果是 `static-library/manifest.json` 和 `gif-library/manifest.json`，以及各自的 `media/`。两套合计约 4.26 GB 媒体；下载分包另需约 6.65 GB。已有目录不覆盖。
+
+```sh
+python3 scripts/import_library.py static downloads static-library
+python3 scripts/import_library.py gif downloads gif-library
+```
+
+已手动解压 v2 的用户无需重复导入。若还需原始来源备份和离线网页，可改用以下完整解压方式：
 
 ```sh
 shasum -a 256 -c SHA256SUMS-v2-20261215.txt
@@ -41,7 +51,7 @@ unzip -n x-meme-gif-v2-20261215-part04.zip -d gif-library
 
 纯GIF加 media_mode=gif；混合加 media_mode=mixed、gif_ratio=0.4，稳定选择在一个 request_id 上只做一次。可选 variant_count=2（两张不同原模板、允许同笑点）；另加 scoring=true 才比较，单图开启评分报错。每路完整输入，默认不启动B；无独立终审。实际查看完整原帖全部源图、模板首帧后规划，只加白字黑描边，含固定字<=40，允许问句、新增句末不加句号。
 
-交付实际PNG/GIF文件、图字、中英笑点、真格式/模式/变体数/评分状态、阶段分钟及合计、report.md/report.html/result.json。无比较分数与推荐null；有比较才展示真实分数、理由及同分决胜。publish_performed=false、reply_url=null。缺图或失败如实保留部分，不造结果。用户链接制作不等于自动回帖授权。
+也可直接提供原文与配图。按照[制作步骤](../skills/x-meme-reply/references/execution.md)运行 `candidates` 和 `render`。仅交付实际 PNG/GIF 与一份中英 `report.md`。实际比较才有六项得分、理由和推荐；无评分不编造。候选、源材料、预览和本地历史不随结果交付。用户链接制作不等于自动回帖授权。
 
 ## 自建索引与检查
 
@@ -51,4 +61,6 @@ python3 scripts/build_library.py /path/to/gif/manifest.json /new/gif-output --ki
 python3 scripts/check_library.py /path/to/extracted/library/manifest.json
 ```
 
-构建器流式全量解码、源与包 SHA、ZIP CRC、包内引用及分片完整性验证，默认每片素材目标1.5GB。GIF源manifest需要 original_download_path 和 source_media_sha256；仅作为构建输入，输出去除本机路径、内部证据与调用日志。查看 [schema](../data/library.schema.json) 和 [版本索引](../data/library-v2-20261215.json)。没有伪造线上模型或 X 测试。
+自建 ZIP 只供本机使用，保留媒体原字节，可能带元数据；不要将原片、原始清单、个人配置或历史直接发布。GIF 源清单需要 original_download_path 和 source_media_sha256。查看 [schema](../data/library.schema.json) 和 [版本索引](../data/library-v2-20261215.json)。
+
+仓库维护者可用 `python3 scripts/build_features.py manifest-static-v2-20261215.json manifest-gif-v2-20261215.json` 从 Release 上两个原始清单复现技能的场景索引。它只接受指定 SHA，输出素材摘要与有限场景分类，不收录原文、用户记录和网址。自建素材在检索时本地计算场景。运行 `python3 -B -m unittest discover -s scripts` 验证行为，测试不连接线上模型或 X。

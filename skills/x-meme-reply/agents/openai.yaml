@@ -1,4 +1,4 @@
 interface:
   display_name: "X Meme Reply"
-  short_description: "从单帖制作静态或真 GIF meme，默认单图，可选双图评分，仅交付不发布"
-  default_prompt: "用 $x-meme-reply 为这条帖制作 meme，默认 static 单图不评分；按需指定 gif/mixed、双图或评分，仅交付不发布"
+  short_description: "用本地模板为给定内容制作静态或 GIF meme，只交付成图与中英报告"
+  default_prompt: "用 $x-meme-reply 根据这份材料制作 meme，默认一张静态图、不评分。只交付图片和中英制作报告。"

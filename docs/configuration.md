@@ -4,11 +4,11 @@
 
 默认 media_mode=static、gif_ratio=0.5、variant_count=1、scoring=false。gif 为纯动画，mixed 在 request_id 上稳定选择一次，重试不重抽、GIF失败不回退。需要双图设 variant_count=2；仍不评分。比较还需 scoring=true；单图评分无比较意义，配置拒绝。双图原模板身份不同，允许同笑点。
 
-creator/layout/background/reporter/comparator 皆可配置。示例使用项目指定的 `gpt-6.1-sol`、effort `low`；实际账户权限和图片输入能力由宿主确认，成图仍由宿主排字与本地素材完成。没有 reviewer。每次 300秒，确认旧请求结束的超时可同输入重试一次，其他执行错误停止。内容和模板查找每路各最多两次，全任务模型最多两并发。没有独立成图后内容/视觉/排版审核；可选评分不恢复它。
+模型角色由宿主配置，脚本只用本地素材和字体，不保存账号或调用模型。每次推理 900 秒，确认旧请求结束的超时可同输入重试一次，其他执行错误停止。内容和模板查找每路各最多两次，全任务模型最多两并发。没有独立成图后内容、视觉或排版审核；可选评分不恢复它。
 
 schema、详细执行与结果契约随安装一同提供，见 [执行参考](../skills/x-meme-reply/references/execution.md)、[配置 schema](../skills/x-meme-reply/references/config.schema.json)、[结果 schema](../skills/x-meme-reply/references/result.schema.json)。
 
-local_library.static_manifest/gif_manifest 指向各自解压目录 library/manifest.json。相对素材 path 以 manifest 目录为准，必须在包内。不要指向任何生产 ledger 或认证目录。
+`local_library.static_manifest/gif_manifest` 指向各自导入目录的 `manifest.json`，或手工完整解压后的 `library/manifest.json`。相对素材路径必须在清单目录内。历史只指定本技能的私有 SQLite 文件。交付目录必须是新目录，只写入结果图片与 `report.md`。
 
 | 情况 | 行为 |
 | --- | --- |

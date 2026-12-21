@@ -1,15 +1,21 @@
 """Portable mechanical helpers; no network, publishing, or production imports."""
 import hashlib
-import json
+from io import BytesIO
 import math
 from pathlib import Path
 import re
 import threading
 import time
 
+if __package__:
+    from .templates import identities
+else:
+    from templates import identities
+
 LIMITS = dict(bytes=15*1024*1024, width=1280, height=1280,
               frames=350, pixels=300_000_000, duration_ms=140000)
 MODEL_SLOTS = threading.BoundedSemaphore(2)
+RUBRIC = dict(clarity=20, twist=25, visual=20, voice=15, share=10, specific=10)
 
 
 def config(value=None):
@@ -34,15 +40,10 @@ def choose_media(request_id, settings):
     return ('gif' if draw < cfg['gif_ratio'] else 'static') if cfg['media_mode'] == 'mixed' else cfg['media_mode']
 
 
-def identities(row):
-    keys = ('id', 'canonical_template_id', 'variant_of', 'duplicate_of_id', 'sha256',
-            'decoded_pixel_sha256', 'normalized_pixel_sha256', 'source_media_sha256',
-            'normalized_sequence_sha256')
-    return {str(row[k]) for k in keys if row.get(k)} | set(row.get('aliases', []))
-
-
 def available(row, history):
-    return not any(identities(row) & identities(old) for old in history[-50:])
+    now = time.time()
+    return not any(identities(row) & identities(old) for distance, old in enumerate(reversed(history))
+                   if distance < 300 or now - old.get('at', 0) < 7 * 86400)
 
 
 def units(text):
@@ -50,9 +51,15 @@ def units(text):
 
 
 def validate_text(fixed, labels):
+    if not labels or any(not text.strip() or text != text.strip() or '\n' in text or '\r' in text for text in labels):
+        raise ValueError('Use plain, non-empty, unsplit labels')
+    if sum(text.count('!') + text.count('！') for text in labels) > 1:
+        raise ValueError('Use at most one exclamation mark')
     if units(fixed + ' ' + ' '.join(labels)) > 40:
         raise ValueError('Fixed plus added visible text exceeds 40 units')
     for text in labels:
+        if re.search(r'[@#＃＠]|://|www\.|[\U0001f000-\U0001faff]', text, re.I):
+            raise ValueError('Unusable caption')
         if re.search(r'[。.][\s\x27\x22”’）)]*$', text):
             raise ValueError('Added sentence must not end in a period')
 
@@ -61,6 +68,8 @@ def inspect_media(path, enforce_limits=True):
     from PIL import Image
     path = Path(path)
     size = path.stat().st_size
+    if enforce_limits and size > LIMITS['bytes']:
+        raise ValueError('Local resource limit exceeded')
     with Image.open(path) as image:
         fmt, width, height, frames = image.format, image.width, image.height, image.n_frames if hasattr(image, 'n_frames') else 1
         if fmt not in ('GIF', 'PNG', 'JPEG', 'WEBP'):
@@ -89,7 +98,9 @@ def first_frame(source, target):
     from PIL import Image
     with Image.open(source) as image:
         image.seek(0)
-        image.convert('RGBA').save(target, format='PNG')
+        frame = image.convert('RGBA')
+        frame.info.clear()
+        frame.save(target, format='PNG')
     return dict(role='planning_input_and_mechanical_preview_only', visual_review_performed=False)
 
 
@@ -107,14 +118,19 @@ def render(source, overlay, target):
             raise ValueError('Overlay must match source geometry')
         with Image.open(source) as image:
             if meta['format'] != 'GIF':
-                Image.alpha_composite(image.convert('RGBA'), layer).convert('RGB').save(target, format='PNG')
+                frame = Image.alpha_composite(image.convert('RGBA'), layer)
+                frame.info.clear()
+                frame.save(target, format='PNG')
             else:
                 with open(target, 'wb') as stream:
                     for index, duration in enumerate(meta['durations_ms']):
                         image.seek(index)
                         frame = Image.alpha_composite(image.convert('RGBA'), layer)
+                        frame.info.clear()
                         palette = GifImagePlugin._normalize_mode(frame)
                         params = dict(duration=duration, disposal=2, optimize=False)
+                        if 'transparency' in palette.info:
+                            params['transparency'] = palette.info['transparency']
                         if meta['loop'] is not None:
                             params['loop'] = meta['loop']
                         palette = GifImagePlugin._normalize_palette(palette, None, params)
@@ -142,7 +158,7 @@ class Budget:
 
 
 def infer(adapter, payload):
-    """Adapter must enforce cancellation and 300s deadline before raising TimeoutError.
+    """Adapter must enforce cancellation and 900s deadline before raising TimeoutError.
 
     Only confirmed-ended timeouts retry, with the very same payload object.
     Credentials and model execution belong to the user's host, never this helper.
@@ -150,10 +166,55 @@ def infer(adapter, payload):
     with MODEL_SLOTS:
         for attempt in range(2):
             try:
-                return adapter(payload, timeout_seconds=300, tools_enabled=False)
+                return adapter(payload, timeout_seconds=900, tools_enabled=False)
             except TimeoutError as error:
                 if attempt or not getattr(error, 'confirmed_ended', False):
                     raise
+
+
+def comparison_inputs(request_id, variants):
+    from PIL import Image
+    order = 'BA' if hashlib.sha256(request_id.encode()).digest()[0] % 2 else 'AB'
+    fingerprint = hashlib.sha256(request_id.encode())
+    images = []
+    for label in order:
+        variant = variants['AB'.index(label)]
+        path = Path(variant['image'])
+        fingerprint.update(label.encode() + hashlib.sha256(path.read_bytes()).digest())
+        with Image.open(path) as image:
+            full = image.convert('RGBA')
+            full.info.clear()
+            mobile = full.resize((360, max(1, round(360 * full.height / full.width))), Image.Resampling.LANCZOS)
+            for size, view in [('mobile', mobile), ('full', full)]:
+                buffer = BytesIO()
+                view.save(buffer, format='PNG')
+                images.append((label + '-' + size + '.png', buffer.getvalue()))
+    return dict(pair=fingerprint.hexdigest(), images=images)
+
+
+def scored(verdict, pair):
+    if (verdict.get('status') != 'completed' or verdict.get('pair') != pair or
+            not isinstance(verdict.get('model'), str) or not verdict['model'].strip()):
+        raise ValueError('Missing or mismatched comparison')
+    scores, details = [], {}
+    for label in 'AB':
+        points = verdict[label]['points']
+        if set(points) != set(RUBRIC) or any(type(points[name]) is not int or not 0 <= points[name] <= cap
+                                             for name, cap in RUBRIC.items()):
+            raise ValueError('Invalid six-dimensional score')
+        scores.append(sum(points.values()) / 10)
+        details[label] = dict(points=points, reason=verdict[label]['reason'], reason_en=verdict[label]['reason_en'])
+    for row in [verdict, *details.values()]:
+        if any(not isinstance(row.get(key), str) or not row[key].strip() for key in ('reason', 'reason_en')):
+            raise ValueError('Bilingual comparison evidence required')
+    if scores[0] == scores[1]:
+        if verdict.get('tie_break') not in ('A', 'B'):
+            raise ValueError('Explicit tie break required')
+        winner = 'AB'.index(verdict['tie_break'])
+    else:
+        winner = scores.index(max(scores))
+    return dict(details, scores=scores, winner=winner, reason=verdict['reason'], reason_en=verdict['reason_en'],
+                model=verdict['model'], pair=pair)
 
 
 def complete(request_id, settings, context, make_variant, compare=None):
@@ -185,22 +246,15 @@ def complete(request_id, settings, context, make_variant, compare=None):
             comparison_start = production_end
             if compare is None:
                 raise ValueError('Actual comparison adapter is required')
-            verdict = compare(context, result['variants'])
-            if verdict.get('status') != 'completed' or not verdict.get('model') or not verdict.get('reason'):
-                raise ValueError('Comparison failed or lacks real model evidence')
-            scores = verdict['scores']
-            if len(scores) != 2 or any(type(s) not in (int, float) or not math.isfinite(s) or not 0 <= s <= 10 for s in scores):
-                raise ValueError('Two actual scores are required')
-            winner = verdict['winner']
-            if winner not in (0, 1) or scores[winner] < scores[1-winner] or scores[0] == scores[1] and not verdict.get('tie_break_reason'):
-                raise ValueError('Invalid winner/tie break')
-            for variant, score in zip(result['variants'], scores):
+            inputs = comparison_inputs(request_id, result['variants'])
+            verdict = scored(compare(context, inputs), inputs['pair'])
+            for variant, score in zip(result['variants'], verdict['scores']):
                 variant['humor_score'] = score
-            result.update(comparison=verdict, recommended_variant=winner)
+            result.update(comparison=verdict, recommended_variant=verdict['winner'])
             comparison_end = time.monotonic()
         result['status'] = 'ready_for_delivery'
     except Exception as error:
-        result['failure'] = dict(type=type(error).__name__, message=str(error))
+        result['failure'] = dict(type=type(error).__name__, stage='comparison' if comparison_start else 'production')
     end = time.monotonic()
     result['stages'].append(dict(name='production', minutes=((production_end or end)-start)/60))
     result['stages'].append(dict(name='optional_comparison',

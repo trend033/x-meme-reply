@@ -8,11 +8,20 @@ import shutil
 import sys
 
 
+SKILL_FILES = frozenset('''
+SKILL.md agents/openai.yaml assets/features.json
+references/config.example.json references/config.schema.json references/creation.md
+references/execution.md references/provenance.md references/report.md
+references/result.schema.json references/review.md
+scripts/create.py scripts/layout.py scripts/meme_runtime.py scripts/templates.py
+'''.split())
+
+
 def install(skills_dir):
     source = Path(__file__).resolve().parents[1] / "skills" / "x-meme-reply"
-    if not (source / "SKILL.md").is_file():
+    if not all((source / name).is_file() for name in SKILL_FILES):
         raise ValueError("Skill source is missing")
-    if any(p.is_symlink() for p in source.rglob("*")):
+    if source.is_symlink() or any(p.is_symlink() for p in source.rglob("*")):
         raise ValueError("Skill source contains a symbolic link; refusing installation")
     destination = skills_dir.expanduser().absolute() / source.name
     if os.path.lexists(destination):
@@ -20,7 +29,15 @@ def install(skills_dir):
     destination.parent.mkdir(parents=True, exist_ok=True)
     # copytree also refuses an existing destination, including a concurrent install.
     # An interrupted copy can leave a partial directory; it will not be overwritten.
-    shutil.copytree(source, destination)
+    def ignore(directory, names):
+        omitted = []
+        for name in names:
+            relative = (Path(directory) / name).relative_to(source).as_posix()
+            if relative not in SKILL_FILES and not any(entry.startswith(relative + '/') for entry in SKILL_FILES):
+                omitted.append(name)
+        return omitted
+
+    shutil.copytree(source, destination, ignore=ignore)
     return destination
 
 

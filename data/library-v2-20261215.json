@@ -1,5 +1,9 @@
 {
   "version": "meme-library-v2-20261215",
+  "manifest_sha256": {
+    "static": "80bf2d07bdadade6b38528333edde0e2980c929532aa245331af2ea049137179",
+    "gif": "df567203984ccd7f4477ffce3bf3829afcd2ef27eddedb6dd6e75ddd4c16ebac"
+  },
   "release": "https://github.com/trend033/x-meme-reply/releases/tag/meme-library-v1",
   "assets": [
     {
