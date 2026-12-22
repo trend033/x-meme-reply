@@ -4,7 +4,7 @@
 
 An agent skill that turns one X post into **one complete static or animated GIF meme by default**, with optional two distinct original templates and separately enabled comparative scoring, plus a Chinese/English report. No independent post-generation review is performed; two variants may share a joke. **Creation only. Nothing is posted.**
 
-[All 71 examples](docs/gallery.md) · [中文 README](README.md) · [Installation and usage (Chinese)](docs/getting-started.md) · [Configuration and troubleshooting (Chinese)](docs/configuration.md) · [Skill](skills/x-meme-reply/SKILL.md)
+[All 72 examples](docs/gallery.md) · [中文 README](README.md) · [Installation and usage (Chinese)](docs/getting-started.md) · [Configuration and troubleshooting (Chinese)](docs/configuration.md) · [Skill](skills/x-meme-reply/SKILL.md)
 
 ## Install
 

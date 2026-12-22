@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "order": "left-to-right, top-to-bottom",
   "metric_source": "Counts visible in each supplied screenshot; reply_likes excludes parent-post likes.",
   "feedback_order": "followers-descending",
@@ -96,6 +96,12 @@
       "label": "段闲云 · 28.5K 粉丝",
       "metric": "followers",
       "value": 28500
+    },
+    {
+      "source": "图片/cases-2026-12-22/reply-like-money-or-life-x.png",
+      "label": "Ace from Money or Life 美股频道 · 27.4K 粉丝",
+      "metric": "followers",
+      "value": 27400
     },
     {
       "source": "图片/cases-2026-12-15/reply-like-li9292.png",

@@ -2,7 +2,7 @@
 
 [← 返回 README](../README.md)
 
-全部 **71 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
+全部 **72 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
 
 | 案例 | 案例 |
 | :---: | :---: |
@@ -79,5 +79,6 @@
 | **67 · Annie 所长**<br>@web3annie · 72.5K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-17/reply-like-web3annie.png"><img src="../图片/cases-2026-12-17/reply-like-web3annie.png" alt="Annie 所长点赞 meme 回复的通知与账号卡片，显示 72.5K 粉丝" width="440"></a> | [返回 README 查看互动反馈](../README.md) |
 | **68 · OoEli.eth**<br>@ooeli_eth · 87.4K 粉丝 · 回评称赞<br><a href="../图片/cases-2026-12-17/reply-feedback-ooeli-eth.png"><img src="../图片/cases-2026-12-17/reply-feedback-ooeli-eth.png" alt="OoEli.eth 回评“不错啊👍”与账号卡片，显示 87.4K 粉丝" width="440"></a> | **69 · 王长富**<br>@wangchangfu88 · 58.3K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-17/reply-like-wangchangfu.png"><img src="../图片/cases-2026-12-17/reply-like-wangchangfu.png" alt="王长富点赞 meme 回复的通知与账号卡片，显示 58.3K 粉丝" width="440"></a> |
 | **70 · Linguan**<br>@linguanus · 10.6K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-21/reply-like-linguanus.png"><img src="../图片/cases-2026-12-21/reply-like-linguanus.png" alt="Linguan点赞 meme 回复的通知与账号卡片，显示 10.6K 粉丝" width="440"></a> | **71 · WquGuru**<br>@wquguru · 31.7K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-21/reply-like-wquguru.png"><img src="../图片/cases-2026-12-21/reply-like-wquguru.png" alt="WquGuru点赞 meme 回复的通知与账号卡片，显示 31.7K 粉丝" width="440"></a> |
+| **72 · Ace from Money or Life 美股频道**<br>@Money_or_Life_X · 27.4K 粉丝 · 点赞回复<br><a href="../图片/cases-2026-12-22/reply-like-money-or-life-x.png"><img src="../图片/cases-2026-12-22/reply-like-money-or-life-x.png" alt="Ace from Money or Life 美股频道点赞 meme 回复的通知与账号卡片，显示 27.4K 粉丝" width="440"></a> | [返回 README 查看互动反馈](../README.md) |
 
 [↑ 返回 README](../README.md)
