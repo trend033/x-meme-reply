@@ -245,6 +245,12 @@
           "value": 263
         },
         {
+          "source": "图片/cases-2026-12-24/case-x-to-wechat.png",
+          "label": "X 一键转微信 meme · 222 赞",
+          "metric": "reply_likes",
+          "value": 222
+        },
+        {
           "source": "图片/Xnip2026-12-09_15-06-43.png",
           "label": "F1 第七名 meme · 193 赞",
           "metric": "reply_likes",
@@ -253,6 +259,12 @@
         {
           "source": "图片/cases-2026-12-15/case-agi-longevity.png",
           "label": "AGI 延长寿命 meme · 58 赞",
+          "metric": "reply_likes",
+          "value": 58
+        },
+        {
+          "source": "图片/cases-2026-12-24/case-boyfriend-salary.png",
+          "label": "男朋友工资 meme · 58 赞",
           "metric": "reply_likes",
           "value": 58
         },

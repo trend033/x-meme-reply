@@ -140,6 +140,13 @@ meme 图让大家能噗嗤一笑，会心一笑，那就够了。至于赚不赚
 
 [![Meme 回复案例、互动数据与点赞通知](图片/case-grid-2026-12-15-4.png)](图片/case-grid-2026-12-15-4.png)
 
+### 新增低赞案例（按回复点赞数从高到低）
+
+| 222 赞 | 58 赞 |
+| :---: | :---: |
+| [![X 一键转微信 meme，222 赞](图片/cases-2026-12-24/case-x-to-wechat.png)](图片/cases-2026-12-24/case-x-to-wechat.png) | [![男朋友工资 meme，58 赞](图片/cases-2026-12-24/case-boyfriend-salary.png)](图片/cases-2026-12-24/case-boyfriend-salary.png) |
+
+
 ## 为什么选择开源呢？
 
 受益于开源，回馈于开源。
@@ -211,5 +218,5 @@ Kaggle Expert，2 银 1 铜，长桥证券 2025 年度最佳作者，8K+桥友�
 
 ---
 
-## [查看更多案例（全部82张原图）](docs/gallery.md)
+## [查看更多案例（全部84张原图）](docs/gallery.md)
 
