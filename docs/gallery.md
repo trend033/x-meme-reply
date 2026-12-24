@@ -2,7 +2,7 @@
 
 [← 返回 README](../README.md)
 
-全部 **81 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
+全部 **82 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
 
 | 案例 | 案例 |
 | :---: | :---: |
@@ -85,5 +85,6 @@
 | **77 · 张多鱼**<br>@zdz4vr · “这个图太搞笑了吧” · 回评<br><a href="../图片/cases-2026-12-23/reply-feedback-zhang-duoyu.png"><img src="../图片/cases-2026-12-23/reply-feedback-zhang-duoyu.png" alt="张多鱼回评“这个图太搞笑了吧”的原始截图" width="440"></a> | **78 · Quincy**<br>@XDniwei · “太形象了” · 回评<br><a href="../图片/cases-2026-12-23/reply-feedback-quincy.png"><img src="../图片/cases-2026-12-23/reply-feedback-quincy.png" alt="Quincy回评“太形象了”的原始截图" width="440"></a> |
 | **79 · 系鸠**<br>@forsuitsl · “哈哈哈哈哈 这图都是哪搞的” · 回评<br><a href="../图片/cases-2026-12-23/reply-feedback-forsuitsl-dec23.png"><img src="../图片/cases-2026-12-23/reply-feedback-forsuitsl-dec23.png" alt="系鸠回评“哈哈哈哈哈 这图都是哪搞的”的原始截图" width="440"></a> | **80 · UFO Dr.U**<br>@ufobtc27 · “哈哈哈” · 回评<br><a href="../图片/cases-2026-12-23/reply-feedback-ufo-dru-dec22.png"><img src="../图片/cases-2026-12-23/reply-feedback-ufo-dru-dec22.png" alt="UFO Dr.U回评“哈哈哈”的原始截图" width="440"></a> |
 | **81 · Kaze**<br>@kazegogogo · “哈哈哈哈” · 回评<br><a href="../图片/cases-2026-12-23/reply-feedback-kaze.png"><img src="../图片/cases-2026-12-23/reply-feedback-kaze.png" alt="Kaze回评“哈哈哈哈”的原始截图" width="440"></a> | [返回 README 查看互动反馈](../README.md) |
+| **82 · Aurora**<br>@Aurora0x3f · “我绷不住了哈哈哈” · 回评<br><a href="../图片/cases-2026-12-24/reply-feedback-aurora0x3f.png"><img src="../图片/cases-2026-12-24/reply-feedback-aurora0x3f.png" alt="Aurora 回评“我绷不住了哈哈哈”的原始截图" width="440"></a> | [返回 README 查看互动反馈](../README.md) |
 
 [↑ 返回 README](../README.md)

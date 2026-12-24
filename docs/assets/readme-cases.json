@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "order": "left-to-right, top-to-bottom",
   "metric_source": "Counts visible in each supplied screenshot; reply_likes excludes parent-post likes.",
   "feedback_order": "followers-descending",
@@ -402,6 +402,12 @@
       "label": "@kazegogogo · 回评",
       "handle": "kazegogogo",
       "quote": "哈哈哈哈"
+    },
+    {
+      "source": "图片/cases-2026-12-24/reply-feedback-aurora0x3f.png",
+      "label": "@Aurora0x3f · 回评",
+      "handle": "Aurora0x3f",
+      "quote": "我绷不住了哈哈哈"
     }
   ]
 }
