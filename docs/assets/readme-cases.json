@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "order": "left-to-right, top-to-bottom",
   "metric_source": "Counts visible in each supplied screenshot; reply_likes excludes parent-post likes.",
   "feedback_order": "followers-descending",
@@ -71,6 +71,12 @@
       "label": "Kyle Anthony Miller · 41K 粉丝",
       "metric": "followers",
       "value": 41000
+    },
+    {
+      "source": "图片/cases-2026-12-23/reply-feedback-captain-kent.png",
+      "label": "Captain Kent · 37.3K 粉丝",
+      "metric": "followers",
+      "value": 37300
     },
     {
       "source": "图片/feedback-2026-12-14/Xnip2026-12-14_09-43-43.png",
@@ -350,11 +356,52 @@
       "quote": "笑死我了 哈哈哈"
     },
     {
-      "source": "图片/cases-2026-12-17/reply-feedback-forsuitsl.png",
-      "display_image": "图片/cases-2026-12-17/reply-feedback-forsuitsl-highlighted.png",
+      "source": "图片/cases-2026-12-23/reply-feedback-forsuitsl-dec23.png",
       "label": "@forsuitsl · 回评",
       "handle": "forsuitsl",
-      "quote": "笑死我了哈哈哈哈"
+      "quote": "哈哈哈哈哈 这图都是哪搞的"
+    },
+    {
+      "source": "图片/cases-2026-12-23/reply-feedback-dongnan-yeyexingke.png",
+      "label": "@yexingke · 回评",
+      "handle": "yexingke",
+      "quote": "哈哈哈没得挑"
+    },
+    {
+      "source": "图片/cases-2026-12-23/reply-feedback-dave8964.png",
+      "label": "@d_dave8964 · 回评",
+      "handle": "d_dave8964",
+      "quote": "哈哈哈哈哈哈哈哈哈哈！"
+    },
+    {
+      "source": "图片/cases-2026-12-23/reply-feedback-pop-corn.png",
+      "label": "@nmyx888 · 回评",
+      "handle": "nmyx888",
+      "quote": "哈哈哈哈哈哈哈"
+    },
+    {
+      "source": "图片/cases-2026-12-23/reply-feedback-zhang-duoyu.png",
+      "label": "@zdz4vr · 回评",
+      "handle": "zdz4vr",
+      "quote": "这个图太搞笑了吧"
+    },
+    {
+      "source": "图片/cases-2026-12-23/reply-feedback-quincy.png",
+      "label": "@XDniwei · 回评",
+      "handle": "XDniwei",
+      "quote": "太形象了"
+    },
+    {
+      "source": "图片/cases-2026-12-23/reply-feedback-ufo-dru-dec22.png",
+      "label": "@ufobtc27 · 回评",
+      "handle": "ufobtc27",
+      "quote": "哈哈哈"
+    },
+    {
+      "source": "图片/cases-2026-12-23/reply-feedback-kaze.png",
+      "label": "@kazegogogo · 回评",
+      "handle": "kazegogogo",
+      "quote": "哈哈哈哈"
     }
   ]
 }
