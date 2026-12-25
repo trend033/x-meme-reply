@@ -445,5 +445,116 @@
       "source": "图片/cases-2026-12-25/reply-like-notifications-overview.png",
       "label": "多条 meme 回复的集中点赞通知"
     }
-  ]
+  ],
+  "meme_cases": [
+    {
+      "source": "图片/cases-2026-12-15/case-jensen-leather-jacket.png",
+      "label": "皮夹克 meme · 263 赞",
+      "metric": "reply_likes",
+      "value": 263
+    },
+    {
+      "source": "图片/cases-2026-12-24/case-x-to-wechat.png",
+      "label": "X 一键转微信 meme · 222 赞",
+      "metric": "reply_likes",
+      "value": 222
+    },
+    {
+      "source": "图片/Xnip2026-12-09_15-06-43.png",
+      "label": "F1 第七名 meme · 193 赞",
+      "metric": "reply_likes",
+      "value": 193
+    },
+    {
+      "source": "图片/cases-2026-12-25/case-doubao-repay.png",
+      "label": "豆包反驳还钱 meme · 182 赞",
+      "metric": "reply_likes",
+      "value": 182,
+      "views": 35000
+    },
+    {
+      "source": "图片/cases-2026-12-15/case-agi-longevity.png",
+      "label": "AGI 延长寿命 meme · 58 赞",
+      "metric": "reply_likes",
+      "value": 58
+    },
+    {
+      "source": "图片/cases-2026-12-24/case-boyfriend-salary.png",
+      "label": "男朋友工资 meme · 58 赞",
+      "metric": "reply_likes",
+      "value": 58
+    },
+    {
+      "source": "图片/cases-2026-12-25/case-dad-name-tag.png",
+      "label": "爸爸有效期 meme · 54 赞",
+      "metric": "reply_likes",
+      "value": 54,
+      "views": 22200
+    },
+    {
+      "source": "图片/Xnip2026-12-10_10-08-29.png",
+      "label": "现金交易 meme · 49 赞",
+      "metric": "reply_likes",
+      "value": 49
+    },
+    {
+      "source": "图片/Xnip2026-12-09_15-10-53.png",
+      "label": "MiniMax 开源 meme · 39 赞",
+      "metric": "reply_likes",
+      "value": 39
+    },
+    {
+      "source": "图片/case-zhihu-deepseek.jpg",
+      "label": "知乎与 DeepSeek meme · 28 赞",
+      "metric": "reply_likes",
+      "value": 28
+    },
+    {
+      "source": "图片/Xnip2026-12-09_15-06-20.png",
+      "label": "房屋套现 meme · 23 赞",
+      "metric": "reply_likes",
+      "value": 23
+    },
+    {
+      "source": "图片/case-thinkpad-king.jpg",
+      "label": "ThinkPad meme · 22 赞",
+      "metric": "reply_likes",
+      "value": 22
+    },
+    {
+      "source": "图片/Xnip2026-12-09_15-07-02.png",
+      "label": "芯片出口 meme · 22 赞",
+      "metric": "reply_likes",
+      "value": 22
+    },
+    {
+      "source": "图片/Xnip2026-12-09_15-08-39.png",
+      "label": "见好就收 meme · 20 赞",
+      "metric": "reply_likes",
+      "value": 20
+    },
+    {
+      "source": "图片/case-shenzhen-ai-dinner.jpg",
+      "label": "深圳饭局聊 AI meme · 19 赞",
+      "metric": "reply_likes",
+      "value": 19
+    }
+  ],
+  "archived_meme_cases": [
+    {
+      "source": "图片/Xnip2026-12-09_15-07-59.png",
+      "label": "AI 猜测与天气预报 meme · 11 赞",
+      "metric": "reply_likes",
+      "value": 11
+    },
+    {
+      "source": "图片/Xnip2026-12-09_15-07-19.png",
+      "label": "特朗普股市 meme · 10 赞",
+      "metric": "reply_likes",
+      "value": 10
+    }
+  ],
+  "meme_layout": "two-column-table",
+  "meme_order": "reply-likes-descending",
+  "meme_image_selection": "README renders meme_cases directly; groups retain historical collage membership. archived_meme_cases remain in docs/gallery.md."
 }

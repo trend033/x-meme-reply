@@ -137,20 +137,29 @@ meme 图让大家能噗嗤一笑，会心一笑，那就够了。至于赚不赚
 
 </details>
 
-[![Meme 回复案例，按回复点赞数从高到低排列](图片/case-grid-2026-12-15-1.png)](图片/case-grid-2026-12-15-1.png)
+Meme 案例按截图中的点赞数从高到低排列，较低赞案例保留在[完整案例库](docs/gallery.md)。
 
-[![Meme 回复案例，按回复点赞数从高到低排列](图片/case-grid-2026-12-15-2.png)](图片/case-grid-2026-12-15-2.png)
-
-[![Meme 回复案例，按回复点赞数从高到低排列](图片/case-grid-2026-12-15-3.png)](图片/case-grid-2026-12-15-3.png)
-
-[![Meme 回复案例、互动数据与点赞通知](图片/case-grid-2026-12-15-4.png)](图片/case-grid-2026-12-15-4.png)
-
-### 新增低赞案例（按回复点赞数从高到低）
-
-| 222 赞 | 58 赞 |
+| Meme 案例 | Meme 案例 |
 | :---: | :---: |
-| [![X 一键转微信 meme，222 赞](图片/cases-2026-12-24/case-x-to-wechat.png)](图片/cases-2026-12-24/case-x-to-wechat.png) | [![男朋友工资 meme，58 赞](图片/cases-2026-12-24/case-boyfriend-salary.png)](图片/cases-2026-12-24/case-boyfriend-salary.png) |
+| **皮夹克 meme · 263 赞**<br><a href="图片/cases-2026-12-15/case-jensen-leather-jacket.png"><img src="图片/cases-2026-12-15/case-jensen-leather-jacket.png" alt="皮夹克 meme · 263 赞的原始截图" width="440"></a> | **X 一键转微信 meme · 222 赞**<br><a href="图片/cases-2026-12-24/case-x-to-wechat.png"><img src="图片/cases-2026-12-24/case-x-to-wechat.png" alt="X 一键转微信 meme · 222 赞的原始截图" width="440"></a> |
+| **F1 第七名 meme · 193 赞**<br><a href="图片/Xnip2026-12-09_15-06-43.png"><img src="图片/Xnip2026-12-09_15-06-43.png" alt="F1 第七名 meme · 193 赞的原始截图" width="440"></a> | **豆包反驳还钱 meme · 182 赞**<br><a href="图片/cases-2026-12-25/case-doubao-repay.png"><img src="图片/cases-2026-12-25/case-doubao-repay.png" alt="豆包反驳还钱 meme · 182 赞的原始截图" width="440"></a> |
+| **AGI 延长寿命 meme · 58 赞**<br><a href="图片/cases-2026-12-15/case-agi-longevity.png"><img src="图片/cases-2026-12-15/case-agi-longevity.png" alt="AGI 延长寿命 meme · 58 赞的原始截图" width="440"></a> | **男朋友工资 meme · 58 赞**<br><a href="图片/cases-2026-12-24/case-boyfriend-salary.png"><img src="图片/cases-2026-12-24/case-boyfriend-salary.png" alt="男朋友工资 meme · 58 赞的原始截图" width="440"></a> |
+| **爸爸有效期 meme · 54 赞**<br><a href="图片/cases-2026-12-25/case-dad-name-tag.png"><img src="图片/cases-2026-12-25/case-dad-name-tag.png" alt="爸爸有效期 meme · 54 赞的原始截图" width="440"></a> | **现金交易 meme · 49 赞**<br><a href="图片/Xnip2026-12-10_10-08-29.png"><img src="图片/Xnip2026-12-10_10-08-29.png" alt="现金交易 meme · 49 赞的原始截图" width="440"></a> |
+| **MiniMax 开源 meme · 39 赞**<br><a href="图片/Xnip2026-12-09_15-10-53.png"><img src="图片/Xnip2026-12-09_15-10-53.png" alt="MiniMax 开源 meme · 39 赞的原始截图" width="440"></a> | **知乎与 DeepSeek meme · 28 赞**<br><a href="图片/case-zhihu-deepseek.jpg"><img src="图片/case-zhihu-deepseek.jpg" alt="知乎与 DeepSeek meme · 28 赞的原始截图" width="440"></a> |
+| **房屋套现 meme · 23 赞**<br><a href="图片/Xnip2026-12-09_15-06-20.png"><img src="图片/Xnip2026-12-09_15-06-20.png" alt="房屋套现 meme · 23 赞的原始截图" width="440"></a> | **ThinkPad meme · 22 赞**<br><a href="图片/case-thinkpad-king.jpg"><img src="图片/case-thinkpad-king.jpg" alt="ThinkPad meme · 22 赞的原始截图" width="440"></a> |
+| **芯片出口 meme · 22 赞**<br><a href="图片/Xnip2026-12-09_15-07-02.png"><img src="图片/Xnip2026-12-09_15-07-02.png" alt="芯片出口 meme · 22 赞的原始截图" width="440"></a> | **见好就收 meme · 20 赞**<br><a href="图片/Xnip2026-12-09_15-08-39.png"><img src="图片/Xnip2026-12-09_15-08-39.png" alt="见好就收 meme · 20 赞的原始截图" width="440"></a> |
+| **深圳饭局聊 AI meme · 19 赞**<br><a href="图片/case-shenzhen-ai-dinner.jpg"><img src="图片/case-shenzhen-ai-dinner.jpg" alt="深圳饭局聊 AI meme · 19 赞的原始截图" width="440"></a> | [查看更多案例](docs/gallery.md) |
 
+<details>
+<summary>查看其他互动数据与点赞通知</summary>
+
+<a href="图片/image.png"><img src="图片/image.png" alt="账号互动数据" width="440"></a>
+
+<a href="图片/IMG_9389.PNG"><img src="图片/IMG_9389.PNG" alt="点赞通知" width="440"></a>
+
+<a href="图片/IMG_9397.PNG"><img src="图片/IMG_9397.PNG" alt="点赞通知" width="440"></a>
+
+</details>
 
 ## 为什么选择开源呢？
 
@@ -223,5 +232,5 @@ Kaggle Expert，2 银 1 铜，长桥证券 2025 年度最佳作者，8K+桥友�
 
 ---
 
-## [查看更多案例（全部87张原图）](docs/gallery.md)
+## [查看更多案例（全部89张原图）](docs/gallery.md)
 
