@@ -2,7 +2,7 @@
 
 [← 返回 README](../README.md)
 
-全部 **89 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
+全部 **90 张原图**，前 30 张按文件名排序，新增案例接续编号。点击图片查看原图。
 
 | 案例 | 案例 |
 | :---: | :---: |
@@ -90,5 +90,6 @@
 | **85 · 红鱼、SYQ、Kxians、车圈Tony**<br>“你这图🤣；哈哈哈哈，这个太抽象了” · 回评<br><a href="../图片/cases-2026-12-25/reply-feedback-hongyu-syq-kxians-tony.png"><img src="../图片/cases-2026-12-25/reply-feedback-hongyu-syq-kxians-tony.png" alt="红鱼、SYQ、Kxians、车圈Tony回评“你这图🤣；哈哈哈哈，这个太抽象了”的原始截图" width="440"></a> | **86 · @Q902751453852**<br>“笑死我了” · 回评<br><a href="../图片/cases-2026-12-25/reply-feedback-q902751453852.png"><img src="../图片/cases-2026-12-25/reply-feedback-q902751453852.png" alt="@Q902751453852回评“笑死我了”的原始截图" width="440"></a> |
 | **87 · 集中点赞通知**<br>多条 meme 回复收到点赞<br><a href="../图片/cases-2026-12-25/reply-like-notifications-overview.png"><img src="../图片/cases-2026-12-25/reply-like-notifications-overview.png" alt="多条 meme 回复收到点赞的完整通知原图" width="440"></a> | [返回 README 查看互动反馈](../README.md) |
 | **88 · 豆包反驳还钱 meme · 182 赞**<br>35K 浏览<br><a href="../图片/cases-2026-12-25/case-doubao-repay.png"><img src="../图片/cases-2026-12-25/case-doubao-repay.png" alt="豆包反驳还钱 meme · 182 赞、35K 浏览的原始截图" width="440"></a> | **89 · 爸爸有效期 meme · 54 赞**<br>22.2K 浏览<br><a href="../图片/cases-2026-12-25/case-dad-name-tag.png"><img src="../图片/cases-2026-12-25/case-dad-name-tag.png" alt="爸爸有效期 meme · 54 赞、22.2K 浏览的原始截图" width="440"></a> |
+| **90 · 两周账号数据**<br>4.2K 点赞 · 279 位粉丝<br><a href="../图片/cases-2026-12-25/account-analytics-two-weeks-4-2k-likes.png"><img src="../图片/cases-2026-12-25/account-analytics-two-weeks-4-2k-likes.png" alt="两周账号数据：4.2K 点赞、279 位粉丝的原始截图" width="440"></a> | [返回 README 查看真实案例](../README.md) |
 
 [↑ 返回 README](../README.md)

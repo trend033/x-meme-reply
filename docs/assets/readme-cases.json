@@ -556,5 +556,12 @@
   ],
   "meme_layout": "two-column-table",
   "meme_order": "reply-likes-descending",
-  "meme_image_selection": "README renders meme_cases directly; groups retain historical collage membership. archived_meme_cases remain in docs/gallery.md."
+  "meme_image_selection": "README renders meme_cases directly; groups retain historical collage membership. archived_meme_cases remain in docs/gallery.md.",
+  "performance_summary": {
+    "source": "图片/cases-2026-12-25/account-analytics-two-weeks-4-2k-likes.png",
+    "label": "两周 4.2K 点赞，279 位粉丝",
+    "likes": 4200,
+    "followers": 279,
+    "period": "两周（用户提供）"
+  }
 }
