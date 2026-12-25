@@ -439,5 +439,11 @@
       "handle": "Q902751453852",
       "quote": "笑死我了"
     }
+  ],
+  "feedback_notification_cases": [
+    {
+      "source": "图片/cases-2026-12-25/reply-like-notifications-overview.png",
+      "label": "多条 meme 回复的集中点赞通知"
+    }
   ]
 }
