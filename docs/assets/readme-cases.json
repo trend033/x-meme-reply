@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "order": "left-to-right, top-to-bottom",
   "metric_source": "Counts visible in each supplied screenshot; reply_likes excludes parent-post likes.",
   "feedback_order": "followers-descending",
@@ -420,6 +420,24 @@
       "label": "@Aurora0x3f · 回评",
       "handle": "Aurora0x3f",
       "quote": "我绷不住了哈哈哈"
+    },
+    {
+      "source": "图片/cases-2026-12-25/reply-feedback-hongyu-syq-kxians-tony.png",
+      "label": "红鱼、SYQ、Kxians、车圈Tony · 回评与点赞",
+      "handle": "HYhongyu8",
+      "quote": "你这图🤣；哈哈哈哈，这个太抽象了",
+      "handles": [
+        "HYhongyu8",
+        "Syquboj",
+        "xulijian1994",
+        "luchonglie"
+      ]
+    },
+    {
+      "source": "图片/cases-2026-12-25/reply-feedback-q902751453852.png",
+      "label": "@Q902751453852 · 回评",
+      "handle": "Q902751453852",
+      "quote": "笑死我了"
     }
   ]
 }

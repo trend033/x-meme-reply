@@ -109,7 +109,7 @@ meme 图让大家能噗嗤一笑，会心一笑，那就够了。至于赚不赚
 | **灰太极 · Grey Dao · 6,572 粉丝**<br><a href="图片/feedback-2026-12-14/Xnip2026-12-14_09-36-42-highlighted.png"><img src="图片/feedback-2026-12-14/Xnip2026-12-14_09-36-42-highlighted.png" alt="灰太极 · Grey Dao · 6,572 粉丝的互动反馈截图" width="440"></a> | **FN · 5,253 粉丝**<br><a href="图片/feedback-2026-12-14/Xnip2026-12-14_09-40-18.png"><img src="图片/feedback-2026-12-14/Xnip2026-12-14_09-40-18.png" alt="FN · 5,253 粉丝的互动反馈截图" width="440"></a> |
 | **Gelen · 4,324 粉丝**<br><a href="图片/cases-2026-12-17/reply-like-gelen5-young.png"><img src="图片/cases-2026-12-17/reply-like-gelen5-young.png" alt="Gelen · 4,324 粉丝的互动反馈截图" width="440"></a> | **Sloane姐 · 4,026 粉丝**<br><a href="图片/Xnip2026-12-10_10-07-33-highlighted.png"><img src="图片/Xnip2026-12-10_10-07-33-highlighted.png" alt="Sloane姐 · 4,026 粉丝的互动反馈截图" width="440"></a> |
 
-作者的直接回评：
+也收到了很多“哈哈哈”好评：“太形象了”“这个图太搞笑了吧”“笑死我了”。下面是大家的直接回评：
 
 | 作者回评 | 作者回评 |
 | :---: | :---: |
@@ -118,6 +118,7 @@ meme 图让大家能噗嗤一笑，会心一笑，那就够了。至于赚不赚
 | **@nmyx888**<br>“哈哈哈哈哈哈哈” · 回评<br><a href="图片/cases-2026-12-23/reply-feedback-pop-corn.png"><img src="图片/cases-2026-12-23/reply-feedback-pop-corn.png" alt="@nmyx888 回评“哈哈哈哈哈哈哈”的截图" width="440"></a> | **@zdz4vr**<br>“这个图太搞笑了吧” · 回评<br><a href="图片/cases-2026-12-23/reply-feedback-zhang-duoyu.png"><img src="图片/cases-2026-12-23/reply-feedback-zhang-duoyu.png" alt="@zdz4vr 回评“这个图太搞笑了吧”的截图" width="440"></a> |
 | **@XDniwei**<br>“太形象了” · 回评<br><a href="图片/cases-2026-12-23/reply-feedback-quincy.png"><img src="图片/cases-2026-12-23/reply-feedback-quincy.png" alt="@XDniwei 回评“太形象了”的截图" width="440"></a> | **@ufobtc27**<br>“哈哈哈” · 回评<br><a href="图片/cases-2026-12-23/reply-feedback-ufo-dru-dec22.png"><img src="图片/cases-2026-12-23/reply-feedback-ufo-dru-dec22.png" alt="@ufobtc27 回评“哈哈哈”的截图" width="440"></a> |
 | **@kazegogogo**<br>“哈哈哈哈” · 回评<br><a href="图片/cases-2026-12-23/reply-feedback-kaze.png"><img src="图片/cases-2026-12-23/reply-feedback-kaze.png" alt="@kazegogogo 回评“哈哈哈哈”的截图" width="440"></a> | **@Aurora0x3f**<br>“我绷不住了哈哈哈” · 回评<br><a href="图片/cases-2026-12-24/reply-feedback-aurora0x3f.png"><img src="图片/cases-2026-12-24/reply-feedback-aurora0x3f.png" alt="@Aurora0x3f 回评“我绷不住了哈哈哈”的截图" width="440"></a> |
+| **红鱼、SYQ、Kxians、车圈Tony**<br>“你这图🤣；哈哈哈哈，这个太抽象了”<br><a href="图片/cases-2026-12-25/reply-feedback-hongyu-syq-kxians-tony.png"><img src="图片/cases-2026-12-25/reply-feedback-hongyu-syq-kxians-tony.png" alt="红鱼、SYQ、Kxians、车圈Tony回评“你这图🤣；哈哈哈哈，这个太抽象了”的原始截图" width="440"></a> | **@Q902751453852**<br>“笑死我了”<br><a href="图片/cases-2026-12-25/reply-feedback-q902751453852.png"><img src="图片/cases-2026-12-25/reply-feedback-q902751453852.png" alt="@Q902751453852回评“笑死我了”的原始截图" width="440"></a> |
 
 <details>
 <summary>查看作者回评与称赞（红框标注拼图）</summary>
@@ -218,5 +219,5 @@ Kaggle Expert，2 银 1 铜，长桥证券 2025 年度最佳作者，8K+桥友�
 
 ---
 
-## [查看更多案例（全部84张原图）](docs/gallery.md)
+## [查看更多案例（全部86张原图）](docs/gallery.md)
 
