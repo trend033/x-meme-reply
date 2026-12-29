@@ -581,5 +581,15 @@
     "likes": 4200,
     "followers": 279,
     "period": "两周（用户提供）"
-  }
+  },
+  "follow_back_cases": [
+    {
+      "source": "图片/cases-2026-12-29/follow-back-zengying.png",
+      "label": "meme图得到颖学大师回关~",
+      "handle": "zengying1107",
+      "name": "曾颖",
+      "followers": 233400,
+      "interaction": "follow_back"
+    }
+  ]
 }

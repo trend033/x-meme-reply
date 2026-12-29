@@ -84,6 +84,10 @@ meme 图让大家能噗嗤一笑，会心一笑，那就够了。至于赚不赚
 
 用 agent skill 制作一张 meme 图要耗时 5 分钟左右，要检索当下语境和行业知识，也要理解作者背景。作者能回赞，也在情理之中。
 
+meme图得到颖学大师回关~
+
+<a href="图片/cases-2026-12-29/follow-back-zengying.png"><img src="图片/cases-2026-12-29/follow-back-zengying.png" alt="曾颖（@zengying1107）回关通知与账号卡片的原始截图" width="100%"></a>
+
 ## 真实案例 
 
 **两周获得 4.2K 点赞，而我只有 200 多粉丝。**
@@ -238,5 +242,5 @@ Kaggle Expert，2 银 1 铜，长桥证券 2025 年度最佳作者，8K+桥友�
 
 ---
 
-## [查看更多案例（全部93张原图）](docs/gallery.md)
+## [查看更多案例（全部94张原图）](docs/gallery.md)
 
