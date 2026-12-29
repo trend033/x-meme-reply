@@ -466,6 +466,13 @@
   ],
   "meme_cases": [
     {
+      "source": "图片/cases-2026-12-29/case-you-said-understand-me.png",
+      "label": "那句好懂我是你说的 meme · 350 赞",
+      "metric": "reply_likes",
+      "value": 350,
+      "views": 35100
+    },
+    {
       "source": "图片/cases-2026-12-15/case-jensen-leather-jacket.png",
       "label": "皮夹克 meme · 263 赞",
       "metric": "reply_likes",
@@ -491,6 +498,48 @@
       "views": 35000
     },
     {
+      "source": "图片/cases-2026-12-29/case-discount-car-lifestyle.png",
+      "label": "特惠车与精致生活 meme · 117 赞",
+      "metric": "reply_likes",
+      "value": 117,
+      "views": 48500
+    },
+    {
+      "source": "图片/cases-2026-12-29/case-pirates-two-options.png",
+      "label": "海盗两选项与简历 meme · 113 赞",
+      "metric": "reply_likes",
+      "value": 113,
+      "views": 38400
+    },
+    {
+      "source": "图片/cases-2026-12-29/case-blue-button-care.png",
+      "label": "蓝色按钮求关心 meme · 83 赞",
+      "metric": "reply_likes",
+      "value": 83,
+      "views": 108500
+    },
+    {
+      "source": "图片/cases-2026-12-29/case-server-ip-panik.png",
+      "label": "服务器源 IP 暴露 meme · 73 赞",
+      "metric": "reply_likes",
+      "value": 73,
+      "views": 12800
+    },
+    {
+      "source": "图片/cases-2026-12-29/case-lunch-meat.png",
+      "label": "工地盒饭看见肉 meme · 68 赞",
+      "metric": "reply_likes",
+      "value": 68,
+      "views": 4839
+    },
+    {
+      "source": "图片/cases-2026-12-29/case-tibo-remote-wakeup.png",
+      "label": "Tibo 远程开机 meme · 65 赞",
+      "metric": "reply_likes",
+      "value": 65,
+      "views": 15900
+    },
+    {
       "source": "图片/cases-2026-12-15/case-agi-longevity.png",
       "label": "AGI 延长寿命 meme · 58 赞",
       "metric": "reply_likes",
@@ -508,6 +557,22 @@
       "metric": "reply_likes",
       "value": 54,
       "views": 22200
+    },
+    {
+      "source": "图片/cases-2026-12-29/case-nobody-wants-drink.png",
+      "label": "人家都不要与凭什么不喝 meme · 50 赞",
+      "metric": "reply_likes",
+      "value": 50,
+      "views": 4651
+    }
+  ],
+  "archived_meme_cases": [
+    {
+      "source": "图片/cases-2026-12-29/case-cat-japan-brother.png",
+      "label": "猫咪日本兄弟 meme · 50 赞",
+      "metric": "reply_likes",
+      "value": 50,
+      "views": 25600
     },
     {
       "source": "图片/Xnip2026-12-10_10-08-29.png",
@@ -556,9 +621,7 @@
       "label": "深圳饭局聊 AI meme · 19 赞",
       "metric": "reply_likes",
       "value": 19
-    }
-  ],
-  "archived_meme_cases": [
+    },
     {
       "source": "图片/Xnip2026-12-09_15-07-59.png",
       "label": "AI 猜测与天气预报 meme · 11 赞",
