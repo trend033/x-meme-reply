@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-29",
   "order": "left-to-right, top-to-bottom",
   "metric_source": "Counts visible in each supplied screenshot; reply_likes excludes parent-post likes.",
   "feedback_order": "followers-descending",
@@ -438,6 +438,24 @@
       "label": "@Q902751453852 · 回评",
       "handle": "Q902751453852",
       "quote": "笑死我了"
+    },
+    {
+      "source": "图片/cases-2026-12-29/reply-feedback-disdorqin.png",
+      "label": "yhooo（薄肌版） · 回评",
+      "handle": "disdorqin",
+      "quote": "没绷住"
+    },
+    {
+      "source": "图片/cases-2026-12-29/reply-feedback-macarray.png",
+      "label": "曼达洛人 · 回评",
+      "handle": "MacArray",
+      "quote": "哈哈 远程唤醒了"
+    },
+    {
+      "source": "图片/cases-2026-12-29/reply-feedback-1007034663cc.png",
+      "label": "秋人儿 · 回评",
+      "handle": "1007034663Cc",
+      "quote": "气笑了"
     }
   ],
   "feedback_notification_cases": [

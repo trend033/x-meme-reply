@@ -123,6 +123,8 @@ meme 图让大家能噗嗤一笑，会心一笑，那就够了。至于赚不赚
 | **@XDniwei**<br>“太形象了” · 回评<br><a href="图片/cases-2026-12-23/reply-feedback-quincy.png"><img src="图片/cases-2026-12-23/reply-feedback-quincy.png" alt="@XDniwei 回评“太形象了”的截图" width="440"></a> | **@ufobtc27**<br>“哈哈哈” · 回评<br><a href="图片/cases-2026-12-23/reply-feedback-ufo-dru-dec22.png"><img src="图片/cases-2026-12-23/reply-feedback-ufo-dru-dec22.png" alt="@ufobtc27 回评“哈哈哈”的截图" width="440"></a> |
 | **@kazegogogo**<br>“哈哈哈哈” · 回评<br><a href="图片/cases-2026-12-23/reply-feedback-kaze.png"><img src="图片/cases-2026-12-23/reply-feedback-kaze.png" alt="@kazegogogo 回评“哈哈哈哈”的截图" width="440"></a> | **@Aurora0x3f**<br>“我绷不住了哈哈哈” · 回评<br><a href="图片/cases-2026-12-24/reply-feedback-aurora0x3f.png"><img src="图片/cases-2026-12-24/reply-feedback-aurora0x3f.png" alt="@Aurora0x3f 回评“我绷不住了哈哈哈”的截图" width="440"></a> |
 | **红鱼、SYQ、Kxians、车圈Tony**<br>“你这图🤣；哈哈哈哈，这个太抽象了”<br><a href="图片/cases-2026-12-25/reply-feedback-hongyu-syq-kxians-tony.png"><img src="图片/cases-2026-12-25/reply-feedback-hongyu-syq-kxians-tony.png" alt="红鱼、SYQ、Kxians、车圈Tony回评“你这图🤣；哈哈哈哈，这个太抽象了”的原始截图" width="440"></a> | **@Q902751453852**<br>“笑死我了”<br><a href="图片/cases-2026-12-25/reply-feedback-q902751453852.png"><img src="图片/cases-2026-12-25/reply-feedback-q902751453852.png" alt="@Q902751453852回评“笑死我了”的原始截图" width="440"></a> |
+| **yhooo（薄肌版） · @disdorqin**<br>“没绷住”<br><a href="图片/cases-2026-12-29/reply-feedback-disdorqin.png"><img src="图片/cases-2026-12-29/reply-feedback-disdorqin.png" alt="yhooo（薄肌版）（@disdorqin）回评“没绷住”的原始截图" width="440"></a> | **曼达洛人 · @MacArray**<br>“哈哈 远程唤醒了”<br><a href="图片/cases-2026-12-29/reply-feedback-macarray.png"><img src="图片/cases-2026-12-29/reply-feedback-macarray.png" alt="曼达洛人（@MacArray）回评“哈哈 远程唤醒了”的原始截图" width="440"></a> |
+| **秋人儿 · @1007034663Cc**<br>“气笑了”<br><a href="图片/cases-2026-12-29/reply-feedback-1007034663cc.png"><img src="图片/cases-2026-12-29/reply-feedback-1007034663cc.png" alt="秋人儿（@1007034663Cc）回评“气笑了”的原始截图" width="440"></a> | [查看更多回评案例](docs/gallery.md) |
 
 多条 meme 回复持续收到点赞，下面是集中点赞通知：
 
@@ -236,5 +238,5 @@ Kaggle Expert，2 银 1 铜，长桥证券 2025 年度最佳作者，8K+桥友�
 
 ---
 
-## [查看更多案例（全部90张原图）](docs/gallery.md)
+## [查看更多案例（全部93张原图）](docs/gallery.md)
 
